@@ -107,43 +107,56 @@ const currentRecipe = () => {
   return recipes.find((recipe) => recipe.title === title);
 };
 
-const matches = (recipe) => {
-  if (state.tag && !clean(recipe.tags).includes(state.tag)) return false;
+const matchesQuery = (recipe) => {
   const query = state.query.trim().toLowerCase();
   if (!query) return true;
   const haystack = [recipe.title, ...clean(recipe.tags), ...(recipe.ingredients ?? []).map((i) => i.name)];
   return haystack.some((text) => text.toLowerCase().includes(query));
 };
 
+const matches = (recipe) =>
+  matchesQuery(recipe) && (!state.tag || clean(recipe.tags).includes(state.tag));
+
 const visibleRecipes = () => recipes.filter(matches);
 
+// Chips are built once and updated in place, so the layout stays put and keyboard focus is kept.
+// Counts reflect the current search only (the tag filter is single-select, so clicking another chip
+// swaps the filter rather than narrowing it). The selected chip stays enabled so it can be cleared.
+const tagChips = new Map();
+
 const renderTags = () => {
-  const counts = new Map();
-  recipes.forEach((recipe) =>
-    new Set(clean(recipe.tags)).forEach((tag) => counts.set(tag, (counts.get(tag) ?? 0) + 1)),
-  );
+  const tags = new Set(recipes.flatMap((recipe) => clean(recipe.tags)));
   tagList.replaceChildren(
-    ...[...counts].sort(([a], [b]) => a.localeCompare(b)).map(([tag, count]) =>
-      h(
-        "li",
-        {},
-        h("button", {
-          type: "button",
-          className: "chip",
-          textContent: `${tag} (${count})`,
-          ariaPressed: String(state.tag === tag),
-          onclick: () => {
-            state.tag = state.tag === tag ? null : tag;
-            renderTags();
-            renderList();
-          },
-        }),
-      ),
-    ),
+    ...[...tags].sort((a, b) => a.localeCompare(b)).map((tag) => {
+      const chip = h("button", {
+        type: "button",
+        className: "chip",
+        onclick: () => {
+          state.tag = state.tag === tag ? null : tag;
+          renderList();
+        },
+      });
+      tagChips.set(tag, chip);
+      return h("li", {}, chip);
+    }),
   );
 };
 
+const updateTags = () => {
+  const counts = new Map();
+  recipes.filter(matchesQuery).forEach((recipe) =>
+    new Set(clean(recipe.tags)).forEach((tag) => counts.set(tag, (counts.get(tag) ?? 0) + 1)),
+  );
+  tagChips.forEach((chip, tag) => {
+    const count = counts.get(tag) ?? 0;
+    chip.textContent = `${tag} (${count})`;
+    chip.ariaPressed = String(state.tag === tag);
+    chip.disabled = !count && state.tag !== tag;
+  });
+};
+
 const renderList = () => {
+  updateTags();
   const shown = visibleRecipes();
   const active = currentRecipe();
   recipeList.replaceChildren(

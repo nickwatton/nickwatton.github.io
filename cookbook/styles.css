@@ -175,6 +175,12 @@ body {
   cursor: pointer;
 }
 
+.chip:disabled {
+  color: var(--muted);
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
 .chip[aria-pressed="true"] {
   color: #fff;
   background: var(--accent);
