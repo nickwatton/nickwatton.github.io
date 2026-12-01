@@ -145,6 +145,15 @@ body {
   border-radius: 0.25rem;
 }
 
+.printed-filter {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
 .tags,
 .recipe-list {
   margin: 0.75rem 0;

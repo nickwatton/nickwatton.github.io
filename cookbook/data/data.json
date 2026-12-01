@@ -1,6 +1,7 @@
 [
   {
     "title": "Mediterranean Chicken with potatoes",
+    "printed": true,
     "serves": "44",
     "ingredients": [
       { "name": "Olive oil", "quantity": "1 tbsp" },
@@ -35,6 +36,7 @@
   },
   {
     "title": "Meatballs with spaghetti",
+    "printed": true,
     "serves": 4,
     "time": "45 mins",
     "ingredients": [
@@ -85,6 +87,7 @@
   },
   {
     "title": "Basic Bread",
+    "printed": true,
     "serves": "1 loaf",
     "ingredients": [
       { "name": "Plain flour", "quantity": "125g" },
@@ -134,6 +137,7 @@
   },
   {
     "title": "Pizza base",
+    "printed": true,
     "serves": "4 individual pizzas and some doughballs",
     "ingredients": [
       { "name": "Plain flour", "quantity": "125g" },
@@ -183,6 +187,7 @@
   },
   {
     "title": "Passata",
+    "printed": true,
     "serves": "",
     "ingredients": [
       { "name": "Onion", "quantity": "1", "prep": "Finely chopped" },
@@ -213,6 +218,7 @@
   },
   {
     "title": "Chilli",
+    "printed": true,
     "serves": "4",
     "ingredients": [
       { "name": "Mince beef", "quantity": "500g" },
@@ -258,6 +264,7 @@
   },
   {
     "title": "Pancakes",
+    "printed": true,
     "serves": "Approx 30 pancakes",
     "time": "30 minutes",
     "ingredients": [
@@ -294,6 +301,7 @@
   },
   {
     "title": "Crepes",
+    "printed": true,
     "serves": "4",
     "ingredients": [
       { "name": "Plain white flour", "quantity": "250g" },
@@ -321,6 +329,7 @@
   },
   {
     "title": "Cullen Skink",
+    "printed": true,
     "serves": "4",
     "time": "30 mins",
     "ingredients": [
@@ -370,6 +379,7 @@
   },
   {
     "title": "Rosemary loaf cake",
+    "printed": true,
     "serves": "1",
     "time": "20 mins prep",
     "ingredients": [
@@ -414,6 +424,7 @@
   },
   {
     "title": "Banana loaf cake",
+    "printed": true,
     "serves": "1",
     "time": "10mins prep. 1 hour cooking",
     "ingredients": [
@@ -443,6 +454,7 @@
   },
   {
     "title": "Steak",
+    "printed": true,
     "serves": "",
     "time": "3 mins",
     "ingredients": [
@@ -472,6 +484,7 @@
   },
   {
     "title": "Tomato, Thyme red Lentil soup",
+    "printed": true,
     "serves": "4",
     "time": "45 mins",
     "ingredients": [
@@ -510,6 +523,7 @@
   },
   {
     "title": "",
+    "printed": false,
     "serves": "",
     "time": "",
     "ingredients": [{ "name": "", "quantity": "", "prep": "" }],

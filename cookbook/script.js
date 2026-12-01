@@ -14,7 +14,9 @@ const recipeView = document.querySelector("#recipe");
 const printAllButton = document.querySelector("#print-all");
 const printArea = document.querySelector("#print-area");
 
-const state = { query: "", tag: null };
+const printedFilter = document.querySelector("#printed-filter");
+
+const state = { query: "", tag: null, showPrinted: printedFilter.checked };
 
 const h = (tag, props = {}, ...children) => {
   const node = document.createElement(tag);
@@ -123,7 +125,10 @@ const currentRecipe = () => {
   return target && recipes.find((recipe) => slug(recipe.title) === target);
 };
 
+const matchesPrinted = (recipe) => state.showPrinted || !recipe.printed;
+
 const matchesQuery = (recipe) => {
+  if (!matchesPrinted(recipe)) return false;
   const query = state.query.trim().toLowerCase();
   if (!query) return true;
   const haystack = [recipe.title, ...clean(recipe.tags), ...(recipe.ingredients ?? []).map((i) => i.name)];
@@ -291,6 +296,10 @@ recipeList.addEventListener("click", (event) => event.target.closest("a") && set
 
 searchInput.addEventListener("input", () => {
   state.query = searchInput.value;
+  renderList();
+});
+printedFilter.addEventListener("change", () => {
+  state.showPrinted = printedFilter.checked;
   renderList();
 });
 printAllButton.addEventListener("click", () => printRecipes(visibleRecipes()));
