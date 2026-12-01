@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cookbook</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <button id="menu-button" class="menu-button" type="button" aria-controls="browser" aria-expanded="false">
+        <span aria-hidden="true">☰</span> Recipes
+      </button>
+      <h1>Cookbook</h1>
+    </header>
+
+    <div id="scrim" class="scrim" hidden></div>
+
+    <div class="layout">
+      <aside id="browser" class="browser">
+        <button id="drawer-close" class="drawer-close" type="button">Close ✕</button>
+        <label class="search">
+          <span class="visually-hidden">Search recipes</span>
+          <input id="search" type="search" placeholder="Search title, tag or ingredient" />
+        </label>
+        <ul id="tags" class="tags" aria-label="Filter by tag"></ul>
+        <ul id="list" class="recipe-list"></ul>
+        <button id="print-all" type="button" class="button"></button>
+      </aside>
+
+      <main id="recipe" class="recipe"></main>
+    </div>
+
+    <!-- Filofax Personal sized pages, laid out on A4 for printing -->
+    <div id="print-area" aria-hidden="true"></div>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,525 @@
+[
+  {
+    "title": "Mediteranian Chicken with potatoes",
+    "serves": "44",
+    "ingredients": [
+      { "name": "Olive oil", "quantity": "1 tbsp" },
+      { "name": "Chicken joint", "quantity": "1 per person" },
+      { "name": "Onion", "quantity": "1", "prep": "Diced" },
+      { "name": "Garlic", "quantity": "2 colves", "prep": "Sliced" },
+      { "name": "Tin Toms", "quantity": "400g" },
+      { "name": "Stock", "quantity": "250g" },
+      { "name": "Dried herbs", "quantity": "1 tsp" },
+      { "name": "Salt", "quantity": "To taste" },
+      { "name": "Pepper", "quantity": "To taste" },
+      {
+        "name": "Potatoes",
+        "quantity": "600g",
+        "prep": "Small / bite sized cubes"
+      }
+    ],
+    "method": [
+      { "step": "Heat pan with oil", "time": "n/a" },
+      { "step": "Seal & brown chicken, then put aside", "time": "6 mins" },
+      { "step": "Soften onion & carrot", "time": "10 mins" },
+      { "step": "Add garlic", "time": "2 mins" },
+      {
+        "step": "Add chicken back with toms, stock & herbs. Mix and season",
+        "time": "20 mins"
+      },
+      { "step": "Boil potatoes", "time": "10-15 mins" }
+    ],
+    "tags": ["chicken", "meat", "stew", "dinner"],
+    "notes": ["yummy"],
+    "serving": "Simply plate up"
+  },
+  {
+    "title": "Meatballs",
+    "serves": 4,
+    "time": "45 mins",
+    "ingredients": [
+      { "name": "Olive oil", "quantity": "Couple of glugs" },
+      { "name": "Minced beef", "quantity": "400g" },
+      { "name": "Cumin", "quantity": "1/4 tsp" },
+      { "name": "Dried Chilli", "quantity": "1/4 tsp" },
+      { "name": "Fresh herb", "quantity": "1/2 tbsp", "optional": true },
+      { "name": "Egg yolk", "quantity": "1" },
+      { "name": "Mozzarella", "quantity": "1 ball" },
+      { "name": "Parmesan", "quantity": "Generous grating" },
+      { "name": "Salt", "quantity": "To taste" },
+      { "name": "Pepper", "quantity": "To taste" },
+      { "name": "Tin Toms", "quantity": "2 x 400g" },
+      { "name": "Onion", "quantity": "Half", "prep": "Finely chopped" },
+      { "name": "Garlic", "quantity": "2 colves", "prep": "Finely chopped" },
+      { "name": "Mustard", "quantity": "1 tsp" }
+    ],
+    "method": [
+      { "step": "Heat pan with oil", "time": "n/a" },
+      { "step": "Slowly soften onion", "time": "5 mins" },
+      { "step": "Add garlic", "time": "2 mins" },
+      { "step": "Add mustard", "time": "2 mins" },
+      { "step": "Put on plate to cool" },
+      {
+        "step": "Add mince, herbs & spices, egg yolk and onion mix to bowl, and combine"
+      },
+      { "step": "Divide mix into 12 or 16 equally sized balls" },
+      { "step": "Start oven - heat to 200°C" },
+      {
+        "step": "Heat a good lug of oil in a very hot pan and brown the balls, being careful not to break them",
+        "time": "approx 5 mins"
+      },
+      {
+        "step": "Turn pan heat down and add the tinned tomatoes and a good pince of salt and pepper"
+      },
+      {
+        "step": "Add the mozzarella, ripped into chunks, and grate parmesan over the top"
+      },
+      { "step": "Put pan in oven to finish", "time": "15-20 minutes" }
+    ],
+    "tags": ["Jamie Oliver", "beef", "meat", "dinner"],
+    "serving": "Serve on warmed plates with spaghetti",
+    "source": {
+      "source": "Jamie Oliver. Naked Chef",
+      "url": "dsf"
+    }
+  },
+  {
+    "title": "Basic Bread",
+    "serves": "1 loaf",
+    "ingredients": [
+      { "name": "Plain flour", "quantity": "125g" },
+      { "name": "Bread flour", "quantity": "375g" },
+      { "name": "Sugar", "quantity": "1 tsp" },
+      { "name": "Salt", "quantity": "1 tsp" },
+      { "name": "Dry yeast", "quantity": "1 tsp" },
+      { "name": "Olive oil", "quantity": "1 tbsp" },
+      { "name": "Warm water", "quantity": "300ml" },
+      {
+        "name": "Extra plain flour to dust work surface",
+        "quantity": "dust as required"
+      }
+    ],
+    "method": [
+      { "step": "Combine all dry ingredients in a large bowl" },
+      { "step": "Add oil and water" },
+      {
+        "step": "Mix with hands in the bowl until most of the flour is in a ball"
+      },
+      {
+        "step": "Tip onto a floured surface and kneed mixing in any remaining flour",
+        "time": "approx 5 minutes"
+      },
+      {
+        "step": "Add a little oil to the bowl, and return the dough ball to it. Cover with a plate.",
+        "time": "1 hour"
+      },
+      {
+        "step": "Knock dough back and form into loaf shape. Add to loaf tin if using. Leave for 2nd proving",
+        "time": "45 mins - 1 hour"
+      },
+      {
+        "step": "Start oven - heat to 250°C. This should be ready by end of 2nd proving"
+      },
+      {
+        "step": "Gently put loaf into middle of oven, scoring if desired",
+        "time": "10 minutes"
+      },
+      { "step": "Turn oven down to 180°C", "time": "18 minutes" },
+      {
+        "step": "Take out of oven (and tin if using), leave to cool or munch it hot with lots of butter"
+      }
+    ],
+    "tags": ["bread", "everyday", "baking"],
+    "notes": ["See also pizza bases"]
+  },
+  {
+    "title": "Pizza base",
+    "serves": "4 individual pizzas and some doughballs",
+    "ingredients": [
+      { "name": "Plain flour", "quantity": "125g" },
+      { "name": "Bread flour", "quantity": "375g" },
+      { "name": "Sugar", "quantity": "1 tsp" },
+      { "name": "Salt", "quantity": "1 tsp" },
+      { "name": "Dry yeast", "quantity": "1 tsp" },
+      { "name": "Olive oil", "quantity": "1 tbsp" },
+      { "name": "Warm water", "quantity": "300ml" },
+      {
+        "name": "Extra plain flour to dust work surface",
+        "quantity": "dust as required"
+      }
+    ],
+    "method": [
+      { "step": "Combine all dry ingredients in a large bowl" },
+      { "step": "Add oil and water" },
+      {
+        "step": "Mix with hands in the bowl until most of the flour is in a ball"
+      },
+      {
+        "step": "Tip onto a floured surface and kneed mixing in any remaining flour",
+        "time": "approx 5 minutes"
+      },
+      {
+        "step": "Add a little oil to the bowl, and return the dough ball to it. Cover with a plate.",
+        "time": "1 hour"
+      },
+      {
+        "step": "Start oven - heat to 250°C. This should be ready by time doughballs / pizzas are ready"
+      },
+      {
+        "step": "Knock dough back and split into approx required 150g servings. Form remaining dough into doughballs"
+      },
+      {
+        "step": "Roll and/or pull servings into pizza shapes. Add toppings.",
+        "time": "10 minutes"
+      },
+      { "step": "Pop in oven, using light baking sheets", "time": "10 minutes" }
+    ],
+    "tags": ["bread", "pizza", "dinner"],
+    "notes": [
+      "Use extra fine flour for lighter pizza bases",
+      "Metal baking sheets tend to result in less crispy bases. Preheat them if using.",
+      "See also passata recipe"
+    ]
+  },
+  {
+    "title": "Pasata",
+    "serves": "",
+    "ingredients": [
+      { "name": "Onion", "quantity": "1", "prep": "Finely chopped" },
+      { "name": "Garlic", "quantity": "2 cloves", "prep": "Finely chopped" },
+      { "name": "Olive oil", "quantity": "2 tbsp" },
+      { "name": "Tinned toms", "quantity": "2 x 400g" },
+      { "name": "Sugar", "quantity": "1 tsp" },
+      { "name": "Salt", "quantity": "Pinch" },
+      { "name": "Pepper", "quantity": "Pinch" }
+    ],
+    "method": [
+      { "step": "Add oil to pan" },
+      { "step": "Gently sweat onion until translucent", "time": "10 mins" },
+      { "step": "Add garlic, and soften", "time": "2 mins" },
+      { "step": "Add toms, salt and pepper, and raise heat to just bubbling" },
+      { "step": "Reduce heat and simmer", "time": "30 mins" },
+      { "step": "Puree" }
+    ],
+    "tags": ["sauce", "pizza", "ragu", "sauce"],
+    "notes": [
+      "Can be used immediately or stored in a jar for a week, or, frozen (ice-cube trays are useful for this)"
+    ],
+    "serving": "Very versatile. Use as is with pasta or on pizza, or as the base for other sauces",
+    "source": {
+      "source": "Green Kids Cook - Jenny Chandler",
+      "url": ""
+    }
+  },
+  {
+    "title": "Chilli",
+    "serves": "4",
+    "ingredients": [
+      { "name": "Mince beef", "quantity": "500g" },
+      { "name": "Fresh chilli", "quantity": "1", "prep": "Finely sliced" },
+      { "name": "Onion", "quantity": "1", "prep": "Chopped" },
+      { "name": "Tin Toms", "quantity": "400g", "prep": "Chopped" },
+      { "name": "Tomatoe puree", "quantity": "1 tbsp" },
+      { "name": "Golden syrup", "quantity": "1 tbsp" },
+      { "name": "Marmite", "quantity": "1 tbsp" },
+      { "name": "Chilli powder", "quantity": "1 tsp to taste" },
+      {
+        "name": "Cayenee pepper",
+        "quantity": "1/2 tsp to taste",
+        "prep": "Optional"
+      },
+      {
+        "name": "Chipotle powder",
+        "quantity": "1 tsp to taste",
+        "prep": "Optional"
+      },
+      { "name": "Black pepper", "quantity": "Good pinch" }
+    ],
+    "method": [
+      { "step": "Add onion to a large pan and soften", "time": "5 mins" },
+      { "step": "Add sliced chilli", "time": "2 mins" },
+      { "step": "Add mince and brown", "time": "5 mins" },
+      { "step": "Add tin toms and raise heat", "time": "2 mins" },
+      {
+        "step": "Add and stir in tomatoe puree, golden syrup and marmite",
+        "time": "2 mins"
+      },
+      { "step": "Add spices and simmer", "time": "20 mins" }
+    ],
+    "tags": ["dinner", "meat", "beef"],
+    "notes": [
+      "Add a second tin of tomatoes and this will stretch to 7-8 servings"
+    ],
+    "serving": "Rice or bread and butter. Some people like to add a spoonful of yogurt",
+    "source": {
+      "source": "Old Watton secret recipe!",
+      "url": ""
+    }
+  },
+  {
+    "title": "Pancakes",
+    "serves": "Approx 30 pancakes",
+    "time": "30 minutes",
+    "ingredients": [
+      { "name": "White self-raising flour", "quantity": "250g" },
+      { "name": "Baking powder", "quantity": "1/2 tsp" },
+      { "name": "Caster sugar", "quantity": "25g" },
+      { "name": "Eggs", "quantity": "2" },
+      { "name": "Milk", "quantity": "275ml" },
+      { "name": "Unsalted butter", "quantity": "50g", "prep": "melted" },
+      { "name": "Butter for the pan" }
+    ],
+    "method": [
+      { "step": "Melt the butter slowly, so not to burn", "time": "3 mins" },
+      { "step": "Mix dry ingredients" },
+      { "step": "Beat eggs into milk" },
+      { "step": "Whisk milk/eggs into dry ingredients to make a rich batter" },
+      { "step": "Fold in melted butter" },
+      { "step": "Warm a non-stick pan and wipe with butter" },
+      {
+        "step": "Ladle as many spoons of batter as fit. Remember you need space for the flipping!"
+      },
+      {
+        "step": "When bubbles rise through the batter, flip them! They should be golden brown."
+      },
+      { "step": "Keep pancakes warm on a plate in a low oven" }
+    ],
+    "tags": ["breakfast", "snack", "camping"],
+    "notes": ["A 5ml calpol syringe makes perfect sized bleenies"],
+    "serving": "Serve with maple syrup, honey, jam, butter... Great cold",
+    "source": {
+      "source": "",
+      "url": ""
+    }
+  },
+  {
+    "title": "Crepes",
+    "serves": "4",
+    "ingredients": [
+      { "name": "Plain white flour", "quantity": "250g" },
+      { "name": "Eggs", "quantity": "2" },
+      { "name": "Milk", "quantity": "500ml" },
+      { "name": "Salt", "quantity": "A pinch" },
+      { "name": "Butter for the pan" }
+    ],
+    "method": [
+      { "step": "Plop everything into a blender" },
+      { "step": "Blend" },
+      { "step": "Warm a non-stick pan and add a dode of butter" },
+      { "step": "Ladle batter into pan - enough to thinly cover the bottom" },
+      {
+        "step": "When bubbles rise through the batter, flip them! They should be golden brown."
+      },
+      { "step": "Keep pancakes warm on a plate in a low oven" }
+    ],
+    "tags": ["breakfast", "camping"],
+    "serving": "Eat as the come, or serve the stack with lemon and sugar. Or Nutella.",
+    "source": {
+      "source": "",
+      "url": ""
+    }
+  },
+  {
+    "title": "Cullen Skink",
+    "serves": "4",
+    "time": "30 mins",
+    "ingredients": [
+      { "name": "Smoked haddock", "quantity": "300g", "prep": "Remove skin" },
+      {
+        "name": "Potatoes",
+        "quantity": "450g",
+        "prep": "Peel and medium  dice"
+      },
+      { "name": "Onion", "quantity": "1", "prep": "Finely chopped" },
+      { "name": "Leek", "quantity": "1", "prep": "Optional. Finely sliced" },
+      { "name": "Milk", "quantity": "200ml" },
+      { "name": "Veg stock", "quantity": "300ml" },
+      { "name": "Butter", "quantity": "50g" },
+      { "name": "Parsley", "quantity": "Small bunch", "prep": "Chopped" },
+      { "name": "Nutmeg", "quantity": "A light grating" }
+    ],
+    "method": [
+      { "step": "Gently poach haddock in pan", "time": "5-10 mins" },
+      {
+        "step": "Remove fish from milk and leave on plate to cool. Keep the milk!"
+      },
+      {
+        "step": "Melt butter in big pan and sweat onions with pinch of salt",
+        "time": "5 mins"
+      },
+      {
+        "step": "Add potatoes, stock and grating of nutmeg. Bring to boil then simmer.",
+        "time": "15 mins"
+      },
+      {
+        "step": "When potatoes are cooked, flake the fish into the pan and add the reserved milk."
+      },
+      {
+        "step": "Ensure all is warmed through. Do not boil.",
+        "time": "5 mins"
+      },
+      { "step": "Stir in chopped parsely" }
+    ],
+    "tags": ["soup", "stew", "fish", "scottish", "dinner"],
+    "notes": [""],
+    "serving": "Serve with fresh bread or tattie scones",
+    "source": {
+      "source": "",
+      "url": ""
+    }
+  },
+  {
+    "title": "Rosemary loaf cake",
+    "serves": "1",
+    "time": "20 mins prep",
+    "ingredients": [
+      { "name": "Unsalted butter", "quantity": "250g", "prep": "softened" },
+      { "name": "Golden caster sugar", "quantity": "200g" },
+      { "name": "Eggs", "quantity": "3 large" },
+      { "name": "Self-raising flour", "quantity": "210g" },
+      { "name": "Plain white four", "quantity": "90g" },
+      { "name": "Vanilla extract", "quantity": "1 tsp" },
+      {
+        "name": "Rosemary needles",
+        "quantity": "A stalk's worth",
+        "prep": "Chopped small"
+      },
+      { "name": "Milk", "quantity": "4 tbsp" },
+      { "name": "Sugar for sprinkling" }
+    ],
+    "method": [
+      { "step": "Heat oven to 170 C" },
+      { "step": "In a large bowl, creeam the butter" },
+      { "step": "Add the sugar and blend until pale and smooth" },
+      { "step": "Add eggs one at a time, each with a table spoon of flour" },
+      { "step": "Add vanilla extract" },
+      { "step": "Add the remaining flour and mix" },
+      { "step": "Fold in the rosemary" },
+      {
+        "step": "If required, thin the batter with milk until it is 'soft and dropping'."
+      },
+      {
+        "step": "Plop the batter into a loaf tin. Gently spread so it's kind of even"
+      },
+      { "step": "Spinkle with sugar" },
+      { "step": "Put into the oven and get the kettle on for a cuppa" }
+    ],
+    "tags": ["cake", "baking", "snack"],
+    "notes": ["Love Cake"],
+    "serving": "Slice and nom!",
+    "source": {
+      "source": "",
+      "url": ""
+    }
+  },
+  {
+    "title": "Banana loaf cake",
+    "serves": "1",
+    "time": "10mins prep. 1 hour cooking",
+    "ingredients": [
+      { "name": "Butter", "quantity": "100g", "prep": "Soften" },
+      { "name": "Caster sugar", "quantity": "175g" },
+      { "name": "Eggs", "quantity": "2" },
+      { "name": "Ripe bananas", "quantity": "2", "prep": "Mashed" },
+      { "name": "Self-raising flour", "quantity": "225g" },
+      { "name": "Baking powder", "quantity": "1tsp" },
+      { "name": "Milk", "quantity": "2tbsp" }
+    ],
+    "method": [
+      { "step": "Pre-heat oven to 180 C" },
+      { "step": "Grease tin with butter, if not silicon" },
+      { "step": "Mix all ingredients in a bowl", "time": "2 mins" },
+      { "step": "Pour mixture into tin" },
+      { "step": "Sprinkle with sugar", "optional": true },
+      { "step": "Pop into the oven", "time": "1 hour" }
+    ],
+    "tags": ["banana", "cake", "snack", "baking"],
+    "notes": ["Cake is cooked when golden brown and a skewer comes out clean"],
+    "serving": "Serve once cool. Good with butter!",
+    "source": {
+      "source": "Mary Berry",
+      "url": ""
+    }
+  },
+  {
+    "title": "Steak",
+    "serves": "",
+    "time": "3 mins",
+    "ingredients": [
+      { "name": "Beef steak", "quantity": "", "prep": "Lightly oil" }
+    ],
+    "method": [
+      {
+        "step": "Get griddle very hot, then wipe with a little oil",
+        "time": ""
+      },
+      { "step": "Lower steaks onto griddle. Do not move them!" },
+      { "step": "For rare, 90 seconds first side" },
+      { "step": "Turn steaks over. Do not move them!" },
+      { "step": "For rare, 90 seconds second side" },
+      { "step": "Remove from heat and rest on warm plate", "time": "2-5 mins" }
+    ],
+    "tags": ["beef", "dinner", "meat"],
+    "notes": [
+      "You can see the meat browning through as it cooks. Aim for a thin red line in the middle",
+      "For less rare, experiment with more time"
+    ],
+    "serving": "With dofenoir potatoes, salad, roast vegs, chips, or just on its own",
+    "source": {
+      "source": "Dada",
+      "url": ""
+    }
+  },
+  {
+    "title": "Tomato, Thyme red Lentil soup",
+    "serves": "4",
+    "time": "45 mins",
+    "ingredients": [
+      { "name": "Olive oil", "quantity": "2tbsp" },
+      { "name": "Onion", "quantity": "1", "prep": "Fine dice" },
+      { "name": "Garlic", "quantity": "2 cloves", "prep": "Crushed" },
+      {
+        "name": "Thyme / Rosemary",
+        "quantity": "10cm spring",
+        "prep": "Very finely chopped"
+      },
+      { "name": "Dried chilli flakes", "quantity": "Pinch", "optional": true },
+      { "name": "Dried red lentils", "quantity": "225g", "prep": "Rinse" },
+      { "name": "Tin toms", "quantity": "1" },
+      { "name": "Veg stock", "quantity": "1.2ltr" },
+      { "name": "Lemon zest & juice", "quantity": "1" },
+      { "name": "Creme fraiche", "quantity": "4tbsp", "optional": true },
+      { "name": "Salt", "quantity": "Pinch" }
+    ],
+    "method": [
+      { "step": "Sweat onion in large pan", "time": "10 mins" },
+      { "step": "Stir in herbs, chilli, garlic", "time": "2 mins" },
+      {
+        "step": "Add lentils, tomatoes, stock and bring to a simmer",
+        "time": "30 mins"
+      },
+      { "step": "When lentils are soft, add the lemon and serve" }
+    ],
+    "tags": ["soup", "veg", "lunch"],
+    "notes": ["camping"],
+    "serving": "Serve with a dollop of creme fraiche",
+    "source": {
+      "source": "Green Kids Cook - Jenny Chandler",
+      "url": ""
+    }
+  },
+  {
+    "title": "",
+    "serves": "",
+    "time": "",
+    "ingredients": [{ "name": "", "quantity": "", "prep": "" }],
+    "method": [{ "step": "", "time": "" }],
+    "tags": [""],
+    "notes": [""],
+    "serving": "",
+    "source": {
+      "source": "",
+      "url": ""
+    }
+  }
+]
