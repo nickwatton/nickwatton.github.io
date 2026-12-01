@@ -522,6 +522,72 @@
     }
   },
   {
+    "title": "Watton's Wheaty Waffles",
+    "printed": false,
+    "serves": "4",
+    "time": "",
+    "ingredients": [
+      { "name": "Self raising flour", "quantity": "300g", "prep": "" },
+      { "name": "Baking powder", "quantity": "2tsp", "prep": "" },
+      { "name": "Sugar", "quantity": "2tsp", "prep": "" },
+      { "name": "Eggs", "quantity": "2", "prep": "" },
+      { "name": "Milk", "quantity": "480ml", "prep": "" }
+    ],
+    "method": [
+      { "step": "Mix dry ingredients", "time": "" },
+      { "step": "Add milk and eggs to dry ingredients", "time": "" },
+      { "step": "Whisk until smooth", "time": "" },
+      { "step": "Preheat waffle iron", "time": "" },
+      { "step": "Lightly oil hot plates", "time": "" },
+      { "step": "Pour batter into waffle iron and cook until golden", "time": "7-8 mins" },
+      { "step": "Put oven on to low heat", "time": "" },
+      { "step": "Keep cooked waffles in the warm oven until ready to serve", "time": "" }
+    ],
+    "tags": ["breakfast"],
+    "notes": ["About 10 minutes to prep, allow 7-8 minutes per two waffles"],
+    "serving": "Add honey or syrup to taste",
+    "source": {
+      "source": "",
+      "url": ""
+    }
+  },
+  {
+    "title": "One-pot Dalkeith Chicken Rice",
+    "printed": false,
+    "serves": "4",
+    "time": "",
+    "ingredients": [
+      { "name": "Smoked paprika", "quantity": "3 tsp", "prep": "" },
+      { "name": "Ground cumin", "quantity": "2 tsp", "prep": "" },
+      { "name": "Dried mixed herbs", "quantity": "3 tsp", "prep": "" },
+      { "name": "Chicken breasts", "quantity": "4", "prep": "" },
+      { "name": "Onion", "quantity": "1", "prep": "Chopped" },
+      { "name": "Carrots", "quantity": "2", "prep": "Chopped" },
+      { "name": "Garlic", "quantity": "3 cloves", "prep": "Chopped" },
+      { "name": "Rice", "quantity": "1 large cup", "prep": "" },
+      { "name": "Chicken stock cube", "quantity": "1/2 cube", "prep": "" },
+      { "name": "Oil", "quantity": "Good lug", "prep": "" },
+      { "name": "Lemon", "quantity": "Juice of 1", "prep": "Garnish" },
+      { "name": "Fresh parsley", "quantity": "", "prep": "Garnish" }
+    ],
+    "method": [
+      { "step": "Mix dry ingredients and coat chicken", "time": "" },
+      { "step": "Heat a good lug of oil in a pan and cook chicken", "time": "approx 8 mins" },
+      { "step": "Set chicken aside", "time": "" },
+      { "step": "Using the same pan, fry onions, then add the other veg", "time": "3-4 mins + 1 min" },
+      { "step": "Add a splash of water, then add rice and coat", "time": "1 min" },
+      { "step": "Add water (2x rice volume) and stock cube. Bring to the boil, then reduce to a simmer", "time": "" },
+      { "step": "Put chicken on top, with its juices. Cover", "time": "approx 15 mins" }
+    ],
+    "tags": ["chicken", "rice", "one-pot", "dinner"],
+    "notes": [""],
+    "serving": "Serve on warm bowl-plates.Garnish with lemon and parsley",
+    "source": {
+      "source": "",
+      "url": ""
+    }
+  },
+  {
     "title": "",
     "printed": false,
     "serves": "",
