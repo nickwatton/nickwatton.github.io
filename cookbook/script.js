@@ -102,9 +102,25 @@ const recipeContent = (recipe) =>
   renderBlocks(h("div", { className: "recipe-content" }), recipeBlocks(recipe));
 
 // Web view
+// Hash links are lowercase slugs (letters, digits and hyphens only) so they never need percent-encoding.
+// Incoming hashes are slugged the same way, so typed or older (%20, mixed case) links keep working.
+const slug = (text) =>
+  text
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+const recipeHash = (recipe) => `#${slug(recipe.title)}`;
+
 const currentRecipe = () => {
-  const title = decodeURIComponent(location.hash.slice(1));
-  return recipes.find((recipe) => recipe.title === title);
+  let target;
+  try {
+    target = slug(decodeURIComponent(location.hash.slice(1)));
+  } catch {
+    return undefined;
+  }
+  return target && recipes.find((recipe) => slug(recipe.title) === target);
 };
 
 const matchesQuery = (recipe) => {
@@ -165,7 +181,7 @@ const renderList = () => {
         "li",
         {},
         h("a", {
-          href: `#${encodeURIComponent(recipe.title)}`,
+          href: recipeHash(recipe),
           textContent: recipe.title,
           ariaCurrent: recipe === active ? "page" : "false",
         }),

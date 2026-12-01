@@ -1,12 +1,12 @@
 [
   {
-    "title": "Mediteranian Chicken with potatoes",
+    "title": "Mediterranean Chicken with potatoes",
     "serves": "44",
     "ingredients": [
       { "name": "Olive oil", "quantity": "1 tbsp" },
       { "name": "Chicken joint", "quantity": "1 per person" },
       { "name": "Onion", "quantity": "1", "prep": "Diced" },
-      { "name": "Garlic", "quantity": "2 colves", "prep": "Sliced" },
+      { "name": "Garlic", "quantity": "2 cloves", "prep": "Sliced" },
       { "name": "Tin Toms", "quantity": "400g" },
       { "name": "Stock", "quantity": "250g" },
       { "name": "Dried herbs", "quantity": "1 tsp" },
@@ -34,7 +34,7 @@
     "serving": "Simply plate up"
   },
   {
-    "title": "Meatballs",
+    "title": "Meatballs with spaghetti",
     "serves": 4,
     "time": "45 mins",
     "ingredients": [
@@ -50,7 +50,7 @@
       { "name": "Pepper", "quantity": "To taste" },
       { "name": "Tin Toms", "quantity": "2 x 400g" },
       { "name": "Onion", "quantity": "Half", "prep": "Finely chopped" },
-      { "name": "Garlic", "quantity": "2 colves", "prep": "Finely chopped" },
+      { "name": "Garlic", "quantity": "2 cloves", "prep": "Finely chopped" },
       { "name": "Mustard", "quantity": "1 tsp" }
     ],
     "method": [
@@ -80,7 +80,7 @@
     "serving": "Serve on warmed plates with spaghetti",
     "source": {
       "source": "Jamie Oliver. Naked Chef",
-      "url": "dsf"
+      "url": ""
     }
   },
   {
@@ -182,7 +182,7 @@
     ]
   },
   {
-    "title": "Pasata",
+    "title": "Passata",
     "serves": "",
     "ingredients": [
       { "name": "Onion", "quantity": "1", "prep": "Finely chopped" },
@@ -285,7 +285,7 @@
       { "step": "Keep pancakes warm on a plate in a low oven" }
     ],
     "tags": ["breakfast", "snack", "camping"],
-    "notes": ["A 5ml calpol syringe makes perfect sized bleenies"],
+    "notes": ["A 5ml Calpol syringe makes perfect sized bleenies"],
     "serving": "Serve with maple syrup, honey, jam, butter... Great cold",
     "source": {
       "source": "",
@@ -313,7 +313,7 @@
       { "step": "Keep pancakes warm on a plate in a low oven" }
     ],
     "tags": ["breakfast", "camping"],
-    "serving": "Eat as the come, or serve the stack with lemon and sugar. Or Nutella.",
+    "serving": "Eat as they come, or serve the stack with lemon and sugar. Or Nutella.",
     "source": {
       "source": "",
       "url": ""
@@ -355,10 +355,10 @@
         "step": "When potatoes are cooked, flake the fish into the pan and add the reserved milk."
       },
       {
-        "step": "Ensure all is warmed through. Do not boil.",
+        "step": "Ensure all is warmed through. Do not boil!",
         "time": "5 mins"
       },
-      { "step": "Stir in chopped parsely" }
+      { "step": "Stir in chopped parsley" }
     ],
     "tags": ["soup", "stew", "fish", "scottish", "dinner"],
     "notes": [""],
@@ -389,7 +389,7 @@
     ],
     "method": [
       { "step": "Heat oven to 170 C" },
-      { "step": "In a large bowl, creeam the butter" },
+      { "step": "In a large bowl, cream the butter" },
       { "step": "Add the sugar and blend until pale and smooth" },
       { "step": "Add eggs one at a time, each with a table spoon of flour" },
       { "step": "Add vanilla extract" },
@@ -464,7 +464,7 @@
       "You can see the meat browning through as it cooks. Aim for a thin red line in the middle",
       "For less rare, experiment with more time"
     ],
-    "serving": "With dofenoir potatoes, salad, roast vegs, chips, or just on its own",
+    "serving": "With dauphinoise potatoes, salad, roast vegs, chips, or just on its own",
     "source": {
       "source": "Dada",
       "url": ""
@@ -502,7 +502,7 @@
     ],
     "tags": ["soup", "veg", "lunch"],
     "notes": ["camping"],
-    "serving": "Serve with a dollop of creme fraiche",
+    "serving": "Serve with a dollop of crème fraîche",
     "source": {
       "source": "Green Kids Cook - Jenny Chandler",
       "url": ""
