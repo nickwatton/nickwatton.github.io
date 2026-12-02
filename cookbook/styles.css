@@ -145,12 +145,23 @@ body {
   border-radius: 0.25rem;
 }
 
+.tag-filter {
+  margin-top: 0.75rem;
+}
+
+.tag-filter summary {
+  font-size: 0.875rem;
+  cursor: pointer;
+}
+
 .printed-filter {
   display: flex;
   align-items: center;
   gap: 0.5rem;
   margin-top: 0.75rem;
+  padding-bottom: 1.25rem;
   font-size: 0.875rem;
+  border-bottom: 2px solid var(--accent);
   cursor: pointer;
 }
 
@@ -165,12 +176,6 @@ body {
   display: flex;
   flex-wrap: wrap;
   gap: 0.375rem;
-}
-
-.tags {
-  margin-bottom: 0;
-  padding-bottom: 1.25rem;
-  border-bottom: 2px solid var(--accent);
 }
 
 .chip {

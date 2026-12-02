@@ -81,8 +81,7 @@
     "tags": ["Jamie Oliver", "beef", "meat", "dinner"],
     "serving": "Serve on warmed plates with spaghetti",
     "source": {
-      "source": "Jamie Oliver. Naked Chef",
-      "url": ""
+      "source": "Jamie Oliver. Naked Chef"
     }
   },
   {
@@ -188,7 +187,6 @@
   {
     "title": "Passata",
     "printed": true,
-    "serves": "",
     "ingredients": [
       { "name": "Onion", "quantity": "1", "prep": "Finely chopped" },
       { "name": "Garlic", "quantity": "2 cloves", "prep": "Finely chopped" },
@@ -212,8 +210,7 @@
     ],
     "serving": "Very versatile. Use as is with pasta or on pizza, or as the base for other sauces",
     "source": {
-      "source": "Green Kids Cook - Jenny Chandler",
-      "url": ""
+      "source": "Green Kids Cook - Jenny Chandler"
     }
   },
   {
@@ -258,8 +255,7 @@
     ],
     "serving": "Rice or bread and butter. Some people like to add a spoonful of yogurt",
     "source": {
-      "source": "Old Watton secret recipe!",
-      "url": ""
+      "source": "Old Watton secret recipe!"
     }
   },
   {
@@ -293,11 +289,7 @@
     ],
     "tags": ["breakfast", "snack", "camping"],
     "notes": ["A 5ml Calpol syringe makes perfect sized bleenies"],
-    "serving": "Serve with maple syrup, honey, jam, butter... Great cold",
-    "source": {
-      "source": "",
-      "url": ""
-    }
+    "serving": "Serve with maple syrup, honey, jam, butter... Great cold"
   },
   {
     "title": "Crepes",
@@ -321,11 +313,7 @@
       { "step": "Keep pancakes warm on a plate in a low oven" }
     ],
     "tags": ["breakfast", "camping"],
-    "serving": "Eat as they come, or serve the stack with lemon and sugar. Or Nutella.",
-    "source": {
-      "source": "",
-      "url": ""
-    }
+    "serving": "Eat as they come, or serve the stack with lemon and sugar. Or Nutella."
   },
   {
     "title": "Cullen Skink",
@@ -370,12 +358,7 @@
       { "step": "Stir in chopped parsley" }
     ],
     "tags": ["soup", "stew", "fish", "scottish", "dinner"],
-    "notes": [""],
-    "serving": "Serve with fresh bread or tattie scones",
-    "source": {
-      "source": "",
-      "url": ""
-    }
+    "serving": "Serve with fresh bread or tattie scones"
   },
   {
     "title": "Rosemary loaf cake",
@@ -416,11 +399,7 @@
     ],
     "tags": ["cake", "baking", "snack"],
     "notes": ["Love Cake"],
-    "serving": "Slice and nom!",
-    "source": {
-      "source": "",
-      "url": ""
-    }
+    "serving": "Slice and nom!"
   },
   {
     "title": "Banana loaf cake",
@@ -448,22 +427,19 @@
     "notes": ["Cake is cooked when golden brown and a skewer comes out clean"],
     "serving": "Serve once cool. Good with butter!",
     "source": {
-      "source": "Mary Berry",
-      "url": ""
+      "source": "Mary Berry"
     }
   },
   {
     "title": "Steak",
     "printed": true,
-    "serves": "",
     "time": "3 mins",
     "ingredients": [
-      { "name": "Beef steak", "quantity": "", "prep": "Lightly oil" }
+      { "name": "Beef steak", "prep": "Lightly oil" }
     ],
     "method": [
       {
-        "step": "Get griddle very hot, then wipe with a little oil",
-        "time": ""
+        "step": "Get griddle very hot, then wipe with a little oil"
       },
       { "step": "Lower steaks onto griddle. Do not move them!" },
       { "step": "For rare, 90 seconds first side" },
@@ -478,8 +454,7 @@
     ],
     "serving": "With dauphinoise potatoes, salad, roast vegs, chips, or just on its own",
     "source": {
-      "source": "Dada",
-      "url": ""
+      "source": "Dada"
     }
   },
   {
@@ -517,74 +492,362 @@
     "notes": ["camping"],
     "serving": "Serve with a dollop of crème fraîche",
     "source": {
-      "source": "Green Kids Cook - Jenny Chandler",
-      "url": ""
+      "source": "Green Kids Cook - Jenny Chandler"
     }
   },
   {
     "title": "Watton's Wheaty Waffles",
     "printed": false,
     "serves": "4",
-    "time": "",
     "ingredients": [
-      { "name": "Self raising flour", "quantity": "300g", "prep": "" },
-      { "name": "Baking powder", "quantity": "2tsp", "prep": "" },
-      { "name": "Sugar", "quantity": "2tsp", "prep": "" },
-      { "name": "Eggs", "quantity": "2", "prep": "" },
-      { "name": "Milk", "quantity": "480ml", "prep": "" }
+      { "name": "Self raising flour", "quantity": "300g" },
+      { "name": "Baking powder", "quantity": "2tsp" },
+      { "name": "Sugar", "quantity": "2tsp" },
+      { "name": "Eggs", "quantity": "2" },
+      { "name": "Milk", "quantity": "480ml" }
     ],
     "method": [
-      { "step": "Mix dry ingredients", "time": "" },
-      { "step": "Add milk and eggs to dry ingredients", "time": "" },
-      { "step": "Whisk until smooth", "time": "" },
-      { "step": "Preheat waffle iron", "time": "" },
-      { "step": "Lightly oil hot plates", "time": "" },
+      { "step": "Mix dry ingredients" },
+      { "step": "Add milk and eggs to dry ingredients" },
+      { "step": "Whisk until smooth" },
+      { "step": "Preheat waffle iron" },
+      { "step": "Lightly oil hot plates" },
       { "step": "Pour batter into waffle iron and cook until golden", "time": "7-8 mins" },
-      { "step": "Put oven on to low heat", "time": "" },
-      { "step": "Keep cooked waffles in the warm oven until ready to serve", "time": "" }
+      { "step": "Put oven on to low heat" },
+      { "step": "Keep cooked waffles in the warm oven until ready to serve" }
     ],
     "tags": ["breakfast"],
     "notes": ["About 10 minutes to prep, allow 7-8 minutes per two waffles"],
-    "serving": "Add honey or syrup to taste",
-    "source": {
-      "source": "",
-      "url": ""
-    }
+    "serving": "Add honey or syrup to taste"
   },
   {
     "title": "One-pot Dalkeith Chicken Rice",
     "printed": false,
     "serves": "4",
-    "time": "",
     "ingredients": [
-      { "name": "Smoked paprika", "quantity": "3 tsp", "prep": "" },
-      { "name": "Ground cumin", "quantity": "2 tsp", "prep": "" },
-      { "name": "Dried mixed herbs", "quantity": "3 tsp", "prep": "" },
-      { "name": "Chicken breasts", "quantity": "4", "prep": "" },
+      { "name": "Smoked paprika", "quantity": "3 tsp" },
+      { "name": "Ground cumin", "quantity": "2 tsp" },
+      { "name": "Dried mixed herbs", "quantity": "3 tsp" },
+      { "name": "Chicken breasts", "quantity": "4" },
       { "name": "Onion", "quantity": "1", "prep": "Chopped" },
       { "name": "Carrots", "quantity": "2", "prep": "Chopped" },
       { "name": "Garlic", "quantity": "3 cloves", "prep": "Chopped" },
-      { "name": "Rice", "quantity": "1 large cup", "prep": "" },
-      { "name": "Chicken stock cube", "quantity": "1/2 cube", "prep": "" },
-      { "name": "Oil", "quantity": "Good lug", "prep": "" },
+      { "name": "Rice", "quantity": "1 large cup" },
+      { "name": "Chicken stock cube", "quantity": "1/2 cube" },
+      { "name": "Oil", "quantity": "Good lug" },
       { "name": "Lemon", "quantity": "Juice of 1", "prep": "Garnish" },
-      { "name": "Fresh parsley", "quantity": "", "prep": "Garnish" }
+      { "name": "Fresh parsley", "prep": "Garnish" }
     ],
     "method": [
-      { "step": "Mix dry ingredients and coat chicken", "time": "" },
+      { "step": "Mix dry ingredients and coat chicken" },
       { "step": "Heat a good lug of oil in a pan and cook chicken", "time": "approx 8 mins" },
-      { "step": "Set chicken aside", "time": "" },
+      { "step": "Set chicken aside" },
       { "step": "Using the same pan, fry onions, then add the other veg", "time": "3-4 mins + 1 min" },
       { "step": "Add a splash of water, then add rice and coat", "time": "1 min" },
-      { "step": "Add water (2x rice volume) and stock cube. Bring to the boil, then reduce to a simmer", "time": "" },
+      { "step": "Add water (2x rice volume) and stock cube. Bring to the boil, then reduce to a simmer" },
       { "step": "Put chicken on top, with its juices. Cover", "time": "approx 15 mins" }
     ],
     "tags": ["chicken", "rice", "one-pot", "dinner"],
-    "notes": [""],
-    "serving": "Serve on warm bowl-plates.Garnish with lemon and parsley",
+    "serving": "Serve on warm bowl-plates.Garnish with lemon and parsley"
+  },
+  {
+    "title": "Tikka masala paste",
+    "printed": false,
+    "ingredients": [
+      { "name": "Garlic", "quantity": "2 cloves" },
+      { "name": "Fresh root ginger", "quantity": "Thumb-sized piece" },
+      { "name": "Cayenne pepper", "quantity": "1 tsp" },
+      { "name": "Smoked paprika", "quantity": "1 tbsp" },
+      { "name": "Garam masala", "quantity": "2 tsp" },
+      { "name": "Sea salt", "quantity": "1/2 tsp" },
+      { "name": "Groundnut oil", "quantity": "2 tbsp" },
+      { "name": "Tomato purée", "quantity": "2 tbsp" },
+      { "name": "Fresh red chillies", "quantity": "2" },
+      { "name": "Fresh coriander", "quantity": "Small bunch" },
+      { "name": "Desiccated coconut", "quantity": "1 tbsp" },
+      { "name": "Ground almonds", "quantity": "2 tbsp" },
+      { "name": "Cumin seeds", "quantity": "1 tsp", "prep": "Toasted" },
+      { "name": "Coriander seeds", "quantity": "1 tsp", "prep": "Toasted" }
+    ],
+    "method": [
+      { "step": "Toast the cumin and coriander seeds" },
+      { "step": "Blitz all ingredients together into a paste" }
+    ],
+    "tags": ["paste", "curry", "sauce", "Jamie Oliver"],
+    "notes": ["It's okay to leave out the almonds and coconut"],
     "source": {
-      "source": "",
-      "url": ""
+      "source": "Jamie Oliver - Ministry of Food"
+    }
+  },
+  {
+    "title": "Chicken Tikka Masala",
+    "printed": false,
+    "serves": "4-6",
+    "ingredients": [
+      { "name": "Skinless chicken breasts", "quantity": "4", "prep": "Sliced lengthways into 2cm strips" },
+      { "name": "Medium onions", "quantity": "2", "prep": "Peeled, halved and finely sliced" },
+      { "name": "Fresh red chilli", "quantity": "1", "prep": "Finely sliced" },
+      { "name": "Fresh root ginger", "quantity": "Thumb-sized piece", "prep": "Peeled and finely sliced" },
+      { "name": "Fresh coriander", "quantity": "Small bunch", "prep": "Leaves picked and set aside, stalks finely chopped" },
+      { "name": "Groundnut or vegetable oil", "quantity": "Couple of lugs" },
+      { "name": "Butter", "quantity": "Knob" },
+      { "name": "Tikka masala curry paste", "quantity": "1/2 x 283g jar of Patak's, or homemade tikka masala paste" },
+      { "name": "Sea salt", "quantity": "To taste" },
+      { "name": "Black pepper", "quantity": "To taste", "prep": "Freshly ground" },
+      { "name": "Chopped tomatoes", "quantity": "1 x 400g tin" },
+      { "name": "Coconut milk", "quantity": "1 x 400ml tin" },      { "name": "Lemon", "quantity": "1", "prep": "Cut into wedges" }
+    ],
+    "method": [
+      { "step": "Heat a large casserole-type pan on a medium to high heat. Add oil and the butter" },
+      { "step": "Add the onions, chilli, ginger and coriander stalks and cook until softened and golden", "time": "10 mins" },
+      { "step": "Add the tikka masala paste and the chicken strips. Stir well to coat and season with salt and pepper" },
+      { "step": "Add the tomatoes and coconut milk and stir" },
+      { "step": "Bring to the boil, then reduce heat and simmer with the lid on. Check regularly and add extra water if necessary", "time": "20 mins" },
+      { "step": "When the meat is tender and cooked, taste and season carefully with more salt and pepper" }
+    ],
+    "tags": ["chicken", "curry", "dinner", "Jamie Oliver"],
+    "notes": ["See Tikka masala paste recipe"],
+    "serving": "Serve with fluffy rice and a few spoonfuls of yoghurt on top. Sprinkle with coriander leaves",
+    "source": {
+      "source": "Jamie Oliver - Ministry of Food"
+    }
+  },
+  {
+    "title": "Vegetable Bhajis",
+    "printed": false,
+    "serves": "4-6",
+    "ingredients": [
+      { "name": "Large carrots", "quantity": "2", "prep": "Peeled and finely grated" },
+      { "name": "Fresh root ginger", "quantity": "10cm piece", "prep": "Peeled and finely grated" },
+      { "name": "Medium red onions", "quantity": "2", "prep": "Finely grated" },
+      { "name": "Fresh red chillies", "quantity": "2-3", "prep": "Finely chopped, to taste" },
+      { "name": "Fresh coriander", "quantity": "Large bunch", "prep": "Leaves and stalks roughly chopped" },
+      { "name": "Mustard seeds", "quantity": "2 tsp" },
+      { "name": "Turmeric", "quantity": "1 tsp" },
+      { "name": "Cumin seeds", "quantity": "1 heaped tsp" },
+      { "name": "Sea salt", "quantity": "2 tsp" },
+      { "name": "Self-raising flour", "quantity": "125g" },
+      { "name": "Cold water", "quantity": "125ml" },
+      { "name": "Vegetable oil", "quantity": "1 litre", "prep": "For frying" },
+      { "name": "Potato", "quantity": "1 piece", "prep": "To test the oil temperature" },
+      { "name": "Lemon", "quantity": "Juice of 1" },
+      { "name": "Limes", "quantity": "2", "prep": "Cut into wedges" }
+    ],
+    "method": [
+      { "step": "Put the carrots, ginger and red onions into a large bowl" },
+      { "step": "Add the chillies, then the mustard seeds, turmeric, cumin seeds, salt and chopped coriander" },
+      { "step": "Add the flour and cold water and scrunch together well with your hands into a thick mixture" },
+      { "step": "Heat the oil in a deep fat fryer or large pan on a medium to high heat. Drop in the piece of potato: when it floats and sizzles the oil is ready. Remove the potato" },
+      { "step": "Press a tablespoon of mixture together tightly and lower carefully into the hot oil. Repeat until several are in" },
+      { "step": "Cook until crispy and golden, then drain on kitchen paper", "time": "5 mins" },
+      { "step": "Sprinkle with a little salt and a squeeze of lemon or lime juice. Repeat until all the mixture is used" }
+    ],
+    "tags": ["veg", "curry", "side", "snack", "Jamie Oliver"],
+    "notes": ["Always make fresh and eat immediately. Other veg work too: grated sweet potato, finely sliced peppers, leeks, or chickpeas instead of carrots"],
+    "serving": "Serve on a big platter with lime wedges. Eat at once!",
+    "source": {
+      "source": "Jamie Oliver - Ministry of Food"
+    }
+  },
+  {
+    "title": "Chicken Fajitas",
+    "printed": false,
+    "serves": "4",
+    "time": "19 mins",
+    "ingredients": [
+      { "name": "Red pepper", "quantity": "1", "prep": "Halved, deseeded and cut into thin strips" },
+      { "name": "Medium red onion", "quantity": "1", "prep": "Peeled, halved and finely sliced" },
+      { "name": "Skinless, boneless chicken breasts", "quantity": "4", "prep": "Cut lengthways into long strips, similar size to the pepper strips" },
+      { "name": "Smoked paprika", "quantity": "2 tsp" },
+      { "name": "Ground cumin", "quantity": "Pinch" },
+      { "name": "Limes", "quantity": "2" },
+      { "name": "Olive oil", "quantity": "Lug, plus extra drizzles" },
+      { "name": "Sea salt", "quantity": "To taste" },
+      { "name": "Black pepper", "quantity": "To taste", "prep": "Freshly ground" },
+      { "name": "Flour tortillas", "quantity": "8" },
+      { "name": "Sour cream or natural yoghurt", "quantity": "1 x 150ml tub" },
+      { "name": "Guacamole", "quantity": "1 x 230g tub" },
+      { "name": "Salsa", "quantity": "Salsa recipe or a tub" },
+      { "name": "Cheddar cheese", "quantity": "200g", "prep": "Grated" }
+    ],
+    "method": [
+      { "step": "Put a griddle pan on a high heat" },
+      { "step": "Put the peppers, onion and chicken into a bowl with the paprika and cumin. Squeeze over the juice of half a lime, drizzle over a lug of olive oil, season with salt and pepper and mix well. Set aside to marinate", "time": "5 mins" },
+      { "step": "Cook the pepper, onion and chicken in the hot pan using tongs. Keep turning so they lightly chargrill without burning, until the chicken is golden and cooked through", "time": "6-8 mins" },
+      { "step": "Warm the tortillas in oven at 180°C for 10 mins", "time": "10 mins" }
+    ],
+    "tags": ["chicken", "mexican", "dinner", "Jamie Oliver"],
+    "notes": ["A drizzle of extra oil now and then keeps the chicken and peppers shiny"],
+    "serving": "Serve with sour cream, guacamole, Cheddar, and the salsa",
+    "source": {
+      "source": "Jamie Oliver - Ministry of Food"
+    }
+  },
+  {
+    "title": "Salsa - for Fajitas",
+    "printed": false,
+    "serves": "4",
+    "ingredients": [
+      { "name": "Fresh red chilli", "quantity": "1", "prep": "Finely chopped, to taste" },
+      { "name": "Ripe cherry tomatoes", "quantity": "15", "prep": "Finely chopped" },
+      { "name": "Fresh coriander", "quantity": "Small bunch", "prep": "Finely chopped, stalks and all" },
+      { "name": "Sea salt", "quantity": "Good pinch" },
+      { "name": "Black pepper", "quantity": "Good pinch", "prep": "Freshly ground" },
+      { "name": "Lime", "quantity": "Juice of 1" },
+      { "name": "Extra virgin olive oil", "quantity": "Good lug" }
+    ],
+    "method": [
+      { "step": "Finely chop the chilli, tomatoes and coriander (stalks and all)" },
+      { "step": "Put the chilli and tomatoes into a bowl with a good pinch of salt and pepper and the juice of 1 lime" },
+      { "step": "Add a good lug of extra virgin olive oil, then stir in the chopped coriander" }
+    ],
+    "tags": ["sauce", "mexican", "side", "Jamie Oliver"],
+    "serving": "Serve alongside fajitas",
+    "source": {
+      "source": "Jamie Oliver - Ministry of Food"
+    }
+  },
+  {
+    "title": "Thai Green Curry Paste",
+    "printed": false,
+    "serves": "2",
+    "ingredients": [
+      { "name": "Lemongrass", "quantity": "2 stalks", "prep": "Outer leaves discarded, woody ends trimmed, stalks bashed" },
+      { "name": "Spring onions", "quantity": "4", "prep": "Trimmed" },
+      { "name": "Fresh green chillies", "quantity": "3", "prep": "Halved and deseeded" },
+      { "name": "Garlic", "quantity": "4 cloves", "prep": "Peeled and roughly chopped" },
+      { "name": "Fresh root ginger", "quantity": "Thumb-sized piece", "prep": "Peeled and roughly chopped" },
+      { "name": "Fresh coriander", "quantity": "Large bunch", "prep": "A few sprigs set aside for serving" },
+      { "name": "Coriander seeds", "quantity": "1 tsp" },
+      { "name": "Lime leaves", "quantity": "8", "prep": "Fresh or dried", "optional": true },
+      { "name": "Soy sauce", "quantity": "3 tbsp" },
+      { "name": "Fish sauce", "quantity": "1 tbsp" }
+    ],
+    "method": [
+      { "step": "Trim the lemongrass stalks, peel back and discard the outer leaves, and crush the stalks by bashing them with the heel of your hand or a rolling pin" },
+      { "step": "Trim the spring onions, halve and deseed the green chillies, and peel and roughly chop the garlic and ginger" },
+      { "step": "Set aside a few sprigs of coriander. Whiz the rest in a food processor with the lemongrass stalks, spring onions, chillies, garlic, ginger, coriander seeds and lime leaves (if using) until finely chopped" },
+      { "step": "While whizzing, pour in the soy sauce and fish sauce and blitz again until smooth" }
+    ],
+    "tags": ["paste", "curry", "sauce", "Jamie Oliver"],
+    "notes": ["If you don't have a food processor, chop everything by hand as finely as you can - it takes a while but is worth it"],
+    "source": {
+      "source": "Jamie Oliver - Ministry of Food"
+    }
+  },
+  {
+    "title": "Thai Green Curry",
+    "printed": false,
+    "serves": "4",
+    "ingredients": [
+      { "name": "Fresh red chilli", "quantity": "1/2", "prep": "Finely chopped" },
+      { "name": "Groundnut oil", "quantity": "1 tbsp" },
+      { "name": "Sesame oil", "quantity": "1 tbsp" },
+      { "name": "Chicken breasts", "quantity": "4", "prep": "Sliced lengthways into 2cm strips" },
+      { "name": "Thai green curry paste", "quantity": "All of the paste recipe" },
+      { "name": "Coconut milk", "quantity": "1 x 400ml tin" },
+      { "name": "Mangetouts", "quantity": "Handful" },
+      { "name": "Soy sauce", "quantity": "To taste" },
+      { "name": "Lime", "quantity": "1" },
+      { "name": "Fresh coriander", "quantity": "A few sprigs", "prep": "Leaves picked, for serving" }
+    ],
+    "method": [
+      { "step": "Place a large pan or wok over a high heat. When really hot, add the groundnut and sesame oils, swirl around, then carefully drop in the chicken and green curry paste and stir-fry", "time": "8 mins" },
+      { "step": "Pour in the coconut milk and add the mangetouts. Give it a good stir, bring to the boil and cook", "time": "A few mins" },
+      { "step": "Taste and add a bit more soy sauce if needed" },
+      { "step": "Push down on the lime and roll it around to get the juices going, cut it in half and squeeze the juice into the pan" }
+    ],
+    "tags": ["chicken", "curry", "thai", "dinner", "Jamie Oliver"],
+    "notes": ["Optional: add a large bunch of asparagus. Snap off and discard the woody ends, slice the stalks finely lengthways (or run through a runner bean slicer) and stir-fry for 30 seconds after the chicken, before adding the coconut milk"],
+    "serving": "Sprinkle with the coriander leaves and chopped red chilli. Serve with fluffy lime and coriander rice (see pages 95-6)",
+    "source": {
+      "source": "Jamie Oliver - Ministry of Food"
+    }
+  },
+  {
+    "title": "Fresh Gingerbread with Lemon Icing",
+    "printed": false,
+    "serves": "20 squares",
+    "ingredients": [
+      { "name": "Unsalted butter", "quantity": "150g", "prep": "For the gingerbread" },
+      { "name": "Dark muscovado sugar", "quantity": "125g" },
+      { "name": "Golden syrup", "quantity": "200g" },
+      { "name": "Black treacle", "quantity": "200g" },
+      { "name": "Fresh ginger", "quantity": "2 tsp", "prep": "Finely grated" },
+      { "name": "Ground cinnamon", "quantity": "1 tsp" },
+      { "name": "Milk", "quantity": "250ml" },
+      { "name": "Large eggs", "quantity": "2", "prep": "Beaten to mix" },
+      { "name": "Bicarbonate of soda", "quantity": "1 tsp", "prep": "Dissolved in 2 tbsp warm water" },
+      { "name": "Plain flour", "quantity": "300g" },
+      { "name": "Lemon juice", "quantity": "1 tbsp", "prep": "For the icing" },
+      { "name": "Icing sugar", "quantity": "175g", "prep": "Sieved. For the icing" },
+      { "name": "Warm water", "quantity": "1 tbsp", "prep": "For the icing" }
+    ],
+    "method": [
+      { "step": "Preheat the oven to 170°C. Grease and line a roasting tin, approx 30 x 20 x 5cm, with baking parchment or foil" },
+      { "step": "In a saucepan, melt the butter with the sugar, golden syrup, treacle, ginger and cinnamon" },
+      { "step": "Off the heat, add the milk, eggs and bicarbonate of soda in its water" },
+      { "step": "Measure the flour into a bowl and pour in the liquid ingredients, beating until well mixed (it will be a very liquid batter)" },
+      { "step": "Pour into the tin and bake until risen and firm. Don't overcook: it is nicer a little stickier, and will carry on cooking as it cools", "time": "45-60 mins" },
+      { "step": "Leave to cool completely" },
+      { "step": "Icing: whisk the lemon juice into the icing sugar first, then gradually add the water. You want a good, thick icing, so go cautiously and don't add all the water if not needed" },
+      { "step": "Spread the icing over the cooled gingerbread with a palette knife and leave to set before cutting into 20 squares" }
+    ],
+    "tags": ["cake", "baking", "snack", "ginger"],
+    "source": {
+      "source": "Nigella Lawson - How To Be A Domestic Goddess"
+    }
+  },
+  {
+    "title": "Black Cake",
+    "printed": false,
+    "parts": [
+      {
+        "title": "The fruit (weeks ahead)",
+        "ingredients": [
+          { "name": "Raisins", "quantity": "250g" },
+          { "name": "Prunes", "quantity": "250g" },
+          { "name": "Currants", "quantity": "250g" },
+          { "name": "Natural-coloured glacé cherries", "quantity": "250g" },
+          { "name": "Mixed peel", "quantity": "165g" },
+          { "name": "Madeira", "quantity": "1/2 bottle" },
+          { "name": "Darkest rum you can find", "quantity": "1/2 bottle" }
+        ],
+        "method": [
+          { "step": "Chop all the fruit very finely in the food processor. Go slowly, one fruit at a time, or you'll get purée" },
+          { "step": "Put the chopped fruit into a huge Tupperware and mix with your hands to combine, then pour over the Madeira and rum" },
+          { "step": "Cover the fruits and leave to steep", "time": "At least 2 weeks, up to 6 months" }
+        ]
+      },
+      {
+        "title": "The cake",
+        "ingredients": [
+          { "name": "Soft unsalted butter", "quantity": "250g" },
+          { "name": "Dark muscovado sugar", "quantity": "250g" },
+          { "name": "Marinated fruit mixture", "quantity": "All of it", "prep": "From the fruit stage" },
+          { "name": "Vanilla extract", "quantity": "1/2 tbsp" },
+          { "name": "Nutmeg", "quantity": "1/4 tsp", "prep": "Freshly grated" },
+          { "name": "Ground cinnamon", "quantity": "1/4 tsp" },
+          { "name": "Large eggs", "quantity": "6" },
+          { "name": "Plain flour", "quantity": "275g", "prep": "Preferably Italian 00" },
+          { "name": "Baking powder", "quantity": "1 1/2 tsp" },
+          { "name": "Black treacle", "quantity": "125g" },
+          { "name": "Deep 23cm cake tin", "quantity": "1", "prep": "Double lined" }
+        ],
+        "method": [
+          { "step": "Preheat the oven to 180°C" },
+          { "step": "Cream the butter and sugar, and beat in the fruit, rum and wine mixture" },
+          { "step": "Add the vanilla, nutmeg and cinnamon, then beat in the eggs" },
+          { "step": "Stir in the flour and baking powder, and finally the black treacle. The batter should be dark brown" },
+          { "step": "Pour the batter into the prepared tin and cook", "time": "1 hour" },
+          { "step": "Turn the oven down to 170°C and cook for a further", "time": "2 1/2 - 3 hours" },
+          { "step": "Remove to a wire rack but do not unmould until completely cold. Then wrap in a double thickness of foil and put in a Tupperware until you want to ice it" }
+        ]
+      }
+    ],
+    "tags": ["cake", "baking", "christmas"],
+    "source": {
+      "source": "Nigella Lawson - How To Be A Domestic Goddess"
     }
   },
   {

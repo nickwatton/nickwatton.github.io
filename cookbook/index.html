@@ -4,6 +4,7 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Cookbook</title>
+    <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
@@ -23,11 +24,14 @@
           <span class="visually-hidden">Search recipes</span>
           <input id="search" type="search" placeholder="Search title, tag or ingredient" />
         </label>
+        <details class="tag-filter">
+          <summary id="tags-summary">Tags</summary>
+          <ul id="tags" class="tags" aria-label="Filter by tag"></ul>
+        </details>
         <label class="printed-filter">
           <input id="printed-filter" type="checkbox" checked />
           Show printed
         </label>
-        <ul id="tags" class="tags" aria-label="Filter by tag"></ul>
         <ul id="list" class="recipe-list"></ul>
         <button id="print-all" type="button" class="button"></button>
       </aside>

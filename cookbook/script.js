@@ -9,6 +9,7 @@ const recipes = data
 
 const searchInput = document.querySelector("#search");
 const tagList = document.querySelector("#tags");
+const tagSummary = document.querySelector("#tags-summary");
 const recipeList = document.querySelector("#list");
 const recipeView = document.querySelector("#recipe");
 const printAllButton = document.querySelector("#print-all");
@@ -48,6 +49,13 @@ const methodItem = ({ step, time }) =>
     time && time !== "n/a" && h("span", { className: "time", textContent: ` (${time})` }),
   );
 
+// Most recipes have one ingredients list and one method. A recipe made in stages (e.g. soak the fruit
+// weeks ahead, then bake) uses `parts` instead: [{ title, ingredients, method }].
+const recipeParts = (recipe) =>
+  recipe.parts ?? [{ ingredients: recipe.ingredients, method: recipe.method }];
+
+const allIngredients = (recipe) => recipeParts(recipe).flatMap((part) => part.ingredients ?? []);
+
 // A recipe is a flat list of blocks so it can be split across printed pages.
 // `make` builds a fresh element each time; list items share a `group` and are wrapped in one list.
 // `heading` blocks are kept together with the block that follows them.
@@ -62,14 +70,21 @@ const recipeBlocks = (recipe) => {
   const paragraph = (className, text) => ({ make: () => h("p", { className, textContent: text }) });
   const items = (group, list, entries, make) =>
     entries.map((entry, index) => ({ group, list, number: index + 1, make: () => make(entry) }));
+  const parts = recipeParts(recipe);
+  const partBlocks = parts.flatMap((part, index) => {
+    const label = (name) => (part.title ? `${name} – ${part.title}` : name);
+    return [
+      part.ingredients?.length && heading(label("Ingredients")),
+      ...items(`ingredients-${index}`, "ul", part.ingredients ?? [], ingredientItem),
+      part.method?.length && heading(label("Method")),
+      ...items(`method-${index}`, "ol", part.method ?? [], methodItem),
+    ];
+  });
 
   return [
     { heading: true, make: () => h("h1", { textContent: recipe.title }) },
     meta && paragraph("meta", meta),
-    recipe.ingredients?.length && heading("Ingredients"),
-    ...items("ingredients", "ul", recipe.ingredients ?? [], ingredientItem),
-    recipe.method?.length && heading("Method"),
-    ...items("method", "ol", recipe.method ?? [], methodItem),
+    ...partBlocks,
     notes.length && heading("Notes"),
     ...items("notes", "ul", notes, (note) => h("li", { textContent: note })),
     recipe.serving && heading("Serving"),
@@ -131,7 +146,7 @@ const matchesQuery = (recipe) => {
   if (!matchesPrinted(recipe)) return false;
   const query = state.query.trim().toLowerCase();
   if (!query) return true;
-  const haystack = [recipe.title, ...clean(recipe.tags), ...(recipe.ingredients ?? []).map((i) => i.name)];
+  const haystack = [recipe.title, ...clean(recipe.tags), ...allIngredients(recipe).map((i) => i.name)];
   return haystack.some((text) => text.toLowerCase().includes(query));
 };
 
@@ -164,6 +179,7 @@ const renderTags = () => {
 };
 
 const updateTags = () => {
+  tagSummary.textContent = state.tag ? `Tags: ${state.tag}` : "Tags";
   const counts = new Map();
   recipes.filter(matchesQuery).forEach((recipe) =>
     new Set(clean(recipe.tags)).forEach((tag) => counts.set(tag, (counts.get(tag) ?? 0) + 1)),
