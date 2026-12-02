@@ -1,4 +1,5 @@
 import data from "./data/data.json" with { type: "json" };
+import metaTags from "./data/meta-tags.json" with { type: "json" };
 
 // Filofax Personal punch layout: hole centres measured from the top of a 171mm page (19-19-51-19-19)
 const HOLES_MM = [22, 41, 60, 111, 130, 149];
@@ -9,6 +10,7 @@ const recipes = data
 
 const searchInput = document.querySelector("#search");
 const tagList = document.querySelector("#tags");
+const metaTagList = document.querySelector("#meta-tags");
 const tagSummary = document.querySelector("#tags-summary");
 const recipeList = document.querySelector("#list");
 const recipeView = document.querySelector("#recipe");
@@ -17,7 +19,7 @@ const printArea = document.querySelector("#print-area");
 
 const printedFilter = document.querySelector("#printed-filter");
 
-const state = { query: "", tag: null, showPrinted: printedFilter.checked };
+const state = { query: "", tag: null, meta: null, showPrinted: printedFilter.checked };
 
 const h = (tag, props = {}, ...children) => {
   const node = document.createElement(tag);
@@ -150,48 +152,74 @@ const matchesQuery = (recipe) => {
   return haystack.some((text) => text.toLowerCase().includes(query));
 };
 
-const matches = (recipe) =>
-  matchesQuery(recipe) && (!state.tag || clean(recipe.tags).includes(state.tag));
+// Meta-tags are rules over the ordinary tags (see data/meta-tags.json), not tags stored on recipes:
+// a recipe matches if it has any of `tags` (when given) and none of `exclude`.
+const metaMatches = (meta, recipe) => {
+  const tags = clean(recipe.tags);
+  return (!meta.tags?.length || meta.tags.some((tag) => tags.includes(tag))) &&
+    !meta.exclude?.some((tag) => tags.includes(tag));
+};
+const metaByName = new Map(metaTags.map((meta) => [meta.name, meta]));
+
+const matchesMeta = (recipe) => !state.meta || metaMatches(metaByName.get(state.meta), recipe);
+const matchesTag = (recipe) => !state.tag || clean(recipe.tags).includes(state.tag);
+
+const matches = (recipe) => matchesQuery(recipe) && matchesMeta(recipe) && matchesTag(recipe);
 
 const visibleRecipes = () => recipes.filter(matches);
 
 // Chips are built once and updated in place, so the layout stays put and keyboard focus is kept.
-// Counts reflect the current search only (the tag filter is single-select, so clicking another chip
-// swaps the filter rather than narrowing it). The selected chip stays enabled so it can be cleared.
+// Each filter is single-select (clicking another chip swaps it) and the two filters narrow each other.
+// Counts reflect the search plus the other filter. The selected chip stays enabled so it can be cleared.
 const tagChips = new Map();
+const metaChips = new Map();
 
-const renderTags = () => {
-  const tags = new Set(recipes.flatMap((recipe) => clean(recipe.tags)));
-  tagList.replaceChildren(
-    ...[...tags].sort((a, b) => a.localeCompare(b)).map((tag) => {
+const buildChips = (container, chips, names, key) => {
+  container.replaceChildren(
+    ...names.map((name) => {
       const chip = h("button", {
         type: "button",
         className: "chip",
         onclick: () => {
-          state.tag = state.tag === tag ? null : tag;
+          state[key] = state[key] === name ? null : name;
           renderList();
         },
       });
-      tagChips.set(tag, chip);
+      chips.set(name, chip);
       return h("li", {}, chip);
     }),
   );
 };
 
-const updateTags = () => {
-  tagSummary.textContent = state.tag ? `Tags: ${state.tag}` : "Tags";
-  const counts = new Map();
-  recipes.filter(matchesQuery).forEach((recipe) =>
-    new Set(clean(recipe.tags)).forEach((tag) => counts.set(tag, (counts.get(tag) ?? 0) + 1)),
-  );
-  tagChips.forEach((chip, tag) => {
-    const count = counts.get(tag) ?? 0;
-    chip.textContent = `${tag} (${count})`;
-    chip.ariaPressed = String(state.tag === tag);
-    chip.disabled = !count && state.tag !== tag;
+const updateChips = (chips, key, counts) =>
+  chips.forEach((chip, name) => {
+    const count = counts.get(name) ?? 0;
+    chip.textContent = `${name} (${count})`;
+    chip.ariaPressed = String(state[key] === name);
+    chip.disabled = !count && state[key] !== name;
   });
+
+const renderTags = () => {
+  const tags = new Set(recipes.flatMap((recipe) => clean(recipe.tags)));
+  buildChips(tagList, tagChips, [...tags].sort((a, b) => a.localeCompare(b)), "tag");
+  buildChips(metaTagList, metaChips, metaTags.map((meta) => meta.name), "meta");
 };
 
+const updateTags = () => {
+  tagSummary.textContent = state.tag ? `Tags: ${state.tag}` : "Tags";
+
+  const tagCounts = new Map();
+  recipes.filter((recipe) => matchesQuery(recipe) && matchesMeta(recipe)).forEach((recipe) =>
+    new Set(clean(recipe.tags)).forEach((tag) => tagCounts.set(tag, (tagCounts.get(tag) ?? 0) + 1)),
+  );
+  updateChips(tagChips, "tag", tagCounts);
+
+  const metaCounts = new Map();
+  recipes.filter((recipe) => matchesQuery(recipe) && matchesTag(recipe)).forEach((recipe) =>
+    metaTags.forEach((meta) => metaMatches(meta, recipe) && metaCounts.set(meta.name, (metaCounts.get(meta.name) ?? 0) + 1)),
+  );
+  updateChips(metaChips, "meta", metaCounts);
+};
 const renderList = () => {
   updateTags();
   const shown = visibleRecipes();

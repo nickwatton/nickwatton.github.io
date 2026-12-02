@@ -114,7 +114,7 @@ body {
 
 @media (min-width: 800px) {
   .layout {
-    grid-template-columns: 18rem 1fr;
+    grid-template-columns: 21rem 1fr;
     align-items: start;
   }
 

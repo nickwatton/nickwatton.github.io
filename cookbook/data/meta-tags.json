@@ -1,0 +1,11 @@
+[
+  { "name": "Breakfast", "tags": ["breakfast"] },
+  { "name": "Main", "tags": ["dinner"] },
+  { "name": "Snacks", "tags": ["snack"] },
+  { "name": "Meat", "tags": ["meat", "chicken", "beef"] },
+  { "name": "Vegetarian", "exclude": ["meat", "chicken", "beef", "fish"] },
+  { "name": "Cakes", "tags": ["cake"] },
+  { "name": "Sauces", "tags": ["sauce", "paste"] },
+  { "name": "Baking", "tags": ["baking", "bread"] },
+  { "name": "Sides", "tags": ["side"] }
+]

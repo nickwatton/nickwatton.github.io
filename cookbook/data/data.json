@@ -204,7 +204,7 @@
       { "step": "Reduce heat and simmer", "time": "30 mins" },
       { "step": "Puree" }
     ],
-    "tags": ["sauce", "pizza", "ragu", "sauce"],
+    "tags": ["pizza", "ragu", "sauce"],
     "notes": [
       "Can be used immediately or stored in a jar for a week, or, frozen (ice-cube trays are useful for this)"
     ],
@@ -214,7 +214,7 @@
     }
   },
   {
-    "title": "Chilli",
+    "title": "Chilli con carne",
     "printed": true,
     "serves": "4",
     "ingredients": [
