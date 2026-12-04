@@ -1,0 +1,1220 @@
+{
+	"title": "Showreel archive",
+	"intro": [
+		"Local archival copies of past work, kept here for reference.",
+		"Items marked <strong>Flash (.swf)</strong> were built with Adobe Flash, which browsers no longer run. Items marked <strong>Defunct</strong> can no longer work as originally built, because they need Flash or an online service that is gone. They are kept for the record. Flash items might run with an emulator such as <a href=\"https://ruffle.rs/\">Ruffle</a>."
+	],
+	"_help": {
+		"item": "Each item needs 'title', 'category' and either 'url' or 'variants'. Optional: 'description', 'techStack', 'flash' (true shows a Flash (.swf) tag), 'defunct' (true shows a Defunct tag), 'exclude' (true keeps the item in this file but hides it from the page). Optional archive details: 'agency' and 'dateRange' (shown under the title), 'thumb' (image path), 'links' (original external links, [{label, url}]). Not shown: 'tags' (old portfolio filters) and 'notes' (free text for editing).",
+		"order": "Categories appear in the order they are first used. Items appear in file order within a category."
+	},
+	"items": [
+		{
+			"title": "Drone Game (British and Irish Lions)",
+			"category": "Games",
+			"url": "/showreel/sli-game/",
+			"description": "Drone Kick game for Standard Life Investments.",
+			"techStack": "HTML, JavaScript, GSAP-js, CSS",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "ASI Game",
+			"category": "Games",
+			"url": "/showreel/face-game/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Audio game",
+			"category": "Games",
+			"url": "/showreel/audioGame/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Controlled FPS",
+			"category": "Games",
+			"url": "/showreel/fps/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "js13k: Lost Love",
+			"category": "Games",
+			"url": "/showreel/js13k_lost_love/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "NetPONG",
+			"category": "Games",
+			"url": "/showreel/websocket/",
+			"description": "Websocket experiments. Relied on a third-party websocket relay service.",
+			"flash": false,
+						"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "Websocket game",
+			"category": "Games",
+			"url": "/showreel/websocket_game/",
+			"description": "Websocket experiments. Relied on a third-party websocket relay service.",
+			"flash": false,
+						"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "Websocket queue",
+			"category": "Games",
+			"url": "/showreel/websocket_queue/",
+			"description": "Websocket experiments. Relied on a third-party websocket relay service.",
+			"flash": false,
+						"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "Lloyds games",
+			"category": "Games",
+			"url": "/showreel/LloydsGames/",
+			"description": "Game menu and games.",
+			"flash": true,
+						"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "Santander games",
+			"category": "Games",
+			"url": "/showreel/SantanderGames/",
+			"description": "Game menu and games.",
+			"flash": true,
+						"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "Land Rover DC100 Sport 3D drive",
+			"category": "Games",
+			"url": "/showreel/landrover_3d_drive/",
+			"flash": true,
+						"defunct": true,
+			"exclude": false
+		},
+
+		{
+			"title": "3D Easter Egg Painter",
+			"category": "Interactive and experiments",
+			"url": "/showreel/eggPainter/",
+			"description": "Paint an egg and see the result live on an interactive 3D model. No instructions, but you'll work it out!",
+			"techStack": "JS, Three.js, Canvas, SVG",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "AR Egg viewer",
+			"category": "Interactive and experiments",
+			"url": "/showreel/eggViewer/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Oscilloscope music",
+			"category": "Interactive and experiments",
+			"url": "/showreel/oscilloscope_audio/",
+			"description": "Stereo audio visualisation.",
+			"techStack": "JavaScript, Audio API",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Expedia Bermuda",
+			"category": "Interactive and experiments",
+			"url": "/showreel/expedia_bermuda/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Particles :: Map",
+			"category": "Interactive and experiments",
+			"url": "/showreel/f1Map/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Merry Christmas from FP Creative",
+			"category": "Interactive and experiments",
+			"url": "/showreel/fpXmas/",
+			"description": "Canvas version. Includes a Flash fallback file, which is not needed in a modern browser.",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "FP Creative TweetTree",
+			"category": "Interactive and experiments",
+			"url": "/showreel/tweetTree/index.htm",
+			"flash": false,
+						"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "PixelCam",
+			"category": "Interactive and experiments",
+			"url": "/showreel/pixelcam/",
+			"flash": true,
+						"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "Starling particle demo",
+			"category": "Interactive and experiments",
+			"url": "/showreel/sonos/",
+			"description": "Hardware accelerated Flash.",
+			"flash": true,
+						"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "Aurora 3D",
+			"category": "Interactive and experiments",
+			"url": "/showreel/aurora3d/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Flame",
+			"category": "Interactive and experiments",
+			"url": "/showreel/flame/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Harmonograph",
+			"category": "Interactive and experiments",
+			"url": "/showreel/Harmonograph/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Ribbon",
+			"category": "Interactive and experiments",
+			"url": "/showreel/ribbon/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Noodle",
+			"category": "Interactive and experiments",
+			"url": "/showreel/maths/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Multi-canvas",
+			"category": "Interactive and experiments",
+			"url": "/showreel/multiCanvas/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Spritesheet generator",
+			"category": "Interactive and experiments",
+			"url": "/showreel/spriteGen/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Picture synth",
+			"category": "Interactive and experiments",
+			"url": "/showreel/picturesynth/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Waveform image",
+			"category": "Interactive and experiments",
+			"url": "/showreel/waveformimage/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Chroma key test",
+			"category": "Interactive and experiments",
+			"url": "/showreel/chromakey/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Video frame capture",
+			"category": "Interactive and experiments",
+			"url": "/showreel/filmFrames/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "AI Underwriting Prototype",
+			"category": "Interactive and experiments",
+			"url": "/showreel/polarisView/",
+			"flash": false,
+			"exclude": false
+		},
+
+		{
+			"title": "Heathrow - Christmas",
+			"category": "Display banners",
+			"variants": [
+				{ "label": "160x600", "url": "/showreel/banners/heathrow/christmas/160x600/" },
+				{ "label": "300x250", "url": "/showreel/banners/heathrow/christmas/300x250/" },
+				{ "label": "728x90", "url": "/showreel/banners/heathrow/christmas/728x90/" }
+			],
+			"description": "Christmas MPU banner, with added sparkle.",
+			"techStack": "HTML, JavaScript, GSAP-js, CSS, DoubleClick with dynamic feed",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Heathrow - Tourism",
+			"category": "Display banners",
+			"variants": [
+				{ "label": "160x600", "url": "/showreel/banners/heathrow/tourism/160x600/" },
+				{ "label": "300x250", "url": "/showreel/banners/heathrow/tourism/300x250/" },
+				{ "label": "728x90", "url": "/showreel/banners/heathrow/tourism/728x90/" }
+			],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Heathrow - Under 25s",
+			"category": "Display banners",
+			"variants": [
+				{ "label": "160x600", "url": "/showreel/banners/heathrow/under25s/160x600/" },
+				{ "label": "300x250", "url": "/showreel/banners/heathrow/under25s/300x250/" },
+				{ "label": "728x90", "url": "/showreel/banners/heathrow/under25s/728x90/" }
+			],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Standard Life Investments - Unconstrained",
+			"category": "Display banners",
+			"variants": [
+				{ "label": "300x250", "url": "/showreel/banners/sli/unconstrained/300x250/" },
+				{ "label": "300x600", "url": "/showreel/banners/sli/unconstrained/300x600/" },
+				{ "label": "728x90", "url": "/showreel/banners/sli/unconstrained/728x90/" }
+			],
+			"description": "Scenic parallax and plane flight.",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Channel 4 - Forza Racing 7",
+			"category": "Display banners",
+			"url": "/showreel/banners/c4/xbox-forza7-mpu/",
+			"description": "MPU for Xbox One Forza Racing 7, with a coded venetian blind image transition.",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Channel 4 - Boots 2019",
+			"category": "Display banners",
+			"url": "/showreel/banners/c4/boots-2019/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Channel 4 - Domino's",
+			"category": "Display banners",
+			"url": "/showreel/banners/c4/dominos/",
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Channel 4 - Pampers",
+			"category": "Display banners",
+			"variants": [
+				{ "label": "Leaderboard", "url": "/showreel/banners/c4/pampers/leader/" },
+				{ "label": "MPU", "url": "/showreel/banners/c4/pampers/mpu/" }
+			],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Channel 4 - Very",
+			"category": "Display banners",
+			"variants": [
+				{ "label": "300x250", "url": "/showreel/banners/c4/very/300x250/" },
+				{ "label": "728x90", "url": "/showreel/banners/c4/very/728x90/" }
+			],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Barings - Emerging Markets",
+			"category": "Display banners",
+			"variants": [
+				{ "label": "300x250", "url": "/showreel/banners/barings/emergingMarkets/300x250/" },
+				{ "label": "300x600", "url": "/showreel/banners/barings/emergingMarkets/300x600/" },
+				{ "label": "970x250", "url": "/showreel/banners/barings/emergingMarkets/970x250/" },
+				{ "label": "2016 300x250", "url": "/showreel/banners/barings/emergingMarkets/2016/300x250/" },
+				{ "label": "2016 300x600", "url": "/showreel/banners/barings/emergingMarkets/2016/300x600/" },
+				{ "label": "2016 970x250", "url": "/showreel/banners/barings/emergingMarkets/2016/970x250/" }
+			],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Barings - Global Resources",
+			"category": "Display banners",
+			"variants": [
+				{ "label": "300x250", "url": "/showreel/banners/barings/globalResources/300x250/" },
+				{ "label": "300x600", "url": "/showreel/banners/barings/globalResources/300x600/" },
+				{ "label": "970x250", "url": "/showreel/banners/barings/globalResources/970x250/" }
+			],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Barings - Small Cap Equity",
+			"category": "Display banners",
+			"variants": [
+				{ "label": "300x250", "url": "/showreel/banners/barings/smallCapEquity/300x250/" },
+				{ "label": "300x600", "url": "/showreel/banners/barings/smallCapEquity/300x600/" },
+				{ "label": "970x250", "url": "/showreel/banners/barings/smallCapEquity/970x250/" }
+			],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "RLAM - September Fund 2015",
+			"category": "Display banners",
+			"variants": [
+				{ "label": "300x250", "url": "/showreel/banners/rlam/septemberFund2015/300x250/" },
+				{ "label": "300x600", "url": "/showreel/banners/rlam/septemberFund2015/300x600/" },
+				{ "label": "728x90", "url": "/showreel/banners/rlam/septemberFund2015/728x90_IAB/" }
+			],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Road block banner demo",
+			"category": "Display banners",
+			"variants": [
+				{ "label": "Ad 1", "url": "/showreel/road-block/ad1.html" },
+				{ "label": "Ad 2", "url": "/showreel/road-block/ad2.html" }
+			],
+			"flash": false,
+			"exclude": false
+		},
+
+		{
+			"title": "Expedia - Visit Britain",
+			"category": "Earlier portfolio work",
+			"agency": "AmazeRealise",
+			"dateRange": "02.2020",
+			"thumb": "/images/thumb/notimetodie.png",
+			"description": ["Title lock-up animation for an Expedia tie-in site with the 'No Time To Die' James Bond film.","Hand-rolled SVG animated from a YouTube reference, this animation will be giving lift to a promotional Visit Britain site."],
+			"techStack": "JS, SVG, GSAP",
+			"links": [
+				{ "label": "View animation", "url": "https://codepen.io/2Mogs/pen/BaNzdJa" }
+			],
+			"tags": ["Highlights","Corporate"],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Internal - Easter Egg Painter",
+			"category": "Earlier portfolio work",
+			"agency": "AmazeRealise",
+			"dateRange": "01.2020",
+			"thumb": "/images/thumb/eggPainter_01.png",
+			"description": ["Co-ran a team building challenge, to painter Easter Eggs, then create a game or interface to use the images.","My primary role was creating the initial paint application, using canvas for the main painting app, and live rendering the result onto an interactive 3D egg.","I also took responsibility for encouraging colleagues to contribue to the project, helping with the egg API.","Colleague eggsample links are all works in progress and may not be running..."],
+			"techStack": "JS, Three.js, Canvas, SVG, Firebase, GitHub",
+			"links": [
+				{ "label": "Paint an Egg", "url": "/showreel/eggPainter" },
+				{ "label": "AR egg viewer", "url": "/showreel/eggViewer" },
+				{ "label": "Using egg textures to decorate a 3D CSS room - by Ross Angus", "url": "https://codepen.io/ross-angus/full/XWJYNjO" },
+				{ "label": "Egg Hunt (WiP) - by Joe McDowall", "url": "http://project-egg-hunt.azurewebsites.net/" }
+			],
+			"tags": ["Highlights","Social"],
+			"flash": false,
+			"notes": "Local copy already listed as: 3D Easter Egg Painter; AR Egg viewer",
+			"exclude": true
+		},
+		{
+			"title": "Internal - AR Easter Egg Viewer",
+			"category": "Earlier portfolio work",
+			"agency": "AmazeRealise",
+			"dateRange": "01.2020",
+			"thumb": "/images/thumb/eggViewer_01.png",
+			"description": ["A companion piece with my Easter Egg painter, this is an augmented reality (AR) egg viewer, which cycles through eggs, displaying them together with the given name and author.","You need to have the Hiro marker printed or on a screen, then point your webcam at it. An egg shold appear, floating in space."],
+			"techStack": "JS, Three.js, Canvas, SVG, Firebase, GitHub",
+			"links": [
+				{ "label": "Grab a Hiro marker. Print or on screen.", "url": "https://commons.wikimedia.org/wiki/File:Hiro_marker_ARjs.png" },
+				{ "label": "View some eggs", "url": "/showreel/eggViewer" },
+				{ "label": "Paint an Egg", "url": "/showreel/eggPainter" }
+			],
+			"tags": ["Highlights","Social"],
+			"flash": false,
+			"notes": "Local copy already listed as: AR Egg viewer; 3D Easter Egg Painter",
+			"exclude": true
+		},
+		{
+			"title": "Internal - Collaborative Advent calendar",
+			"category": "Earlier portfolio work",
+			"agency": "AmazeRealise",
+			"dateRange": "12.2019",
+			"thumb": "/images/thumb/tuxmas_01.jpg",
+			"description": ["Co-ran a team building challenge, to create and populate an advent calendar.","My roles were creating the initial brief and example content, supervising and encouraging entries, and creating content.","This was a ground-up initiative which helped connect the different physical within the team."],
+			"techStack": "SVG, JS, Firebase, GitHub",
+			"links": [
+				{ "label": "View the calendar", "url": "https://tux-advent-calendar.azurewebsites.net/" }
+			],
+			"tags": ["Social"],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Co-Op - Animation prototype for display ad",
+			"category": "Earlier portfolio work",
+			"agency": "AmazeRealise",
+			"dateRange": "11.2019",
+			"thumb": "/images/thumb/coop_01.png",
+			"description": ["This animation was created for a display ad, with a highly constrained file size.","The supplied asset was a 666kb video, so I hand coded as SVG and added CSS animation, reducing the filesize to approx 1% of the original."],
+			"techStack": "SVG, CSS",
+			"links": [
+				{ "label": "View on CodePen", "url": "https://codepen.io/2Mogs/full/jOOpGxq" }
+			],
+			"tags": ["Corporate","Display Ads"],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Oscilloscope Music - Stereo audio visualisation",
+			"category": "Earlier portfolio work",
+			"agency": "Personal project",
+			"dateRange": "10.2019",
+			"thumb": "/images/thumb/oscilliscope_01.png",
+			"description": ["The sound artist Jerobeam Fenderson (oscilloscopemusic.com) creates music that can be visualised through an oscilloscope. I don't have an oscilloscope, so I wrote a JavaScript player that does the same thing.","This is not an animation.","The graphics are the visual output of specially created music, produced by combining the stereo waveforms.","Featured in Steve Gardner's Tiny Web Animation Newsletter."],
+			"techStack": "JavaScript, Audio API",
+			"links": [
+				{ "label": "Listen and watch", "url": "/showreel/oscilloscope_audio" }
+			],
+			"tags": ["Highlights"],
+			"flash": false,
+			"notes": "Local copy already listed as: Oscilloscope music",
+			"exclude": true
+		},
+		{
+			"title": "Sunlife - Funeral Song Generator",
+			"category": "Earlier portfolio work",
+			"agency": "AmazeRealise",
+			"dateRange": "09.2019",
+			"thumb": "/images/thumb/sunlife_02.png",
+			"description": ["A fun quiz that selects your funeral song.","A standalone tool within the main Sunlife site."],
+			"techStack": "HTML, JavaScript, CSS",
+			"links": [
+				{ "label": "Take the quiz", "url": "https://www.sunlife.co.uk/life-cover/over-50-life-insurance/funeral-song-generator/" }
+			],
+			"tags": ["Highlights","Social","Corporate"],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Brompton - Interactive folding Brompton",
+			"category": "Earlier portfolio work",
+			"agency": "AmazeRealise",
+			"dateRange": "05.2019",
+			"thumb": "/images/thumb/brompton_01.png",
+			"description": ["Responsively animated, interactive Brompton bike.","Moving through the three main steps in the bike's amazing fold, this responsive illustration was created out of my passion for these bikes, to help with a pitch to the client.","In addition to demonstrating the fold, the user can also customize the paint, just like ordering the real thing."],
+			"techStack": "SVG, CSS, JavaScript",
+			"links": [
+				{ "label": "View on CodePen", "url": "https://codepen.io/2Mogs/full/eoVJGr" }
+			],
+			"tags": ["Highlights","Corporate"],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Strandbeest - Kinetic sculpture",
+			"category": "Earlier portfolio work",
+			"agency": "Personal project",
+			"dateRange": "05.2019",
+			"thumb": "/images/thumb/strandbeest_01.png",
+			"description": ["Animation of Jansen's linkage.","Mechanical linkage fundamental to Theo Jansen's kinetic sculpture Strandbeest. All movement driven by the upper right rotation.","Speed and direction of the animation is controlled through user interaction."],
+			"techStack": "JavaScript",
+			"links": [
+				{ "label": "View on CodePen", "url": "https://codepen.io/2Mogs/full/gJBQwR" }
+			],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Heathrow - Christmas retail banners",
+			"category": "Earlier portfolio work",
+			"agency": "AmazeRealise",
+			"dateRange": "11.2018",
+			"thumb": "/images/thumb/heathrowXmas18.jpg",
+			"description": ["Additions in an extensive portfolio of Heathrow banners.","Technically tricky data driven banners, serving over 100 products in five product groups, to four target markets.","Each banner randomly selected 5 products from a static list for a carousel. Current price and stock availability where checked against a bespoke feed developed in partnership with Heathrow's retail partner, ensuring accurate information was displayed, and click-throughs would never resolve to a 'product unavailable' message.","Served through DoubleClick."],
+			"techStack": "HTML, JavaScript, CSS",
+			"links": [
+				{ "label": "DoubleClick preview", "url": "https://www.google.com/doubleclick/studio/externalpreview/#/ngzctbsCTyWTrVw1eAoOZQ?creativeId=60941996" }
+			],
+			"tags": ["Corporate","Display Ads"],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Aberdeen Standard Investments - Breadth of Capabilities banners",
+			"category": "Earlier portfolio work",
+			"agency": "AmazeRealise",
+			"dateRange": "10.2018",
+			"thumb": "/images/thumb/ASI_BoC_01.jpg",
+			"description": ["Additions to ASIs (SLI) banner portfolio.","Display banners for a multi-language global campaign.","Served through DoubleClick."],
+			"techStack": "HTML, JavaScript, CSS",
+			"links": [
+				{ "label": "DoubleClick preview", "url": "https://www.google.com/doubleclick/studio/externalpreview/#/5zBZqPGPSMOO48Fa4fPcrQ?creativeId=60863559" }
+			],
+			"tags": ["Highlights","Corporate","Display Ads"],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "CSS Illustration - Visit Mars",
+			"category": "Earlier portfolio work",
+			"agency": "Personal project",
+			"dateRange": "09.2018",
+			"thumb": "/images/thumb/mars.png",
+			"description": ["Mars poster.","A personal challenge to recreate a NASA/JPL poster just using CSS and HTML markup, ie no images."],
+			"techStack": "CSS",
+			"links": [
+				{ "label": "View CodePen", "url": "https://codepen.io/2Mogs/pen/ajGzGo?editors=0100" },
+				{ "label": "View original poster", "url": "https://www.designboom.com/art/invisible-creature-nasa-posters-space-tourism-02-11-2016/" }
+			],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Aberdeen Standard Investments - Managed Portfolio Service banners",
+			"category": "Earlier portfolio work",
+			"agency": "AmazeRealise",
+			"dateRange": "06.2018",
+			"thumb": "/images/thumb/asi_mps.jpg",
+			"description": ["Additions to ASIs (SLI) banner portfolio.","Display banners with a lightweight animated background, dynamically creating Delaunay triangles.","Served through DoubleClick."],
+			"techStack": "HTML, Canvas, JavaScript, CSS",
+			"links": [
+				{ "label": "DoubleClick preview", "url": "https://www.google.com/doubleclick/studio/externalpreview/#/nT9vIleSTCGQJEM2HH57OA" }
+			],
+			"tags": ["Corporate","Display Ads"],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Particle animation - Breath with me",
+			"category": "Earlier portfolio work",
+			"agency": "Personal project",
+			"dateRange": "02.2018",
+			"thumb": "/images/thumb/breathWithMe01.png",
+			"description": ["Breath with me - Coding challenge winner.","Internal challenge to bring awareness to mental health issues."],
+			"techStack": "HTML Canvas, Modular JavaScript, OOP",
+			"links": [
+				{ "label": "View CodeSandbox", "url": "https://codesandbox.io/embed/rj3jqjz9vq?hidenavigation=1&view=preview" }
+			],
+			"tags": ["Social"],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Research for games - Character movement controller",
+			"category": "Earlier portfolio work",
+			"agency": "Personal project",
+			"dateRange": "09.2017",
+			"thumb": "/images/thumb/movementController_01.png",
+			"description": ["Touch the interface anywhere to reveal the controller.","Move your finger to control a character sprite's movement.","Lift your finger to hide the interface.","Configured to allow larger movement to cause faster movement - two speeds. Small movement - small speed, big movement - bigger speed."],
+			"techStack": "JavaScript, HTML",
+			"links": [
+				{ "label": "View on CodePen", "url": "https://codepen.io/2Mogs/full/NaPVMr" }
+			],
+			"tags": ["Games"],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "JS13K Games - Lost Love",
+			"category": "Earlier portfolio work",
+			"agency": "Personal project",
+			"dateRange": "09.2017",
+			"thumb": "/images/thumb/lostLove_01.png",
+			"description": ["My entry to the JS13KGames competition.","The challenge was to write a JavaScript in no more than 13k, all in.","I have created a shadowy maze, with some HTML5 audio :)"],
+			"techStack": "JavaScript, HTML audio",
+			"links": [
+				{ "label": "Play the Game", "url": "/showreel/js13k_lost_love" },
+				{ "label": "JS13K entry", "url": "http://js13kgames.com/entries/lost-love" }
+			],
+			"tags": ["Highlights","Social","Games"],
+			"flash": false,
+			"notes": "Local copy already listed as: js13k: Lost Love",
+			"exclude": true
+		},
+		{
+			"title": "Standard Life Investments - British and Irish Lions: Game",
+			"category": "Earlier portfolio work",
+			"agency": "Realise",
+			"dateRange": "06.2017",
+			"thumb": "/images/thumb/sli_droneGame_01.jpg",
+			"description": ["Drone Kick game.","Part of the One Team. One Standard. campaign.","Written with vanilla JavaScript, this is a simple target shoot game. Gameplay needed to be the same on mobile and desktop so the interaction is necessarily simple: automatic missle direction control and one click to fire.","The game can work in a standalone configuration for conferences, with a leaderboard mode to display the top ten scores on a separate sceen.","Over 64,500 plays in a month, with an average 44 plays per person."],
+			"techStack": "HTML, JavaScript, GSAP-js, CSS",
+			"links": [
+				{ "label": "Drone Kick - Play the Game", "url": "http://labs.realise.com/dronegame/" }
+			],
+			"tags": ["Highlights","Corporate","Games"],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Standard Life Investments - British and Irish Lions: Banners",
+			"category": "Earlier portfolio work",
+			"agency": "Realise",
+			"dateRange": "05.2017",
+			"thumb": "/images/thumb/SLI_lions_01.jpg",
+			"description": ["Additions to SLIs banner portfolio.","Part of the One Team. One Standard. campaign, these banners run video content to showcase SLIs sponsorship of the 2017 Lions tour.","Served through DoubleClick."],
+			"techStack": "HTML, JavaScript, CSS",
+			"links": [
+				{ "label": "Video banners - DoubleClick preview", "url": "https://www.google.com/doubleclick/studio/externalpreview/#/mU5rr3xpThi86BO-kiKbeQ" }
+			],
+			"tags": ["Highlights","Corporate","Display Ads"],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Heathrow - Car parking banners",
+			"category": "Earlier portfolio work",
+			"agency": "Realise",
+			"dateRange": "01.2017",
+			"thumb": "/images/thumb/heathrowCP_17q1_01.png",
+			"description": ["Additions in an extensive portfolio of Heathrow banners.","These campaigns have seen very high engagement, and presents a clean design and a dynamic feed, in a very lightweight package.","The Summer campaign features a subtle lightweight particle system to add movement and compliment Heathrow's 'Closer' logo."],
+			"techStack": "HTML, JavaScript, GSAP-js, CSS, DoubleClick with dynamic feed",
+			"links": [
+				{ "label": "Valet parking - DoubleClick preview", "url": "https://www.google.com/doubleclick/studio/externalpreview/#/E75q7NNNQZWY8HmV8Z2oHQ" },
+				{ "label": "Meet & Greet - DoubleClick preview", "url": "https://www.google.com/doubleclick/studio/externalpreview/#/IGlPdgfySpe-Vc3Y55JcPg" },
+				{ "label": "Short Stay parking - DoubleClick preview", "url": "https://www.google.com/doubleclick/studio/externalpreview/#/dS5t4GJ7RymeIcN_Mezjwg" },
+				{ "label": "Summer campaign - DoubleClick preview", "url": "https://www.google.com/doubleclick/studio/externalpreview/#/rz5arq7hTAeyGOa-WKRMMA" }
+			],
+			"tags": ["Highlights","Corporate","Display Ads"],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Heathrow - Banners - World of Potential",
+			"category": "Earlier portfolio work",
+			"agency": "Realise",
+			"dateRange": "05.2017",
+			"thumb": "/images/thumb/heathrow_17WoP_01.png",
+			"description": ["A new approach for our Heathrow banners.","These interactive creatives use a slide/drag mechanism to reveal travel imagery. The addition of an auto-play mechanism ensures the final message and CTA is displayed even if the user doesn't inertract.","Dynamic feed. Served through DoubleClick."],
+			"techStack": "HTML, JavaScript, GSAP-js, CSS",
+			"links": [
+				{ "label": "DoubleClick preview", "url": "https://www.google.com/doubleclick/studio/externalpreview/#/iGbr5eSDTZaqM2gdjARfgA" }
+			],
+			"tags": ["Highlights","Corporate","Display Ads"],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Skills development - DoubleClick Studio Certification",
+			"category": "Earlier portfolio work",
+			"agency": "Realise",
+			"dateRange": "02.2017",
+			"thumb": "/images/thumb/dc-cert.png",
+			"description": ["I am now a certified developer for DoubleClick banners.","This means I have demonstrated my knowledge and skills to build high quality rich media ads within DoubleClick Studio, with particular knowledge regarding the development of dynamic content creatives.","In addition, I am QA certified for DoubleClick banners, so my builds are more likely to pass their audits first time, and be ready to publish more quickly."],
+			"techStack": "HTML banners",
+			"links": [
+				{ "label": "DoubleClick certified user profile", "url": "https://www.richmediagallery.com/tools/certified-users#certifiedUser:13511~" },
+				{ "label": "Read about Studio Certification", "url": "http://www.richmediagallery.com/tools/certification" }
+			],
+			"tags": ["Highlights","Display Ads"],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Particle animation - My Sensitive Heart",
+			"category": "Earlier portfolio work",
+			"agency": "Personal project",
+			"dateRange": "02.2017",
+			"thumb": "/images/thumb/sensitiveHeart.png",
+			"description": ["My Sensitive Heart - Valentine's Day competition winner and CodePen Picked Pen.","Internal competition to code a Valentine's Day card. No external code libraries nor images allowed."],
+			"techStack": "HTML Canvas, JavaScript, OOP",
+			"links": [
+				{ "label": "View CodePen", "url": "http://codepen.io/2Mogs/full/XpygZZ" }
+			],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Not on the High Street - Christmas banners",
+			"category": "Earlier portfolio work",
+			"agency": "Realise",
+			"dateRange": "11.2016",
+			"thumb": "/images/thumb/noths_01.jpg",
+			"description": ["Built the banners for Not On The High Street's Christmas campaign.","Eight desktop and mobile sizes, served through DoubleClick."],
+			"techStack": "HTML, JavaScript, CSS",
+			"tags": ["Corporate","Display Ads"],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Dynamic pattern drawing - The Pentagram of Venus",
+			"category": "Earlier portfolio work",
+			"agency": "Personal project",
+			"dateRange": "10.2016",
+			"thumb": "/images/thumb/pentagramOfVenus01.png",
+			"description": ["The Pentagram of Venus: Orbital patterns.","Pairs of planets make patterns as they dance through our heavens.","I used my solar system code to map some of them."],
+			"techStack": "HTML Canvas, JavaScript, OOP",
+			"links": [
+				{ "label": "View CodePen", "url": "http://codepen.io/2Mogs/full/zNeJYP/" }
+			],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "OOP Programming experiment - Solar System",
+			"category": "Earlier portfolio work",
+			"agency": "Personal project",
+			"dateRange": "08.2016",
+			"thumb": "/images/thumb/orrery_1.png",
+			"description": ["An orbiting body particle system.","A simplified model of our solar system.","This is created through a system of linked particles, with an orbital heirachy, which is to say a particle will rotate around its parent, whilst the parent rotates around its own parent.","There is no limit to the depth.","Sizes are sort-of correct for the planets, as are orbital radii. Moons have been fudged to make them visible, and the sun is way to small. If all sizes were accurate the planets would be too small to see!"],
+			"techStack": "HTML Canvas, JavaScript, OOP",
+			"links": [
+				{ "label": "View CodePen", "url": "http://codepen.io/2Mogs/full/OXBEvB/" }
+			],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Research for banner FX - Fireflies",
+			"category": "Earlier portfolio work",
+			"agency": "Personal project",
+			"dateRange": "08.2016",
+			"thumb": "/images/thumb/firefly_1.png",
+			"description": ["An advanced particle effect to simulate fireflies swarming.","The particles have individual movement, which is influenced by points which attract or repel.","The drawing of the swarm as a whole is influenced by a population manager, which keeps count of the number of particles in each of a defined grid of cells. The more particles in a sector, the bigger the particle.","CSS blur and contrast filters are used on the canvas to soften the effect, and the fireflies appear to glow more brightly as they cluster together.","The effect takes a moment or two to build, just like real fireflies gathering."],
+			"techStack": "HTML Canvas, JavaScript, OOP, CSS",
+			"links": [
+				{ "label": "View CodePen", "url": "http://codepen.io/2Mogs/full/qNKGoy/" }
+			],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Research for banner FX - Smoke",
+			"category": "Earlier portfolio work",
+			"agency": "Personal project",
+			"dateRange": "05.2016",
+			"thumb": "/images/thumb/smoke_1.jpg",
+			"description": "A particle effect to simulate smoke as a canvas animation",
+			"techStack": "HTML Canvas, JavaScript, CSS",
+			"links": [
+				{ "label": "View CodePen", "url": "http://codepen.io/2Mogs/full/jyJKBY" }
+			],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Research for banner FX - Cogs",
+			"category": "Earlier portfolio work",
+			"agency": "Personal project",
+			"dateRange": "07.2016",
+			"thumb": "/images/thumb/cog.png",
+			"description": "Drawing and animating cogs in canvas",
+			"techStack": "HTML Canvas, JavaScript",
+			"links": [
+				{ "label": "View CodePen", "url": "http://codepen.io/2Mogs/full/KrQmrQ/" }
+			],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "Research for banner FX - Animation FPS",
+			"category": "Earlier portfolio work",
+			"agency": "Personal project",
+			"dateRange": "05.2016",
+			"thumb": "/images/thumb/fps.png",
+			"description": "Request animation frame (RAF), is currently the best way to control animation. It respects the browser's resources and everything stops when a tab is in the background. Great news for mobile batteries! But, you can't set the frames per second (fps), which defaults to about 60fps. However, a check for elapsed time within the RAF loop allows finer control. This is a simple demonstration of this technique.",
+			"techStack": "JavaScript",
+			"links": [
+				{ "label": "View the demo", "url": "/showreel/fps/" }
+			],
+			"flash": false,
+			"notes": "Local copy already listed as: Controlled FPS",
+			"exclude": true
+		},
+		{
+			"title": "Expedia - Bermuda tourism",
+			"category": "Earlier portfolio work",
+			"agency": "Realise",
+			"dateRange": "03.2016",
+			"thumb": "/images/thumb/bermuda_01.png",
+			"description": "A massive scrollable site with hotspots to access information about the activities in Bermuda.",
+			"techStack": "HTML, JavaScript, CSS, ScrollMagic",
+			"links": [
+				{ "label": "Feel the width", "url": "/showreel/expedia_bermuda" }
+			],
+			"tags": ["Highlights","Corporate"],
+			"flash": false,
+			"notes": "Local copy already listed as: Expedia Bermuda",
+			"exclude": true
+		},
+		{
+			"title": "Heathrow - BA Under 25s banners",
+			"category": "Earlier portfolio work",
+			"agency": "Realise",
+			"dateRange": "01.2016",
+			"thumb": "/images/thumb/heathrowU25_16q1_01.jpg",
+			"description": ["Video banners for a Heathrow / BA campaign targeting younger passengers.","Very eye-catching video banners, with a dynamic feed, which saw high engagement.","Served through DoubleClick."],
+			"techStack": "HTML, JavaScript, GSAP-js, CSS",
+			"links": [
+				{ "label": "DoubleClick preview", "url": "https://www.google.com/doubleclick/studio/externalpreview/#/IGnwXCv1R6GiaDQjoO2hWQ?creativeId=41019248" }
+			],
+			"tags": ["Corporate","Display Ads"],
+			"flash": false,
+			"exclude": false
+		},
+		{
+			"title": "HTML audio - Synthesising audio from an image",
+			"category": "Earlier portfolio work",
+			"agency": "Personal project",
+			"dateRange": "11.2015",
+			"thumb": "/images/thumb/waveformimage_01.png",
+			"description": ["Colour values of an image are converted to audio, using piano frequencies to make the effect more-or-less pleasant.","A second region of the image and areas of contingent black are used to control the volume."],
+			"techStack": "JavaScript, HTML audio",
+			"links": [
+				{ "label": "View experiment", "url": "/showreel/waveformimage/" }
+			],
+			"tags": ["Games"],
+			"flash": false,
+			"notes": "Local copy already listed as: Waveform image",
+			"exclude": true
+		},
+		{
+			"title": "Internal research - Multi-canvas Demo",
+			"category": "Earlier portfolio work",
+			"agency": "One Square Yard",
+			"dateRange": "01.2014",
+			"thumb": "/images/thumb/multiCanvas.jpg",
+			"description": "An experiment to control a unified animation across multiple HTML5 canvas elements, demonstrating the 'roadblock' banner functionality common in Flash banner.",
+			"techStack": "Canvas, utalising JavaScript, jQuery",
+			"links": [
+				{ "label": "View the demo", "url": "/showreel/multiCanvas/" }
+			],
+			"flash": false,
+			"notes": "Local copy already listed as: Multi-canvas",
+			"exclude": true
+		},
+		{
+			"title": "FP Creative - Singing Christmas Card",
+			"category": "Earlier portfolio work",
+			"agency": "FP Creative",
+			"dateRange": "12.2013",
+			"thumb": "/images/thumb/soundcard_01.jpg",
+			"description": ["An animated audio Christmas card.","Developed with mobile friendly HTML5 and desktop Flash versions meaning everyone can enjoy the singing talents of the FP team.","Some immediate feedback:","“Hahahaha!”, “Brilliant!”, “Outstanding.”","“LOVE IT!! Of course the problem you now face is doing better next year.” - Well, I have an idea for that..."],
+			"techStack": "Developed carefully to maximise code reuse between both deliveries, reducing time and cost. HTML5: Canvas, utalising JavaScript, Howler audio API, EaselJS, GSAP-js tweening. Zoe sprite-sheet generation Flash: AS3, GSAP-as tweening, custom SoundSprite class",
+			"links": [
+				{ "label": "View the site (archive version)", "url": "/showreel/fpXmas" },
+				{ "label": "Audio puzzle demo (HTML only)", "url": "/showreel/audioGame/" }
+			],
+			"flash": true,
+			"defunct": true,
+			"notes": "Local copy already listed as: Merry Christmas from FP Creative; Audio game",
+			"exclude": true
+		},
+		{
+			"title": "Jaguar - F-Type Coupé iPad app",
+			"category": "Earlier portfolio work",
+			"agency": "FP Creative",
+			"dateRange": "11.2013",
+			"thumb": "/images/thumb/ftypeCoupe_01.jpg",
+			"description": ["The most recent of five official apps for Jaguar Land Rover in the last two months, marking the maturing of the framework I have developed for FP Creative.","A magazine and technical specifications app for both journalists and the public. Beautiful imagery and full screen video is complemented by extensive text, neatly tucked away in simple scrolling areas. This allows the user to focus on the imagery, yet mine deeply for content.","As with all apps in this frameworks, the user is offered the option to easily switch between multiple languages (eight in this instance). Translations extend to dynamically applied video subtitles, which reduces filesize and video production costs."],
+			"techStack": "AS3, MVC, AIR for desktop and AIR for iOS, Full screen, hardware accelerated video, Native Facebook and Twitter support with GoViral",
+			"links": [
+				{ "label": "Download F-Type Coupé from iTunes", "url": "https://itunes.apple.com/gb/app/f-type-coupe/id737923104?mt=8" }
+			],
+			"tags": ["iOS / AIR","Corporate"],
+			"flash": true,
+			"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "Land Rover - 2014 Models: iPad & Desktop app",
+			"category": "Earlier portfolio work",
+			"agency": "FP Creative",
+			"dateRange": "09.2013",
+			"thumb": "/images/thumb/LR14MY_01.jpg",
+			"description": ["Full retina iPad / desktop app offering an in-depth look at Land Rover's range.","Building on previous apps for Jaguar and Land Rover, this version extends functionality again, offering high quality full-screen video for the best and rich retina experience."],
+			"techStack": "AS3, MVC, AIR for desktop and AIR for iOS, Full screen, hardware accelerated, video, GoViral social feeds API",
+			"links": [
+				{ "label": "Download direct from iTunes", "url": "https://itunes.apple.com/gb/app/2014-land-rover-model-range/id698208336?mt=8" }
+			],
+			"tags": ["iOS / AIR","Corporate"],
+			"flash": true,
+			"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "Range Rover - RR Sport: iPad & Desktop app",
+			"category": "Earlier portfolio work",
+			"agency": "FP Creative",
+			"dateRange": "06.2013",
+			"thumb": "/images/thumb/RR494_01.jpg",
+			"description": ["Full retina iPad app created for a press Ride and Drive event, as part of the launch for the New Range Rover Sport, presented with support for ten languages, and social sharing with iOS native Twitter and email functionality.","This app comes in two flavours:","A free public Apple Store version which features the full magazine style content, with rich image and video content and galleries.","An AdHoc iOS and desktop delivery which contains a second section with maps for Land Rover's drive event, complete with a Wunderland powered weather forecast widget, and full tech spec sheets for the various models under review."],
+			"techStack": "AS3, MVC, AIR for desktop and AIR for iOS, GoViral social feeds API, Wunderland weather API, Flurry analytics",
+			"links": [
+				{ "label": "Download direct from iTunes (BIG. Lots of video.)", "url": "https://itunes.apple.com/gb/app/rrsporttech/id648276068?mt=8" }
+			],
+			"tags": ["iOS / AIR","Corporate"],
+			"flash": true,
+			"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "Jaguar - Jaguar F-Type: iPad app",
+			"category": "Earlier portfolio work",
+			"agency": "FP Creative",
+			"dateRange": "04.2013",
+			"thumb": "/images/thumb/ftype_01.jpg",
+			"description": ["iPad app created for a Media Drive event as part of the launch for the new Jaguar F-Type.","In addition to image and video viewing functionality, the application also features interactive maps, guiding users through the race track and road driving days which were the main feature of their two day trip to Spain."],
+			"techStack": "AS3, MVC, AIR iOS",
+			"tags": ["iOS / AIR","Corporate"],
+			"flash": true,
+			"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "FP Creative - Concrete Wonder: iPad app",
+			"category": "Earlier portfolio work",
+			"agency": "FP Creative",
+			"dateRange": "01.2013",
+			"thumb": "/images/thumb/concrete_01.jpg",
+			"description": ["Photographer Chris Guy wanted to share his passion for Brutalist architecture. We made him an iPad app so viewers can browse a collection of his photos. This not only shows his images beautifully in retina resolution, but allows social sharing via Twitter and email.","Created in part as a proof of concept, this app, built with AIR, uses iOS native functions for a beautifully integrated user experience.","Working with AIR allows the app to be easily repurposed for desktop, maximizing cost effectiveness."],
+			"techStack": "AS3, MVC, AIR iOS, GoViral social feeds API",
+			"links": [
+				{ "label": "Gallery on Bēhance", "url": "http://bit.ly/13CBF73" },
+				{ "label": "Download from iTunes", "url": "https://itunes.apple.com/gb/app/concrete/id594562419?mt=8" }
+			],
+			"tags": ["iOS / AIR"],
+			"flash": true,
+			"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "Range Rover - New Range Rover: Digital press pack",
+			"category": "Earlier portfolio work",
+			"agency": "FP Creative",
+			"dateRange": "10.2012",
+			"thumb": "/images/thumb/LR405_01.jpg",
+			"description": ["iPad and AIR desktop apps were created for a press Ride and Drive event, as part of the launch for the New Range Rover. Journalists found the app easy and informative to use.","In addition to image / video viewing functionality, the application also features interactive maps, guiding users through the journey across Morocco they were about to embark upon."],
+			"techStack": "AS3, MVC, AIR for Desktop and AIR for iOS",
+			"links": [
+				{ "label": "Gallery on Bēhance", "url": "http://bit.ly/VKiNyc" }
+			],
+			"tags": ["iOS / AIR","Corporate"],
+			"flash": true,
+			"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "Bentley - Updatable digital press pack",
+			"category": "Earlier portfolio work",
+			"agency": "FP Creative",
+			"dateRange": "09.2012",
+			"thumb": "/images/thumb/bentley_02.jpg",
+			"description": ["A cross-platform desktop AIR application. This digital press pack was created for the announcement of Bentley’s new sports car, the Continental GT3, at the Paris motor show, 2012.","Highly successful, the app has now been used at multiple motor shows, and had multiple over-the-air content updates.","In addition to image / video / document preview and download functionality, the application updates its content with zip packages making smaller update packages possible using the Update Framework, uses bytearrays for local storage for speed over MySQL (persistent ‘favourite’ lists), and resamples images with bitmapdata to generate all the required sizes to simplify assets generation, and minimise package size."],
+			"techStack": "AS3, MVC, AIR for desktop and Air for iOS, Custom bytearrays for small, fast, local data storage, Uses FZip library",
+			"links": [
+				{ "label": "Gallery on Bēhance", "url": "http://bit.ly/VKSuId" }
+			],
+			"tags": ["iOS / AIR","Corporate"],
+			"flash": true,
+			"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "Santander - F1 Banner",
+			"category": "Earlier portfolio work",
+			"agency": "FP Creative",
+			"dateRange": "10.2011",
+			"thumb": "/images/thumb/f1map_01.jpg",
+			"description": ["A simple banner animation created to compliment the Santander F1 Facebook Games, for the 2012 season.","Features a Santander red dot which flies around the world visiting the 2012 F1 locations.","A slightly hypnotic data driven canvas animation, sadly never to see the light of day."],
+			"techStack": "Canvas animation JavaScript, jQuery, HTML",
+			"links": [
+				{ "label": "View animation (archive version)", "url": "/showreel/f1Map/" }
+			],
+			"flash": false,
+			"notes": "Local copy already listed as: Particles :: Map",
+			"exclude": true
+		},
+		{
+			"title": "Santander - F1 Facebook games",
+			"category": "Earlier portfolio work",
+			"agency": "FP Creative",
+			"dateRange": "05.2011",
+			"thumb": "/images/thumb/santander_01.png",
+			"description": ["A set of four games, all with a racing feel, as part of a campaign which took Facebook likes from 100's to 15,000+ in a matter of months.","The games include reaction, precision, and memory challenges and proved very popular. Fierce competition meant some exceptional scores and high return rates for the campaign."],
+			"techStack": "AS3, MVC Drupal interface for scores",
+			"links": [
+				{ "label": "Gallery on Bēhance", "url": "http://bit.ly/XDiYZA" },
+				{ "label": "Play the games (archive version)", "url": "/showreel/SantanderGames/" }
+			],
+			"tags": ["Social","Corporate","Games"],
+			"flash": true,
+			"defunct": true,
+			"notes": "Local copy already listed as: Santander games",
+			"exclude": true
+		},
+		{
+			"title": "Land Rover - Interactive 3D drive",
+			"category": "Earlier portfolio work",
+			"agency": "FP Creative",
+			"dateRange": "09.2011",
+			"thumb": "/images/thumb/DC100_01.jpg",
+			"description": ["Land Rover wanted something a little different to promote the launch of their new DC100 range, so FP Creative proposed a interactive 3D driving environment, bringing a fun element to the online offer, reflecting Land Rover's ambition for their new concept vehicle.","Made with the Away 3D API, the resulting application allowed the user to explore an open area with hidden information blocks, which revealed various marketing points when they were driven over. Realism was added to driving experience by simulating car body pitch and roll during acceleration braking and turning."],
+			"techStack": "AS3, MVC, Away3D, Full screen support",
+			"links": [
+				{ "label": "Gallery on Bēhance", "url": "http://bit.ly/XDTNpP" }
+			],
+			"tags": ["Corporate","Games"],
+			"flash": true,
+			"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "BBC - World Cup Wallchart, 2010",
+			"category": "Earlier portfolio work",
+			"agency": "Saint",
+			"dateRange": "06.2010",
+			"thumb": "/images/thumb/worldCup_01.jpg",
+			"description": ["BBCs Team Tracker and results Predictor for the 2010 Football World Cup, providing an immersive addition to the BBC's coverage, and was successful for both users and bloggers.","I was the lead developer for the project, advised on project scope, and ensured a timely delivery. In addition to a rather compressed build time, there were many technical challenges in creating this work, making it a most satisfying project."],
+			"techStack": "AS3, MVC, PHP data integration, Social sharing of complex prediction data made possible by custom encoding and compression",
+			"links": [
+				{ "label": "Gallery on Bēhance", "url": "http://bit.ly/XGUQ8j" },
+				{ "label": "Site: Team Tracker", "url": "http://news.bbc.co.uk/sol/shared/inc/v4/world_cup_2010/wallchart/main.html#t" },
+				{ "label": "Site: Result Predictor", "url": "http://news.bbc.co.uk/sol/shared/inc/v4/world_cup_2010/wallchart/main.html#p" }
+			],
+			"tags": ["Social","Public Sector"],
+			"flash": true,
+			"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "V&A - Decode : Recode",
+			"category": "Earlier portfolio work",
+			"agency": "Saint",
+			"dateRange": "12.2010",
+			"thumb": "/images/thumb/recode_02.jpg",
+			"description": ["Multi-award winning promotion and open-source artwork for the V&As Decode digital art exhibition.","Primarily working with the 'Recode' element of this project I worked as a technical guide for the creative team, helping to frame the main Decode artwork as an open source project.","In addition, I created an augmented reality invite and generated several 'kick-starter' recodes of the central artwork."],
+			"techStack": "AS3 AR, Papervision and FLAR Toolkit for invite, AS3 video filter application for recodes.",
+			"links": [
+				{ "label": "Gallery on Bēhance", "url": "http://bit.ly/YWwmsZ" }
+			],
+			"tags": ["Social","Public Sector"],
+			"flash": true,
+			"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "Lloyds - My Business Does Better Because",
+			"category": "Earlier portfolio work",
+			"agency": "Saint",
+			"dateRange": "10.2010",
+			"thumb": "/images/thumb/tips_01.jpg",
+			"description": ["A content oriented, yet gently playful, B2B advice sharing system.","Working closely with the creative team from the beginning, I developed this application which uses a particle system interface to allow a community of businesses to share tips which they feel have helped make them successful. The system includes comment and voting functionality and graphics respond to the social approval of each tip.","Early inclusion in the concept and design process resulted in a delightfully smooth running development process, avoiding problems and extending the final functionality."],
+			"techStack": "AS3, MVC, PHP data integration.",
+			"links": [
+				{ "label": "Gallery on Bēhance", "url": "http://bit.ly/X9ahcW" },
+				{ "label": "View the site", "url": "http://www.mybusinessdoesbetterbecause.co.uk/" }
+			],
+			"tags": ["Social","Corporate"],
+			"flash": true,
+			"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "Home Office - Anti-Knife Crime Campaign",
+			"category": "Earlier portfolio work",
+			"agency": "Saint",
+			"dateRange": "08.2009",
+			"thumb": "/images/thumb/freestyle_01.jpg",
+			"description": ["Highly successful microsite, hosting a video 'Rap-Battle' with an anti knife-crime message. 50,000+ votes in three days. One gold Blue Peter badge. No crashes.","Visitors to the site could watch two rap videos (UGC), flicking between them to judge who they thought was best. Votes were collected and the winner was announced.","A fast turn-around project which had to be very stable, integrating concurrent video streams, user voting, and a high hit-rate, in addition to running lots of beat linked crowd animations to tie the visual and auditory experience together."],
+			"techStack": "AS3, MVC, Integrated two channel video player, PHP data integration",
+			"links": [
+				{ "label": "Gallery on Bēhance", "url": "http://bit.ly/12fE2Np" },
+				{ "label": "Play the Rap battles!", "url": "http://www.itdoesnthavetohappen.info/freestyleking/" }
+			],
+			"tags": ["Social","Public Sector"],
+			"flash": true,
+			"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "Lloyds - TSB Me",
+			"category": "Earlier portfolio work",
+			"agency": "Saint",
+			"dateRange": "03.2011",
+			"thumb": "/images/thumb/tsbMe_01.jpg",
+			"description": ["An application allowing users to make an avatar of/for themselves, based on the design parameters for the official Lloyds characters.","I was involved with this project from an early conceptual and prototyping stage. When Saint chose to outsource the main build, I worked as a developer consultant advising on, for example, strategies to compact 'share' data, allowing the highly complex models to be recreated/deeplinked.","Following the launch, I maintained and extended the final version."],
+			"techStack": "AS3, MVC",
+			"links": [
+				{ "label": "Gallery on Bēhance", "url": "http://bit.ly/12fDerQ" }
+			],
+			"tags": ["Social","Corporate","Games"],
+			"flash": true,
+			"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "Lloyds - Kid's Games",
+			"category": "Earlier portfolio work",
+			"agency": "Saint",
+			"dateRange": "05.2010",
+			"thumb": "/images/thumb/lloydsGames_01.jpg",
+			"description": ["A suite of five kids games with financial subtexts!.","Including a top-down race, maths games, and a perversion of the 'catch dropping things' genre where the player has to avoid the delicious ice-creams raining down in order to save money..."],
+			"techStack": "AS3, MVC",
+			"links": [
+				{ "label": "Gallery on Bēhance", "url": "http://bit.ly/X9c4yQ" },
+				{ "label": "Play the games (archive version)", "url": "/showreel/LloydsGames/" }
+			],
+			"tags": ["Corporate","Games"],
+			"flash": true,
+			"defunct": true,
+			"notes": "Local copy already listed as: Lloyds games",
+			"exclude": true
+		},
+		{
+			"title": "Virgin Group - Virgin Eye - News aggregator",
+			"category": "Earlier portfolio work",
+			"agency": "Saint",
+			"dateRange": "06.2008",
+			"thumb": "/images/thumb/virginEye.jpg",
+			"description": ["Lead developer for a visual front end giving access to news and images from all companies within the Virgin Group, over 7 days.","The design created a universe where each star was a news item."],
+			"techStack": "OOP AS3, Daylife API",
+			"links": [
+				{ "label": "YouTube promo", "url": "https://youtu.be/YfOZ58o1Xw4?t=21" }
+			],
+			"tags": ["Social","Corporate","Public Sector"],
+			"flash": true,
+			"defunct": true,
+			"exclude": false
+		},
+		{
+			"title": "BBC - White Season",
+			"category": "Earlier portfolio work",
+			"agency": "Saint",
+			"dateRange": "03.2008",
+			"thumb": "/images/thumb/whiteseason_01.png",
+			"description": ["A visual comments aggregator for the BBCs White season, which looked at white working class views about race.","We created a particle system which would filter comments from the 'Have Your Say' messages, drawing out emotional content. This could be further sorted to show, for example, geographic bias. The BBC found the data added a level of analysis beyond their usual tools.","I was a lead developer in the small team building this project."],
+			"techStack": "OOP AS2, PHP data integration",
+			"links": [
+				{ "label": "Gallery on Bēhance", "url": "http://bit.ly/XGU63b" },
+				{ "label": "View the site", "url": "http://www.whiteseasonvisualiser.co.uk/" }
+			],
+			"tags": ["Social","Public Sector"],
+			"flash": true,
+			"defunct": true,
+			"exclude": false
+		}
+	]
+}

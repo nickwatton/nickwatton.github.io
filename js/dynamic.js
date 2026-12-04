@@ -170,7 +170,7 @@
     const isReduced = window.matchMedia(`(prefers-reduced-motion: reduce)`) === true || window.matchMedia(`(prefers-reduced-motion: reduce)`).matches === true;
       if (!isReduced) {
         const script = document.createElement('script');
-        script.src = '/static/js/animations.min.js';
+        script.src = '/js/animations.min.js';
         script.defer = true;
         document.head.appendChild(script);
       }
@@ -178,7 +178,7 @@
 
   // --- Bootstrap ---
 
-  fetch('/data/site.json')
+  fetch('/data/data.json')
     .then(res => res.json())
     .then(data => {
       document.getElementById('testimonials').innerHTML = buildTestimonials(data.testimonials);

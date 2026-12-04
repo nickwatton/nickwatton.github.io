@@ -38,35 +38,62 @@
     --job-background-hover-color: hsl(90, 42%, 13%);
 }
 
-@keyframes rotate {
-    to {
-        transform: rotate(var(--rotationAmount));
-    }
-}
-.mode_pixel{
-    --rotationAmount: 30deg;
+.mode_toggle {
+    background: var(--job-background-color);
+    border: 1px solid var(--image-border);
+    border-radius: 999px;
     cursor: pointer;
     height: 34px;
+    padding: 0;
     position: absolute;
     right: 0;
     top: 0;
-    width: 34px;
+    width: 68px;
+}
+.mode_toggle:hover {
+    border-color: var(--anchor-color);
+}
+.mode_toggle:focus-visible {
+    outline: 2px solid var(--anchor-color);
+    outline-offset: 2px;
+}
+.mode_toggle svg {
+    color: var(--text-color-secondary);
+    height: 20px;
+    position: absolute;
+    top: 6px;
+    transition: color 0.3s ease;
+    width: 20px;
+    z-index: 1;
+}
+.mode_toggle .sun_icon {
+    left: 6px;
+}
+.mode_toggle .moon_icon {
+    right: 6px;
+}
+.mode_knob {
+    background: var(--anchor-color);
+    border-radius: 50%;
+    height: 26px;
+    left: 3px;
+    position: absolute;
+    top: 3px;
+    transition: transform 0.3s ease;
+    width: 26px;
+}
+body:not(.dark-mode) .mode_toggle .sun_icon,
+body.dark-mode .mode_toggle .moon_icon {
+    color: var(--bg-color);
+}
+body.dark-mode .mode_knob {
+    transform: translateX(34px);
 }
 @media (prefers-reduced-motion: reduce) {
-    .mode_pixel {
-        --rotationAmount: 0deg;
+    .mode_toggle svg,
+    .mode_knob {
+        transition: none;
     }
-}
-.mode_pixel svg:hover{
-    animation: rotate 0.75s infinite ease-in-out alternate;
-}
-.moon_icon,
-body.dark-mode .sun_icon{
-    display: none;
-}
-.sun_icon,
-body.dark-mode .moon_icon{
-    display: block;
 }
 
 * {
@@ -110,6 +137,12 @@ header div {
     display: inline-block;
     margin-left: 20px;
     vertical-align: top;
+}
+@media only screen and (max-width: 479px) {
+    header > div {
+        display: block;
+        margin: 10px 0 0 20px;
+    }
 }
 .avatar {
     border-radius: 8px;

@@ -1,0 +1,42 @@
+.job .job-body {
+    margin: 0 auto;
+    max-width: 800px;
+    padding: 22px 26px;
+}
+.job .job-body p {
+    padding: 2px 0;
+}
+.job .job-body .title {
+    font-weight: 700;
+}
+.job .job-body .tech-stack {
+    font-size: .9rem;
+    margin-top: .6rem;
+}
+.job .job-body .variants {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    margin-top: .6rem;
+}
+.job .job-body .variants span {
+    font-weight: 700;
+}
+.badge-flash,
+.badge-defunct {
+    border: 1px solid var(--anchor-color);
+    border-radius: 4px;
+    color: var(--anchor-color);
+    font-size: .75rem;
+    font-weight: 700;
+    margin-left: 6px;
+    padding: 1px 6px;
+    white-space: nowrap;
+}
+.badge-defunct {
+    background: var(--anchor-color);
+    color: var(--bg-color);
+}
+.back-link {
+    margin-top: 1rem;
+}

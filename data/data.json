@@ -1,1247 +1,594 @@
 {
-	"activeSection": "home",
-	"copyrightYear": "2021",
-	"workFilters":[
-		{"label":"All", "id":0},
-		{"label":"Highlights", "id":1},
-		{"label":"Corporate", "id":4},
-		{"label":"Display Ads", "id":8},
-		{"label":"Social", "id":3},
-		{"label":"Public Sector", "id":6},
-		{"label":"Games", "id":5},
-		{"label":"iOS / AIR", "id":2}
-	],
-	"homeFilter": 1,
-	"work":[
+	"testimonials": [
 		{
-			"uid": 51,
-			"client":	"Expedia",
-			"job":		"Visit Britain",
-			"agency":	"AmazeRealise",
-			"date":		"202002",
-			"filter":   [0,1,4],
-			"links":	[
-				{
-					"hero":	1,
-					"copy":	"View animation",
-					"url":	"https://codepen.io/2Mogs/pen/BaNzdJa"
-				}],
-			"copy":	"Title lock-up animation for an Expedia tie-in site with the 'No Time To Die' James Bond film.|Hand-rolled SVG animated from a YouTube reference, this animation will be giving lift to a promotional Visit Britain site.",
-			"tech":		"JS, SVG, GSAP",
-			"thumb":	"notimetodie.png",
-			"images":[]
+			"quote": "You've brought curiosity, dedication, and a willingness to jump into any challenge. Since joining, your drive to learn, improve, and help the team grow has made a real impact.",
+			"name": "Tony Goncalves",
+			"role": "Senior Product Manager",
+			"company": "ClearSky",
+			"mobileHighlight": false
 		},
 		{
-			"uid": 50,
-			"client":	"Internal",
-			"job":		"Easter Egg Painter",
-			"agency":	"AmazeRealise",
-			"date":		"202001",
-			"filter":   [0,1,3,7],
-			"links":	[
-				{
-					"hero":	1,
-					"copy":	"Paint an Egg",
-					"url":	"/showreel/eggPainter"
-				},
-				{
-					"hero":	1,
-					"copy":	"AR egg viewer",
-					"url":	"/showreel/eggViewer"
-				},
-				{
-					"hero":	1,
-					"copy":	"Using egg textures to decorate a 3D CSS room - by Ross Angus",
-					"url":	"https://codepen.io/ross-angus/full/XWJYNjO"
-				},
-				{
-					"hero":	1,
-					"copy":	"Egg Hunt (WiP) - by Joe McDowall",
-					"url":	"http://project-egg-hunt.azurewebsites.net/"
-				}],
-			"copy":	"Co-ran a team building challenge, to painter Easter Eggs, then create a game or interface to use the images.|My primary role was creating the initial paint application, using canvas for the main painting app, and live rendering the result onto an interactive 3D egg.|I also took responsibility for encouraging colleagues to contribue to the project, helping with the egg API.|Colleague eggsample links are all works in progress and may not be running...",
-			"tech":		"JS, Three.js, Canvas, SVG, Firebase, GitHub",
-			"thumb":	"eggPainter_01.png",
-			"images":[]
-		},
-		{
-			"uid": 49,
-			"client":	"Internal",
-			"job":		"AR Easter Egg Viewer",
-			"agency":	"AmazeRealise",
-			"date":		"202001",
-			"filter":   [0,1,3,7],
-			"links":	[
-				{
-					"hero":	1,
-					"copy":	"Grab a Hiro marker. Print or on screen.",
-					"url":	"https://commons.wikimedia.org/wiki/File:Hiro_marker_ARjs.png"
-				},
-				{
-					"hero":	1,
-					"copy":	"View some eggs",
-					"url":	"/showreel/eggViewer"
-				},
-				{
-					"hero":	1,
-					"copy":	"Paint an Egg",
-					"url":	"/showreel/eggPainter"
-				}],
-			"copy":	"A companion piece with my Easter Egg painter, this is an augmented reality (AR) egg viewer, which cycles through eggs, displaying them together with the given name and author.|You need to have the Hiro marker printed or on a screen, then point your webcam at it. An egg shold appear, floating in space.",
-			"tech":		"JS, Three.js, Canvas, SVG, Firebase, GitHub",
-			"thumb":	"eggViewer_01.png",
-			"images":[]
-		},
-
-		{
-			"uid": 48,
-			"client":	"Internal",
-			"job":		"Collaborative Advent calendar",
-			"agency":	"AmazeRealise",
-			"date":		"201912",
-			"filter":   [0,3,7],
-			"links":	[
-				{
-					"hero":	1,
-					"copy":	"View the calendar",
-					"url":	"https://tux-advent-calendar.azurewebsites.net/"
-				}],
-			"copy":	"Co-ran a team building challenge, to create and populate an advent calendar.|My roles were creating the initial brief and example content, supervising and encouraging entries, and creating content.|This was a ground-up initiative which helped connect the different physical within the team.",
-			"tech":		"SVG, JS, Firebase, GitHub",
-			"thumb":	"tuxmas_01.jpg",
-			"images":[]
-		},
-		{
-			"uid": 47,
-			"client":	"Co-Op",
-			"job":		"Animation prototype for display ad",
-			"agency":	"AmazeRealise",
-			"date":		"201911",
-			"filter":   [0,4,7,8],
-			"links":	[
-				{
-					"hero":	1,
-					"copy":	"View on CodePen",
-					"url":	"https://codepen.io/2Mogs/full/jOOpGxq"
-				}],
-			"copy":	"This animation was created for a display ad, with a highly constrained file size.|The supplied asset was a 666kb video, so I hand coded as SVG and added CSS animation, reducing the filesize to approx 1% of the original.",
-			"tech":		"SVG, CSS",
-			"thumb":	"coop_01.png",
-			"images":[]
-		},
-		{
-			"uid": 46,
-			"client":	"Oscilloscope Music",
-			"job":		"Stereo audio visualisation",
-			"agency":	"Personal project",
-			"date":		"201910",
-			"filter":   [0,1,7],
-			"links":	[
-				{
-					"hero":	1,
-					"copy":	"Listen and watch",
-					"url":	"/showreel/oscilloscope_audio"
-				}],
-			"copy":	"The sound artist Jerobeam Fenderson (oscilloscopemusic.com) creates music that can be visualised through an oscilloscope. I don't have an oscilloscope, so I wrote a JavaScript player that does the same thing.|This is not an animation.|The graphics are the visual output of specially created music, produced by combining the stereo waveforms.|Featured in Steve Gardner's Tiny Web Animation Newsletter.",
-			"tech":		"JavaScript, Audio API",
-			"thumb":	"oscilliscope_01.png",
-			"images":[]
-		},
-		{
-			"uid": 45,
-			"client":	"Sunlife",
-			"job":		"Funeral Song Generator",
-			"agency":	"AmazeRealise",
-			"date":		"201909",
-			"filter":   [0,1,3,4,7],
-			"links":	[
-				{
-					"hero":	1,
-					"copy":	"Take the quiz",
-					"url":	"https://www.sunlife.co.uk/life-cover/over-50-life-insurance/funeral-song-generator/"
-				}],
-			"copy":	"A fun quiz that selects your funeral song.|A standalone tool within the main Sunlife site.",
-			"tech":		"HTML, JavaScript, CSS",
-			"thumb":	"sunlife_02.png",
-			"images":[]
-		},
-
-		{
-			"uid": 44,
-			"client":	"Brompton",
-			"job":		"Interactive folding Brompton",
-			"agency":	"AmazeRealise",
-			"date":		"201905",
-			"filter":   [0,1,4,7],
-			"links":	[
-				{
-					"hero":	1,
-					"copy":	"View on CodePen",
-					"url":	"https://codepen.io/2Mogs/full/eoVJGr"
-				}],
-			"copy":	"Responsively animated, interactive Brompton bike.|Moving through the three main steps in the bike's amazing fold, this responsive illustration was created out of my passion for these bikes, to help with a pitch to the client.|In addition to demonstrating the fold, the user can also customize the paint, just like ordering the real thing.",
-			"tech":		"SVG, CSS, JavaScript",
-			"thumb":	"brompton_01.png",
-			"images":[]
-		},
-		{
-			"uid": 43,
-			"client":	"Strandbeest",
-			"job":		"Kinetic sculpture",
-			"agency":	"Personal project",
-			"date":		"201905",
-			"filter":   [0,7],
-			"links":	[
-				{
-					"hero":	1,
-					"copy":	"View on CodePen",
-					"url":	"https://codepen.io/2Mogs/full/gJBQwR"
-				}],
-			"copy":	"Animation of Jansen's linkage.|Mechanical linkage fundamental to Theo Jansen's kinetic sculpture Strandbeest. All movement driven by the upper right rotation.|Speed and direction of the animation is controlled through user interaction.",
-			"tech":		"JavaScript",
-			"thumb":	"strandbeest_01.png",
-			"images":[]
-		},
-
-		{
-			"uid": 42,
-			"client":	"Heathrow",
-			"job":		"Christmas retail banners",
-			"agency":	"AmazeRealise",
-			"date":		"201811",
-			"filter":   [0,4,7,8],
-			"links":	[
-				{
-					"hero":	1,
-					"copy":	"DoubleClick preview",
-					"url":	"https://www.google.com/doubleclick/studio/externalpreview/#/ngzctbsCTyWTrVw1eAoOZQ?creativeId=60941996"
-				}],
-			"copy":	"Additions in an extensive portfolio of Heathrow banners.|Technically tricky data driven banners, serving over 100 products in five product groups, to four target markets.|Each banner randomly selected 5 products from a static list for a carousel. Current price and stock availability where checked against a bespoke feed developed in partnership with Heathrow's retail partner, ensuring accurate information was displayed, and click-throughs would never resolve to a 'product unavailable' message.|Served through DoubleClick.",
-			"tech":		"HTML, JavaScript, CSS",
-			"thumb":	"heathrowXmas18.jpg",
-			"images":[]
-		},
-		{
-			"uid": 41,
-			"client":	"Aberdeen Standard Investments",
-			"job":		"Breadth of Capabilities banners",
-			"agency":	"AmazeRealise",
-			"date":		"201810",
-			"filter":   [0,1,4,7,8],
-			"links":	[
-				{
-					"hero":	1,
-					"copy":	"DoubleClick preview",
-					"url":	"https://www.google.com/doubleclick/studio/externalpreview/#/5zBZqPGPSMOO48Fa4fPcrQ?creativeId=60863559"
-				}],
-			"copy":	"Additions to ASIs (SLI) banner portfolio.|Display banners for a multi-language global campaign.|Served through DoubleClick.",
-			"tech":		"HTML, JavaScript, CSS",
-			"thumb":	"ASI_BoC_01.jpg",
-			"images":[]
-		},
-		{
-			"uid": 40,
-			"client":	"CSS Illustration",
-			"job":		"Visit Mars",
-			"agency":	"Personal project",
-			"date":		"201809",
-			"filter":   [0,7],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"View CodePen",
-					"url":	"https://codepen.io/2Mogs/pen/ajGzGo?editors=0100"
-				},
-				{
-					"hero":	1,
-					"copy":	"View original poster",
-					"url":	"https://www.designboom.com/art/invisible-creature-nasa-posters-space-tourism-02-11-2016/"
-				}
-			],
-			"copy":	"Mars poster.|A personal challenge to recreate a NASA/JPL poster just using CSS and HTML markup, ie no images.",
-			"tech":		"CSS",
-			"thumb":	"mars.png",
-			"images":[]
-		},
-
-		{
-			"uid": 39,
-			"client":	"Aberdeen Standard Investments",
-			"job":		"Managed Portfolio Service banners",
-			"agency":	"AmazeRealise",
-			"date":		"201806",
-			"filter":   [0,4,7,8],
-			"links":	[
-				{
-					"hero":	1,
-					"copy":	"DoubleClick preview",
-					"url":	"https://www.google.com/doubleclick/studio/externalpreview/#/nT9vIleSTCGQJEM2HH57OA"
-				}],
-			"copy":	"Additions to ASIs (SLI) banner portfolio.|Display banners with a lightweight animated background, dynamically creating Delaunay triangles.|Served through DoubleClick.",
-			"tech":		"HTML, Canvas, JavaScript, CSS",
-			"thumb":	"asi_mps.jpg",
-			"images":[]
-		},
-
-		{
-			"uid": 38,
-			"client":	"Particle animation",
-			"job":		"Breath with me",
-			"agency":	"Personal project",
-			"date":		"201802",
-			"filter":   [0,3,7],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"View CodeSandbox",
-					"url":	"https://codesandbox.io/embed/rj3jqjz9vq?hidenavigation=1&view=preview"
-				}
-			],
-			"copy":	"Breath with me - Coding challenge winner.|Internal challenge to bring awareness to mental health issues.",
-			"tech":		"HTML Canvas, Modular JavaScript, OOP",
-			"thumb":	"breathWithMe01.png",
-			"images":[]
-		},
-
-		{
-			"uid": 37,
-			"client":	"Research for games",
-			"job":		"Character movement controller",
-			"agency":	"Personal project",
-			"date":		"201709",
-			"filter":   [0,5,7],
-			"links":	[
-				{
-					"hero":	1,
-					"copy":	"View on CodePen",
-					"url":	"https://codepen.io/2Mogs/full/NaPVMr"
-				}],
-			"copy":	"Touch the interface anywhere to reveal the controller.|Move your finger to control a character sprite's movement.|Lift your finger to hide the interface.|Configured to allow larger movement to cause faster movement - two speeds. Small movement - small speed, big movement - bigger speed.",
-			"tech":		"JavaScript, HTML",
-			"thumb":	"movementController_01.png",
-			"images":[]
-		},
-
-		{
-			"uid": 36,
-			"client":	"JS13K Games",
-			"job":		"Lost Love",
-			"agency":	"Personal project",
-			"date":		"201709",
-			"filter":   [0,1,3,5,7],
-			"links":	[
-				{
-					"hero":	1,
-					"copy":	"Play the Game",
-					"url":	"/showreel/js13k_lost_love"
-				},
-				{
-					"hero":	1,
-					"copy":	"JS13K entry",
-					"url":	"http://js13kgames.com/entries/lost-love"
-				}],
-			"copy":	"My entry to the JS13KGames competition.|The challenge was to write a JavaScript in no more than 13k, all in.|I have created a shadowy maze, with some HTML5 audio :)",
-			"tech":		"JavaScript, HTML audio",
-			"thumb":	"lostLove_01.png",
-			"images":[]
-		},
-
-		{
-			"uid": 35,
-			"client":	"Standard Life Investments",
-			"job":		"British and Irish Lions: Game",
-			"agency":	"Realise",
-			"date":		"201706",
-			"filter":   [0,1,4,5,7],
-			"links":	[
-				{
-					"hero":	1,
-					"copy":	"Drone Kick - Play the Game",
-					"url":	"http://labs.realise.com/dronegame/"
-				}],
-			"copy":	"Drone Kick game.|Part of the One Team. One Standard. campaign.|Written with vanilla JavaScript, this is a simple target shoot game. Gameplay needed to be the same on mobile and desktop so the interaction is necessarily simple: automatic missle direction control and one click to fire.|The game can work in a standalone configuration for conferences, with a leaderboard mode to display the top ten scores on a separate sceen.|Over 64,500 plays in a month, with an average 44 plays per person.",
-			"tech":		"HTML, JavaScript, GSAP-js, CSS",
-			"thumb":	"sli_droneGame_01.jpg",
-			"images":[],
-			"awards":[
-				{
-					"copy":	"BT Sport Industry Award. Best Ambassador, Influencer or Partnership of the Year",
-					"url":	"https://www.sportindustry.biz/events/awards/2018/winners"
-				}
-			]
-		},
-
-		{
-			"uid": 34,
-			"client":	"Standard Life Investments",
-			"job":		"British and Irish Lions: Banners",
-			"agency":	"Realise",
-			"date":		"201705",
-			"filter":   [0,1,4,7,8],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"Video banners - DoubleClick preview",
-					"url":	"https://www.google.com/doubleclick/studio/externalpreview/#/mU5rr3xpThi86BO-kiKbeQ"
-				}
-			],
-			"copy":	"Additions to SLIs banner portfolio.|Part of the One Team. One Standard. campaign, these banners run video content to showcase SLIs sponsorship of the 2017 Lions tour.|Served through DoubleClick.",
-			"tech":		"HTML, JavaScript, CSS",
-			"thumb":	"SLI_lions_01.jpg",
-			"images":[]
-		},
-
-		{
-			"uid": 33,
-			"client":	"Heathrow",
-			"job":		"Car parking banners",
-			"agency":	"Realise",
-			"date":		"201701",
-			"filter":   [0,1,4,7,8],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"Valet parking - DoubleClick preview",
-					"url":	"https://www.google.com/doubleclick/studio/externalpreview/#/E75q7NNNQZWY8HmV8Z2oHQ"
-				},
-				{
-					"hero":	1,
-					"copy":	"Meet & Greet - DoubleClick preview",
-					"url":	"https://www.google.com/doubleclick/studio/externalpreview/#/IGlPdgfySpe-Vc3Y55JcPg"
-				},
-				{
-					"hero":	1,
-					"copy":	"Short Stay parking - DoubleClick preview",
-					"url":	"https://www.google.com/doubleclick/studio/externalpreview/#/dS5t4GJ7RymeIcN_Mezjwg"
-				},
-				{
-					"hero":	1,
-					"copy":	"Summer campaign - DoubleClick preview",
-					"url":	"https://www.google.com/doubleclick/studio/externalpreview/#/rz5arq7hTAeyGOa-WKRMMA"
-				}
-			],
-			"copy":	"Additions in an extensive portfolio of Heathrow banners.|These campaigns have seen very high engagement, and presents a clean design and a dynamic feed, in a very lightweight package.|The Summer campaign features a subtle lightweight particle system to add movement and compliment Heathrow's 'Closer' logo.",
-			"tech":		"HTML, JavaScript, GSAP-js, CSS, DoubleClick with dynamic feed",
-			"thumb":	"heathrowCP_17q1_01.png",
-			"images":[]
-		},
-		{
-			"uid": 32,
-			"client":	"Heathrow",
-			"job":		"Banners - World of Potential",
-			"agency":	"Realise",
-			"date":		"201705",
-			"filter":   [0,1,4,7,8],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"DoubleClick preview",
-					"url":	"https://www.google.com/doubleclick/studio/externalpreview/#/iGbr5eSDTZaqM2gdjARfgA"
-				}
-			],
-			"copy":	"A new approach for our Heathrow banners.|These interactive creatives use a slide/drag mechanism to reveal travel imagery. The addition of an auto-play mechanism ensures the final message and CTA is displayed even if the user doesn't inertract.|Dynamic feed. Served through DoubleClick.",
-			"tech":		"HTML, JavaScript, GSAP-js, CSS",
-			"thumb":	"heathrow_17WoP_01.png",
-			"images":[]
-		},
-
-		{
-			"uid": 31,
-			"client":	"Skills development",
-			"job":		"DoubleClick Studio Certification",
-			"agency":	"Realise",
-			"date":		"201702",
-			"filter":   [0,1,7,8],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"DoubleClick certified user profile",
-					"url":	"https://www.richmediagallery.com/tools/certified-users#certifiedUser:13511~"
-				},
-				{
-					"hero":	1,
-					"copy":	"Read about Studio Certification",
-					"url":	"http://www.richmediagallery.com/tools/certification"
-				}
-			],
-			"copy":	"I am now a certified developer for DoubleClick banners.|This means I have demonstrated my knowledge and skills to build high quality rich media ads within DoubleClick Studio, with particular knowledge regarding the development of dynamic content creatives.|In addition, I am QA certified for DoubleClick banners, so my builds are more likely to pass their audits first time, and be ready to publish more quickly.",
-			"tech":		"HTML banners",
-			"thumb":	"dc-cert.png",
-			"images":["dc-qa.png"]
-		},
-
-		{
-			"uid": 30,
-			"client":	"Particle animation",
-			"job":		"My Sensitive Heart",
-			"agency":	"Personal project",
-			"date":		"201702",
-			"filter":   [0,7],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"View CodePen",
-					"url":	"http://codepen.io/2Mogs/full/XpygZZ"
-				}
-			],
-			"copy":	"My Sensitive Heart - Valentine's Day competition winner and CodePen Picked Pen.|Internal competition to code a Valentine's Day card. No external code libraries nor images allowed.",
-			"tech":		"HTML Canvas, JavaScript, OOP",
-			"thumb":	"sensitiveHeart.png",
-			"images":[]
-		},
-
-
-		{
-			"uid": 29,
-			"client":	"Not on the High Street",
-			"job":		"Christmas banners",
-			"agency":	"Realise",
-			"date":		"201611",
-			"filter":   [0,4,7,8],
-			"copy":	"Built the banners for Not On The High Street's Christmas campaign.|Eight desktop and mobile sizes, served through DoubleClick.",
-			"tech":		"HTML, JavaScript, CSS",
-			"thumb":	"noths_01.jpg",
-			"images":[]
-		},
-
-		{
-			"uid": 28,
-			"client":	"Dynamic pattern drawing",
-			"job":		"The Pentagram of Venus",
-			"agency":	"Personal project",
-			"date":		"201610",
-			"filter":   [0,7],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"View CodePen",
-					"url":	"http://codepen.io/2Mogs/full/zNeJYP/"
-				}
-			],
-			"copy":	"The Pentagram of Venus: Orbital patterns.|Pairs of planets make patterns as they dance through our heavens.|I used my solar system code to map some of them.",
-			"tech":		"HTML Canvas, JavaScript, OOP",
-			"thumb":	"pentagramOfVenus01.png",
-			"images":[]
-		},
-
-		{
-			"uid": 27,
-			"client":	"OOP Programming experiment",
-			"job":		"Solar System",
-			"agency":	"Personal project",
-			"date":		"201608",
-			"filter":   [0,7],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"View CodePen",
-					"url":	"http://codepen.io/2Mogs/full/OXBEvB/"
-				}
-			],
-			"copy":	"An orbiting body particle system.|A simplified model of our solar system.|This is created through a system of linked particles, with an orbital heirachy, which is to say a particle will rotate around its parent, whilst the parent rotates around its own parent.| There is no limit to the depth.|Sizes are sort-of correct for the planets, as are orbital radii. Moons have been fudged to make them visible, and the sun is way to small. If all sizes were accurate the planets would be too small to see!",
-			"tech":		"HTML Canvas, JavaScript, OOP",
-			"thumb":	"orrery_1.png",
-			"images":[]
-		},
-
-		{
-			"uid": 26,
-			"client":	"Research for banner FX",
-			"job":		"Fireflies",
-			"agency":	"Personal project",
-			"date":		"201608",
-			"filter":   [0,7],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"View CodePen",
-					"url":	"http://codepen.io/2Mogs/full/qNKGoy/"
-				}
-			],
-			"copy":	"An advanced particle effect to simulate fireflies swarming.|The particles have individual movement, which is influenced by points which attract or repel.|The drawing of the swarm as a whole is influenced by a population manager, which keeps count of the number of particles in each of a defined grid of cells. The more particles in a sector, the bigger the particle.|CSS blur and contrast filters are used on the canvas to soften the effect, and the fireflies appear to glow more brightly as they cluster together.|The effect takes a moment or two to build, just like real fireflies gathering.",
-			"tech":		"HTML Canvas, JavaScript, OOP, CSS",
-			"thumb":	"firefly_1.png",
-			"images":[]
-		},
-
-		{
-			"uid": 25,
-			"client":	"Research for banner FX",
-			"job":		"Smoke",
-			"agency":	"Personal project",
-			"date":		"201605",
-			"filter":   [0,7],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"View CodePen",
-					"url":	"http://codepen.io/2Mogs/full/jyJKBY"
-				}
-			],
-			"copy":	"A particle effect to simulate smoke as a canvas animation",
-			"tech":		"HTML Canvas, JavaScript, CSS",
-			"thumb":	"smoke_1.jpg",
-			"images":[]
-		},
-		{
-			"uid": 24,
-			"client":	"Research for banner FX",
-			"job":		"Cogs",
-			"agency":	"Personal project",
-			"date":		"201607",
-			"filter":   [0,7],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"View CodePen",
-					"url":	"http://codepen.io/2Mogs/full/KrQmrQ/"
-				}
-			],
-			"copy":	"Drawing and animating cogs in canvas",
-			"tech":		"HTML Canvas, JavaScript",
-			"thumb":	"cog.png",
-			"images":[]
-		},
-		{
-			"uid": 23,
-			"client":	"Research for banner FX",
-			"job":		"Animation FPS",
-			"agency":	"Personal project",
-			"date":		"201605",
-			"filter":   [0,7],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"View the demo",
-					"url":	"/showreel/fps/"
-				}
-			],
-			"copy":	"Request animation frame (RAF), is currently the best way to control animation. It respects the browser's resources and everything stops when a tab is in the background. Great news for mobile batteries! But, you can't set the frames per second (fps), which defaults to about 60fps. However, a check for elapsed time within the RAF loop allows finer control. This is a simple demonstration of this technique.",
-			"tech":		"JavaScript",
-			"thumb":	"fps.png",
-			"images":[]
-		},
-
-		{
-			"uid": 22,
-			"client":	"Expedia",
-			"job":		"Bermuda tourism",
-			"agency":	"Realise",
-			"date":		"201603",
-			"filter":   [0,1,4,7],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"Feel the width",
-					"url":	"/showreel/expedia_bermuda"
-				}
-			],
-			"copy":	"A massive scrollable site with hotspots to access information about the activities in Bermuda.",
-			"tech":		"HTML, JavaScript, CSS, ScrollMagic",
-			"thumb":	"bermuda_01.png",
-			"images":[]
-		},
-
-		{
-			"uid": 21,
-			"client":	"Heathrow",
-			"job":		"BA Under 25s banners",
-			"agency":	"Realise",
-			"date":		"201601",
-			"filter":   [0,4,7,8],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"DoubleClick preview",
-					"url":	"https://www.google.com/doubleclick/studio/externalpreview/#/IGnwXCv1R6GiaDQjoO2hWQ?creativeId=41019248"
-				}
-			],
-			"copy":	"Video banners for a Heathrow / BA campaign targeting younger passengers.|Very eye-catching video banners, with a dynamic feed, which saw high engagement.|Served through DoubleClick.",
-			"tech":		"HTML, JavaScript, GSAP-js, CSS",
-			"thumb":	"heathrowU25_16q1_01.jpg",
-			"images":[]
-		},
-
-		{
-			"uid": 20,
-			"client":	"HTML audio",
-			"job":		"Synthesising audio from an image",
-			"agency":	"Personal project",
-			"date":		"201511",
-			"filter":   [0,7,5],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"View experiment",
-					"url":	"/showreel/waveformimage/"
-				}
-			],
-			"copy":	"Colour values of an image are converted to audio, using piano frequencies to make the effect more-or-less pleasant.|A second region of the image and areas of contingent black are used to control the volume.",
-			"tech":		"JavaScript, HTML audio",
-			"thumb":	"waveformimage_01.png",
-			"images":[]
-		},
-		{
-			"uid": 2,
-			"archived": true,
-			"client":	"Internal research",
-			"job":		"Multi-canvas Demo",
-			"agency":	"One Square Yard",
-			"date":		"201401",
-			"filter":   [0,7],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"View the demo",
-					"url":	"/showreel/multiCanvas/"
-				}
-			],
-			"copy":	"An experiment to control a unified animation across multiple HTML5 canvas elements, demonstrating the 'roadblock' banner functionality common in Flash banner.",
-			"tech":		"Canvas, utalising JavaScript, jQuery",
-			"thumb":	"multiCanvas.jpg",
-			"images":[]
-		},
-		{
-			"uid": 1,
-			"archived": true,
-			"client":	"FP Creative",
-			"job":		"Singing Christmas Card",
-			"agency":	"FP Creative",
-			"date":		"201312",
-			"filter":   [0,7],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"View the site (archive version)",
-					"url":	"/showreel/fpXmas"
-				},
-				{
-					"copy":	"Audio puzzle demo (HTML only)",
-					"url":	"/showreel/audioGame/"
-				}
-			],
-			"copy":	"An animated audio Christmas card.|Developed with mobile friendly HTML5 and desktop Flash versions meaning everyone can enjoy the singing talents of the FP team.|Some immediate feedback:|“Hahahaha!”, “Brilliant!”, “Outstanding.”|“LOVE IT!! Of course the problem you now face is doing better next year.” - Well, I have an idea for that...",
-			"tech":		"Developed carefully to maximise code reuse between both deliveries, reducing time and cost.|HTML5:|Canvas, utalising JavaScript, Howler audio API, EaselJS, GSAP-js tweening. Zoe sprite-sheet generation|Flash:|AS3, GSAP-as tweening, custom SoundSprite class",
-			"thumb":		"soundcard_01.jpg",
-			"images":[]
-		},
-		{
-			"uid": 19,
-			"client":	"Jaguar",
-			"job":		"F-Type Coupé iPad app",
-			"agency":	"FP Creative",
-			"date":		"201311",
-			"filter":   [0,2,4],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"Download F-Type Coupé from iTunes",
-					"url":	"https://itunes.apple.com/gb/app/f-type-coupe/id737923104?mt=8"
-				}
-			],
-			"copy":	"The most recent of five official apps for Jaguar Land Rover in the last two months, marking the maturing of the framework I have developed for FP Creative.|A magazine and technical specifications app for both journalists and the public. Beautiful imagery and full screen video is complemented by extensive text, neatly tucked away in simple scrolling areas. This allows the user to focus on the imagery, yet mine deeply for content.|As with all apps in this frameworks, the user is offered the option to easily switch between multiple languages (eight in this instance). Translations extend to dynamically applied video subtitles, which reduces filesize and video production costs.",
-			"tech":		"AS3, MVC,|AIR for desktop and AIR for iOS,|Full screen, hardware accelerated video,|Native Facebook and Twitter support with GoViral",
-			"thumb":		"ftypeCoupe_01.jpg",
-			"images":[]
-		},
-		{
-			"uid": 18,
-			"client":	"Land Rover",
-			"job":		"2014 Models: iPad & Desktop app",
-			"agency":	"FP Creative",
-			"date":		"201309",
-			"filter":   [0,2,4],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"Download direct from iTunes",
-					"url":	"https://itunes.apple.com/gb/app/2014-land-rover-model-range/id698208336?mt=8"
-				}
-			],
-			"copy":		"Full retina iPad / desktop app offering an in-depth look at Land Rover's range.|Building on previous apps for Jaguar and Land Rover, this version extends functionality again, offering high quality full-screen video for the best and rich retina experience.",
-			"tech":		"AS3, MVC,|AIR for desktop and AIR for iOS,|Full screen, hardware accelerated, video,|GoViral social feeds API",
-			"thumb":		"LR14MY_01.jpg",
-			"images":[]
-		},
-		{
-			"uid": 17,
-			"client":	"Range Rover",
-			"job":		"RR Sport: iPad & Desktop app",
-			"agency":	"FP Creative",
-			"date":		"201306",
-			"filter":   [0,2,4],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"Download direct from iTunes (BIG. Lots of video.)",
-					"url":	"https://itunes.apple.com/gb/app/rrsporttech/id648276068?mt=8"
-				}
-			],
-			"copy":		"Full retina iPad app created for a press Ride and Drive event, as part of the launch for the New Range Rover Sport, presented with support for ten languages, and social sharing with iOS native Twitter and email functionality.|This app comes in two flavours:|A free public Apple Store version which features the full magazine style content, with rich image and video content and galleries.|An AdHoc iOS and desktop delivery which contains a second section with maps for Land Rover's drive event, complete with a Wunderland powered weather forecast widget, and full tech spec sheets for the various models under review.",
-			"tech":		"AS3, MVC,|AIR for desktop and AIR for iOS,|GoViral social feeds API,|Wunderland weather API,|Flurry analytics",
-			"thumb":		"RR494_01.jpg",
-			"images":[]
-		},
-		{
-			"uid": 16,
-			"client":	"Jaguar",
-			"job":		"Jaguar F-Type: iPad app",
-			"agency":	"FP Creative",
-			"date":		"201304",
-			"filter":   [0,2,4],
-			"links":[
-			],
-			"copy":		"iPad app created for a Media Drive event as part of the launch for the new Jaguar F-Type.|In addition to image and video viewing functionality, the application also features interactive maps, guiding users through the race track and road driving days which were the main feature of their two day trip to Spain.",
-			"tech":		"AS3, MVC,|AIR iOS",
-			"thumb":		"ftype_01.jpg",
-			"images":[]
-		},
-		{
-			"uid": 15,
-			"client":	"FP Creative",
-			"job":		"Concrete Wonder: iPad app",
-			"agency":	"FP Creative",
-			"date":		"201301",
-			"filter":   [0,2],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"Gallery on B&#275;hance",
-					"url":	"http://bit.ly/13CBF73"
-				},
-				{
-					"copy":	"Download from iTunes",
-					"url":	"https://itunes.apple.com/gb/app/concrete/id594562419?mt=8"
-				}
-			],
-			"copy":		"Photographer Chris Guy wanted to share his passion for Brutalist architecture. We made him an iPad app so viewers can browse a collection of his photos. This not only shows his images beautifully in retina resolution, but allows social sharing via Twitter and email.|Created in part as a proof of concept, this app, built with AIR, uses iOS native functions for a beautifully integrated user experience.|Working with AIR allows the app to be easily repurposed for desktop, maximizing cost effectiveness.",
-			"tech":		"AS3, MVC,|AIR iOS,|GoViral social feeds API",
-			"thumb":		"concrete_01.jpg",
-			"images":[]
-		},
-		{
-			"uid": 14,
-			"client":	"Range Rover",
-			"job":		"New Range Rover: Digital press pack",
-			"agency":	"FP Creative",
-			"date":		"201210",
-			"filter":   [0,2,4],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"Gallery on B&#275;hance",
-					"url":	"http://bit.ly/VKiNyc"
-				}
-			],
-			"copy":		"iPad and AIR desktop apps were created for a press Ride and Drive event, as part of the launch for the New Range Rover. Journalists found the app easy and informative to use.|In addition to image / video viewing functionality, the application also features interactive maps, guiding users through the journey across Morocco they were about to embark upon.",
-			"tech":		"AS3, MVC,|AIR for Desktop and AIR for iOS",
-			"thumb":		"LR405_01.jpg",
-			"images":[]
-		},
-		{
-			"uid": 13,
-			"client":	"Bentley",
-			"job":		"Updatable digital press pack",
-			"agency":	"FP Creative",
-			"date":		"201209",
-			"filter":   [0,2,4],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"Gallery on B&#275;hance",
-					"url":	"http://bit.ly/VKSuId"
-				}
-			],
-			"copy":		"A cross-platform desktop AIR application. This digital press pack was created for the announcement of Bentley’s new sports car, the Continental GT3, at the Paris motor show, 2012.|Highly successful, the app has now been used at multiple motor shows, and had multiple over-the-air content updates.|In addition to image / video / document preview and download functionality, the application updates its content with zip packages making smaller update packages possible using the Update Framework, uses bytearrays for local storage for speed over MySQL (persistent ‘favourite’ lists), and resamples images with bitmapdata to generate all the required sizes to simplify assets generation, and minimise package size.",
-			"tech":		"AS3, MVC,|AIR for desktop and Air for iOS,|Custom bytearrays for small, fast, local data storage,|Uses FZip library",
-			"thumb":		"bentley_02.jpg",
-			"images":[]
-		},
-		{
-			"uid": 0,
-			"archived": true,
-			"client":	"Santander",
-			"job":		"F1 Banner",
-			"agency":	"FP Creative",
-			"date":		"201110",
-			"filter":   [0,7],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"View animation (archive version)",
-					"url":	"/showreel/f1Map/"
-				}
-			],
-			"copy":	"A simple banner animation created to compliment the Santander F1 Facebook Games, for the 2012 season.|Features a Santander red dot which flies around the world visiting the 2012 F1 locations.|A slightly hypnotic data driven canvas animation, sadly never to see the light of day.",
-			"tech":		"Canvas animation|JavaScript, jQuery, HTML",
-			"thumb":		"f1map_01.jpg",
-			"images":[]
-		},
-		{
-			"uid": 12,
-			"client":	"Santander",
-			"job":		"F1 Facebook games",
-			"agency":	"FP Creative",
-			"date":		"201105",
-			"filter":   [0,3,4,5],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"Gallery on B&#275;hance",
-					"url":	"http://bit.ly/XDiYZA"
-				},
-				{
-					"tech":	"flash",
-					"copy":	"Play the games (archive version)",
-					"url":	"/showreel/SantanderGames/"
-				}
-			],
-			"copy":		"A set of four games, all with a racing feel, as part of a campaign which took Facebook likes from 100's to 15,000+ in a matter of months.|The games include reaction, precision, and memory challenges and proved very popular. Fierce competition meant some exceptional scores and high return rates for the campaign.",
-			"tech":		"AS3, MVC|Drupal interface for scores",
-			"thumb":		"santander_01.png",
-			"images":[]
-		},
-		{
-			"uid": 11,
-			"client":	"Land Rover",
-			"job":		"Interactive 3D drive",
-			"agency":	"FP Creative",
-			"date":		"201109",
-			"filter":   [0,4,5],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"Gallery on B&#275;hance",
-					"url":	"http://bit.ly/XDTNpP"
-				}
-			],
-			"copy":		"Land Rover wanted something a little different to promote the launch of their new DC100 range, so FP Creative proposed a interactive 3D driving environment, bringing a fun element to the online offer, reflecting Land Rover's ambition for their new concept vehicle.|Made with the Away 3D API, the resulting application allowed the user to explore an open area with hidden information blocks, which revealed various marketing points when they were driven over. Realism was added to driving experience by simulating car body pitch and roll during acceleration braking and turning.",
-			"tech":		"AS3, MVC,|Away3D,|Full screen support",
-			"thumb":"DC100_01.jpg",
-			"images":[]
-		},
-		{
-			"uid": 10,
-			"client":	"BBC",
-			"job":		"World Cup Wallchart, 2010",
-			"agency":	"Saint",
-			"date":		"201006",
-			"filter":   [0,3,6],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"Gallery on B&#275;hance",
-					"url":	"http://bit.ly/XGUQ8j"
-				},
-				{
-					"copy":	"Site: Team Tracker",
-					"url":	"http://news.bbc.co.uk/sol/shared/inc/v4/world_cup_2010/wallchart/main.html#t"
-				},
-				{
-					"copy":	"Site: Result Predictor",
-					"url":	"http://news.bbc.co.uk/sol/shared/inc/v4/world_cup_2010/wallchart/main.html#p"
-				}
-			],
-			"copy":		"BBCs Team Tracker and results Predictor for the 2010 Football World Cup, providing an immersive addition to the BBC's coverage, and was successful for both users and bloggers.|I was the lead developer for the project, advised on project scope, and ensured a timely delivery. In addition to a rather compressed build time, there were many technical challenges in creating this work, making it a most satisfying project. ",
-			"tech":		"AS3, MVC,|PHP data integration,|Social sharing of complex prediction data made possible by custom encoding and compression",
-			"thumb":"worldCup_01.jpg",
-			"images":[],
-			"awards":[
-				{
-					"copy":	"One Show Silver Pencil",
-					"url":	"http://www.oneclub.org/oc/press/-winners-announced-for-one-show-interactive"
-				},
-				{
-					"copy":	"Silver Lovie Award",
-					"url":	"http://lovieawards.eu/winners/?year=2011"
-				}
-			]
-		},
-		{
-			"uid": 9,
-			"client":	"V&A",
-			"job":		"Decode : Recode",
-			"agency":	"Saint",
-			"date":		"201012",
-			"filter":   [0,3,6],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"Gallery on B&#275;hance",
-					"url":	"http://bit.ly/YWwmsZ"
-				}
-			],
-			"copy":		"Multi-award winning promotion and open-source artwork for the V&As Decode digital art exhibition.|Primarily working with the 'Recode' element of this project I worked as a technical guide for the creative team, helping to frame the main Decode artwork as an open source project.|In addition, I created an augmented reality invite and generated several 'kick-starter' recodes of the central artwork.",
-			"tech":		"AS3 AR,|Papervision and FLAR Toolkit for invite,|AS3 video filter application for recodes.",
-			"thumb":"recode_02.jpg",
-			"images":[],
-			"awards":[
-				{
-					"copy":	"Lots, including:",
-					"url":	""
-				},
-				{
-					"copy":	"7 BIMAs including the Grand Prix",
-					"url":	"http://www.bimaawards.com/2010-finalists.php"
-				},
-				{
-					"copy":	"D&AD in Book",
-					"url":	"http://www.dandad.org/awards/professional/2010/categories/diga/digital-advertising"
-				},
-				{
-					"copy":	"Bronze Cannes Cyber Lion",
-					"url":	"http://theinspirationroom.com/daily/2010/cyber-lions-winners-at-cannes-2010/"
-				}
-			]
-		},
-		{
-			"uid": 8,
-			"client":	"Lloyds",
-			"job":		"My Business Does Better Because",
-			"agency":	"Saint",
-			"date":		"201010",
-			"filter":   [0,3,4],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"Gallery on B&#275;hance",
-					"url":	"http://bit.ly/X9ahcW"
-				},
-				{
-					"copy":	"View the site",
-					"url":	"http://www.mybusinessdoesbetterbecause.co.uk/"
-				}
-			],
-			"copy":		"A content oriented, yet gently playful, B2B advice sharing system.|Working closely with the creative team from the beginning, I developed this application which uses a particle system interface to allow a community of businesses to share tips which they feel have helped make them successful. The system includes comment and voting functionality and graphics respond to the social approval of each tip.|Early inclusion in the concept and design process resulted in a delightfully smooth running development process, avoiding problems and extending the final functionality. ",
-			"tech":		"AS3, MVC,|PHP data integration.",
-			"thumb":"tips_01.jpg",
-			"images":[]
-		},
-		{
-			"uid": 7,
-			"client":	"Home Office",
-			"job":		"Anti-Knife Crime Campaign",
-			"agency":	"Saint",
-			"date":		"200908",
-			"filter":   [0,3,6],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"Gallery on B&#275;hance",
-					"url":	"http://bit.ly/12fE2Np"
-				},
-				{
-					"copy":	"Play the Rap battles!",
-					"url":	"http://www.itdoesnthavetohappen.info/freestyleking/"
-				}
-			],
-			"copy":		"Highly successful microsite, hosting a video 'Rap-Battle' with an anti knife-crime message. 50,000+ votes in three days. One gold Blue Peter badge. No crashes.|Visitors to the site could watch two rap videos (UGC), flicking between them to judge who they thought was best. Votes were collected and the winner was announced.|A fast turn-around project which had to be very stable, integrating concurrent video streams, user voting, and a high hit-rate, in addition to running lots of beat linked crowd animations to tie the visual and auditory experience together.",
-			"tech":		"AS3, MVC,|Integrated two channel video player,|PHP data integration",
-			"thumb":"freestyle_01.jpg",
-			"images":[
-				{
-					"copy":	"",
-					"url":	""
-				}
-			],
-            "awards":[
-				{
-					"copy":	"NMA Campaign of the Month, October 2009",
-					"url":	"http://econsultancy.com/uk/nma-archive/41323-ad-watch-home-office-rap-off-has-a-good-chance-of-cutting-knife-crime"
-				},
-				{
-					"copy":	"Campaign 3rd Best Digital Ad of 2009",
-					"url":	"http://cargocollective.com/colorstrip/Freestyle-King"
-				},
-				{
-					"copy":	"Gold Blue Peter badge for the winner",
-					"url":	"http://www.bbc.co.uk/pressoffice/pressreleases/stories/2009/12_december/28/bluepeter.shtml"
-				}
-			]
-		},
-		{
-			"uid": 6,
-			"client":	"Lloyds",
-			"job":		"TSB Me",
-			"agency":	"Saint",
-			"date":		"201103",
-			"filter":   [0,3,4,5],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"Gallery on B&#275;hance",
-					"url":	"http://bit.ly/12fDerQ"
-				}
-			],
-			"copy":		"An application allowing users to make an avatar of/for themselves, based on the design parameters for the official Lloyds characters.|I was involved with this project from an early conceptual and prototyping stage. When Saint chose to outsource the main build, I worked as a developer consultant advising on, for example, strategies to compact 'share' data, allowing the highly complex models to be recreated/deeplinked.|Following the launch, I maintained and extended the final version.",
-			"tech":		"AS3, MVC",
-			"thumb":"tsbMe_01.jpg",
-			"images":[]
-		},
-		{
-			"uid": 5,
-			"client":	"Lloyds",
-			"job":		"Kid's Games",
-			"agency":	"Saint",
-			"date":		"201005",
-			"filter":   [0,4,5],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"Gallery on B&#275;hance",
-					"url":	"http://bit.ly/X9c4yQ"
-				},
-				{
-					"copy":	"Play the games (archive version)",
-					"url":	"/showreel/LloydsGames/"
-				}
-			],
-			"copy":		"A suite of five kids games with financial subtexts!.|Including a top-down race, maths games, and a perversion of the 'catch dropping things' genre where the player has to avoid the delicious ice-creams raining down in order to save money...",
-			"tech":		"AS3, MVC",
-			"thumb":"lloydsGames_01.jpg",
-			"images":[]
-		},
-		{
-			"uid": 4,
-			"client":	"Virgin Group",
-			"job":		"Virgin Eye - News aggregator",
-			"agency":	"Saint",
-			"date":		"200806",
-			"filter":   [0,3,4,6],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"YouTube promo",
-					"url":	"https://youtu.be/YfOZ58o1Xw4?t=21"
-				}
-			],
-			"copy":		"Lead developer for a visual front end giving access to news and images from all companies within the Virgin Group, over 7 days.|The design created a universe where each star was a news item.",
-			"tech":		"OOP AS3,|Daylife API",
-			"thumb":"virginEye.jpg"
-		},
-		{
-			"uid": 3,
-			"client":	"BBC",
-			"job":		"White Season",
-			"agency":	"Saint",
-			"date":		"200803",
-			"filter":   [0,3,6],
-			"links":[
-				{
-					"hero":	1,
-					"copy":	"Gallery on B&#275;hance",
-					"url":	"http://bit.ly/XGU63b"
-				},
-				{
-					"copy":	"View the site",
-					"url":	"http://www.whiteseasonvisualiser.co.uk/"
-				}
-			],
-			"copy":		"A visual comments aggregator for the BBCs White season, which looked at white working class views about race.|We created a particle system which would filter comments from the 'Have Your Say' messages, drawing out emotional content. This could be further sorted to show, for example, geographic bias. The BBC found the data added a level of analysis beyond their usual tools.|I was a lead developer in the small team building this project.",
-			"tech":		"OOP AS2,|PHP data integration",
-			"thumb":"whiteseason_01.png"
-		}
-	],
-
-
-
-
-
-	"pages":[
-		{
-			"id": "home",
-			"static": false,
-			"sections":[
-				{
-					"header": "News",
-					"body": "Joined the front end team at Storm ID, currently focussed on Scottish Government sites and a11y",
-					"className": "news",
-					"archived": false,
-					"displayDate": "February 2022"
-				},
-				{
-					"header": "News",
-					"body": "Working as a senior software engineer at Secureworks, working on frontend developments in React and Backbone.",
-					"className": "news",
-					"archived": true,
-					"displayDate": "April 2021"
-				},
-				{
-					"header": "News",
-					"body": "Currently looking for work as a front end developer, with React.",
-					"className": "news",
-					"archived": true,
-					"displayDate": "March 2020"
-				},
-				{
-					"header": "Recent Highlights",
-					"body": "Completed a big accessibility update for Transport Scotland!"
-				}
-			]
-		},
-		{
-			"id": "work",
-			"static": false,
-			"sections":[
-				{
-					"header": "Filters",
-					"body": ""
-				}
-			]
-		},
-		{
-			"id": "about",
-			"static": true,
-			"sections":[
-				{
-					"header": "About me",
-					"body": "A front end developer and Visual Technologist with 6 years experience at AmazeRealise. I have worked with many fintech sites including Scottish Widows, Sunlife and Lloyds.|I was also responsible for the company's banner output, enabling the transition from Flash to HTML5 with the development of a bespoke animation framework, and conducting training across the dev and CS teams.|I am an enthusiastic, self motivated and creative developer, with strong JavaScript skills and a specialism in campaign microsites and web animation that stretches back over twenty years.|An early-adopter actionscript developer, I applied my training in physical theatre to facilitate my joy in making things move. I’ve worked as lead developer on several award winning projects and even won a Blue Peter Gold badge, by proxy.|I am a regular CodePen contributor, and my work has featured in their round-ups and Steve Gardener’s Tiny Animation Newsletter.|I enjoy the shared vision of working in teams, and take great pleasure in mentoring others."
-				},
-				{
-					"header": "About this site",
-					"body": "This site is made using React as part of my ongoing professional development.|You can check the code at the following github directory:",
-					"linkCopy": "github.com/nickwatton/portfolio.git",
-					"url": "https://github.com/nickwatton/portfolio.git"
-				},
-				{
-					"header": "Tech stack",
-					"body": "JavaScript, with React (ES5, ES6)|CSS , SASS|HTML5 (inc Canvas, Audio & Video APIs)|Web Animation (inc JS, CSS, SVG, GSAP, Three.js, AR)|Display advertising platforms (DoubleClick certified, FlashTalking)|Version control (Git, SVN)|Waterfall and agile methodologies |CMS (Ektron, Teamsite)|Line management, and team knowledge share presentations|Actionscript (AS2/3, inc AIR for iOS)"
-				}
-			]
-		},
-		{
-			"id": "contact",
-			"static": false,
-			"sections":[
-				{
-					"header": "Contact",
-					"body": "Nick Watton|Edinburgh|nickwatton@gmail.com"
-				}
-			]
-		}
-	],
-
-
-
-
-
-	"quotes":
-	[
-		{
-			"quote":	"Nick is a great developer. He is not only technically proficient but also very creative and has a solutions orientated approach.",
-			"name":		"Adam Graham",
-			"position":	"CEO, The Marketing Group Plc"
+			"quote": "A talented developer and key team member on significant projects for some of Storm's highest profile clients, demonstrating strong core front end competencies and an appetite for personal growth and skill development.",
+			"name": "Mick Perkins",
+			"role": "Technical Lead",
+			"company": "Storm ID",
+			"mobileHighlight": true
 		},
 		{
 			"quote": "A fantastic coder, a brilliant mixture of skill and experience, plus has an insanely curious mind which makes him a fantastic addition to any project.",
 			"name": "Chris Jefford",
-			"position": "Founder / CEO, Truant",
-			"archived": true
+			"role": "Founder/CEO",
+			"company": "Truant",
+			"mobileHighlight": false
 		},
 		{
-			"quote":	"A true wizard at using code and maths to create the most amazing visual animations and experiences. Honestly, look him up on CodePen.",
-			"name":		"David Storey",
-			"position":	"Head Of Web Development, AmazeRealise"
+			"quote": "A true wizard at using code and maths to create the most amazing visual animations and experiences. Honestly, look him up on <a href=\"https://codepen.io/2Mogs\">CodePen</a>.",
+			"name": "David Storey",
+			"role": "Head of web development",
+			"company": "AmazeRealise",
+			"mobileHighlight": false
 		}
-	]
+	],
+
+	"navigation": {
+		"employers": [
+			{ "label": "ClearSky",    "anchor": "clearsky_logic" },
+			{ "label": "Storm ID",    "anchor": "storm_id" },
+			{ "label": "Secureworks", "anchor": "secureworks" },
+			{ "label": "Realise",     "anchor": "realise" }
+		],
+		"personal": [
+			{ "label": "Training",   "anchor": "training" },
+			{ "label": "Playground", "anchor": "playground" }
+		]
+	},
+
+	"employers": [
+		{
+			"id":       "clearsky_logic",
+			"company":  "ClearSky",
+			"role":     "Senior Front End Developer",
+			"logo":     "/images/thumb/csl_03.webp",
+			"logoAlt":  "ClearSky logo",
+			"dateRange": "11.2024 - current",
+			"summary": [
+				"Working across a range of clients, creating both admin and public facing interfaces.",
+				"ClearSky is an official <b>OpenAI Select Partner</b>, qualifying in no small part through the <i>Polaris View</i> project I worked on.",
+				"Having recently delivered a React built front end for an AI prototype project, then taken a side quest helping out on a mobile app, I am back with a chunky React project integrating with a .NET backend."
+			],
+			"projects": [
+				{
+					"client":   "Indigo Sun",
+					"title":    "Head Office wages and reporting system",
+					"thumb":    "/images/thumb/indigoSun_01.avif",
+					"thumbAlt": "news icon",
+					"desktopOnly": false,
+					"dateRange": "05.2026 - 12.2026",
+					"description": [
+						"A back-office platform for a multi-site salon chain, built around a Head Office System that allows users with different permission levels, such as senior management, payroll or area managers, to review, edit and submit staff wage sheets across their assigned locations. The application talks to a .Net API which coordinates with the EPOS system the salons run in-house.",
+						"A bespoke feature I enjoyed is a salon performance map on the leadership dashboard. I created a custom dot-style illustration of the UK, then wrote a coordinate projection method that converts real latitude and longitude values into pixel positions on the graphic - effectively calibrating the image to a geographic bounding box. The result is an interactive SVG component that plots each salon as a pin, highlights top performers, and responds to hover state with an animated marker, all without reaching for a mapping library.",
+						"The project is being developed on a tight schedule, and I've been deliberate about leveraging Claude AI to keep momentum up. Strong upfront context setting - architecture documents, conventions, and a living project status file - means the AI can contribute meaningfully to implementation while I focus on review, verification, and the decisions that require real judgement. It's given me a sharper sense of where AI genuinely accelerates a build and where careful human oversight remains essential."
+					],
+					"techStack": "React, TypeScript, Tailwind, Claude",
+					"links": []
+				},
+				{
+					"client":   "Inizio",
+					"title":    "Inizio Ignite",
+					"thumb":    "/images/thumb/inizio_ignite_01.webp",
+					"thumbAlt": "news icon",
+					"desktopOnly": false,
+					"dateRange": "02.2026 - 04.2026",
+					"description": [
+						"Whilst the project details are under NDA wraps, I am allowed to say that I am working on a mobile app for the healthcare sector.",
+						"So I'm starting the year learning Dart and Flutter.",
+						"In my ancient history I made iOS press release apps for Jaguar Land Rover and Bentley - fast performance, very heavy on imagery and video. Developed using ActionScript, amazingly.",
+						"This will have shades of the familiar, but mostly be completely different. An exciting journey!"
+					],
+					"techStack": "Dart, Flutter",
+					"links": []
+				},
+				{
+					"client":   "ClearSky",
+					"title":    "\"Polaris View\" - AI underwriting tool",
+					"thumb":    "/images/thumb/csl_02.webp",
+					"thumbAlt": "Polaris logo",
+					"desktopOnly": false,
+					"dateRange": "11.2025 - 02.2026",
+					"description": [
+						"Front end developer in a crack squad, building the interface for a human-in-the-loop AI project.",
+						"This started as a rapid development prototype, required to meet a tight demonstration deadline but has moved into a client-facing product. For the prototype, I roughed out a functioning interface with vanilla JSX, then leveraged Claude to refine the build, including proper TypeScript interfaces, and accessibility features.",
+						"This met the original speed requirements, and also created a more solid base for further development with little additional overhead.",
+						"This approach also gave me space to consider the position and value of AI in my workflow, getting a clearer understanding of the values it can bring.",
+						"The codebase is now in production with a pre-existing dedicated client team, so I've handed over development responsibilities while continuing to support and guide the team as required."
+					],
+					"techStack": "React (Vite), TypeScript, Tailwind CSS, CSS Modules, Claude",
+					"links": [
+						{ "label": "Polaris View update on LinkedIn",  "url": "https://www.linkedin.com/posts/polaris-view-ugcPost-7467166352433139712-SIqd/" },
+						{ "label": "Polaris View reveal on LinkedIn",   "url": "https://www.linkedin.com/posts/clearskylogic_our-team-doesnt-just-deliver-value-and-projects-activity-7397275530934403072-hklq/" }
+					]
+				},
+				{
+					"client":   "Wolfson Brands",
+					"title":    "Multiple Shopify stores",
+					"thumb":    "/images/thumb/wolfsonbrands_01.png",
+					"thumbAlt": "Wolfson Brands logo",
+					"desktopOnly": false,
+					"dateRange": "03.2025 - 10.2025",
+					"description": [
+						"Wolfson Brands run multiple Shopify stores, with European and global markets. I have been working across their range, introducing new features and maintaining existing ones.",
+						"I developed my role in the squad to include elements of team support both for the squad manager and team colleagues, covering elements of backlog refinement and sprint planning, general team support and code reviews, in addition to my front end development."
+					],
+					"techStack": "JS, Shopify Liquid, CSS, Tailwind CSS",
+					"links": [
+						{ "label": "Wolfson Brands", "url": "https://www.wolfsonbrands.com/" }
+					]
+				},
+				{
+					"client":   "ClearSky",
+					"title":    "Neon effect SVG. Internal branding",
+					"thumb":    "/images/thumb/csl_01.webp",
+					"thumbAlt": "ClearSky branding",
+					"desktopOnly": true,
+					"dateRange": "05.2025",
+					"description": [
+						"Following a chat with the marketing team, I grabbed a quiet moment to create a small series of internal branding animations based on the neon identity ClearSky have around the office.",
+						"Following up on the intrigue created by the animation, in a second quiet moment I repurposed the code to create a Neon drawing tool as part of a demonstration of the flexibility and power of SVGs for an internal Brown Bag Lunch session."
+					],
+					"techStack": "CSS, hand-crafted SVG",
+					"links": [
+						{ "label": "\"Neon: Unicorn\" on CodePen",    "url": "https://codepen.io/2Mogs/full/ByyBNRX" },
+						{ "label": "\"Neon: Power Flash\" on CodePen", "url": "https://codepen.io/2Mogs/full/PwwBeZY" },
+						{ "label": "\"Neon: Target\" on CodePen",      "url": "https://codepen.io/2Mogs/full/myyGaOo" },
+						{ "label": "Drawing tool on CodePen",          "url": "https://codepen.io/2Mogs/full/bNNOjdq" }
+					]
+				},
+				{
+					"client":   "Zonal",
+					"title":    "Zonal admin SaaS",
+					"thumb":    "/images/thumb/zonal_01.png",
+					"thumbAlt": "Zonal logo",
+					"desktopOnly": false,
+					"dateRange": "11.2024 - 03.2025",
+					"description": [
+						"Zonal are the market leaders in point of sale services for the hospitality industry.",
+						"They have an established client side offering, but were in the process of moving their services to the cloud. CSL stepped in to help crunch on some back- and front-end processes in their admin interface."
+					],
+					"techStack": "React, TypeScript, Jest testing",
+					"links": [
+						{ "label": "As this is an admin interface there are no links I can share." }
+					]
+				}
+			]
+		},
+
+		{
+			"id":       "storm_id",
+			"company":  "Storm ID",
+			"role":     "Senior Front End Developer",
+			"logo":     "/images/thumb/stormid_01.png",
+			"logoAlt":  "Storm ID logo",
+			"dateRange": "10.2021 - 10.2024",
+			"summary": [
+				"Working primarily on government and public sector websites, with a focus on clear UX and accessibility.",
+				"Projects generally involved JSX prototyping within a Preact framework and subsequently working with the .Net or Umbraco teams to realise the final build.",
+				"Sometimes rapid prototyping was required, for example exploring charting libraries, the OpenSystemsLab geo-data mapping API, or creating bespoke JS/SVG tools. Where these moved into production, I managed the integration, produced documentation and provided training as required."
+			],
+			"projects": [
+				{
+					"client":   "Internal / Scottish Government",
+					"title":    "AI Dynamic Forms",
+					"thumb":    "/images/thumb/dynamicforms_02.png",
+					"thumbAlt": "Colourful flow chart diagram with dummy data",
+					"desktopOnly": false,
+					"dateRange": "03.2024 - 07.2024",
+					"description": [
+						"Building on a long-term understanding of Scot.Gov requirements, Storm undertook a project to use AI to auto-generate forms from a variety of sources.",
+						"As the lead front end developer my primary role was to ensure a coherent front end design, and provide any DOM manipulation JavaScript. In addition, throughout the project daily stand-ups provided the space for me to reflect on the UI, UX and accessibility directions the (backend driven) build was taking, and keeping it honest!",
+						"A small UX discussion about visual representations of a user's journey through a complex chart led to me implementing the Mermaid charting library which swiftly became a central pillar of the project's UI."
+					],
+					"techStack": "JS, Mermaid, CSS, .Net Razor template integration",
+					"links": [
+						{ "label": "Implementations are not currently public." },
+						{ "label": "Mermaid prototype on CodePen", "url": "https://codepen.io/2Mogs/full/wvLMKaG" }
+					]
+				},
+				{
+					"client":   "Scottish Government",
+					"title":    "Smart Apps - Planning and Payments",
+					"thumb":    "/images/thumb/smartapps_02.jpg",
+					"thumbAlt": "Map with highlighted building boundary",
+					"desktopOnly": false,
+					"dateRange": "03.2022",
+					"description": [
+						"A large scale Scot.Gov project to review the existing online planning permission process.",
+						"As the lead front end developer on the project I implemented the Scot.Gov design system, integrated with Storm's own design agnostic scaffold. I was responsible for ensuring that during the process of .Net implementation WCAG 2.2 accessibility standards were maintained, and providing any DOM manipulation or forms related JavaScript as required.",
+						"One such custom element was a tool for accurately mapping the boundaries of a property. For this we used the OpenSystemsLab geo-data mapping API, and you can see a test implementation via the link below.",
+						"The project is not yet live, but the Scot.Gov Digital Planning team intends to take the alpha service prototypes forward to beta and live, in line with its digital strategy."
+					],
+					"techStack": "JSX, JS, CSS, .Net Razor template integration",
+					"links": [
+						{ "label": "Implementations are not currently public." },
+						{ "label": "OpenSystemsLab API prototype on CodePen", "url": "https://codepen.io/2Mogs/full/KKoBRZy" }
+					]
+				},
+				{
+					"client":   "Glasgow Life",
+					"title":    "Glasgow Club website",
+					"thumb":    "/images/thumb/glasgowclub_01.png",
+					"thumbAlt": "Glasgow Club logo",
+					"desktopOnly": true,
+					"dateRange": "08.2023",
+					"description": [
+						"Following the Glasgow Life transformation, Storm was tasked with a similar overhaul of the sister site, Glasgow Club.",
+						"Glasgow Club has a distinct design language from other sites in the group, so whilst the underlying scaffold is largely shared across the estate, as lead front end developer on the project, I needed to take care that all details of their design were implemented correctly.",
+						"Whilst many of the challenges from Glasgow Life had been solved for this build, the scale of tabular data presented for venues and activities proved an issue. Smaller tables (opening times) maintained visual structure and only changed width responsively. Larger tables required a visual collapsing of <code>&lt;td&gt;</code> elements, whilst maintaining DOM structure and coherence for keyboard users."
+					],
+					"techStack": "JS, CSS, .Net Razor template integration",
+					"links": [
+						{ "label": "Visit Glasgow Club", "url": "https://glasgowclub.org/" }
+					]
+				},
+				{
+					"client":   "Glasgow Life",
+					"title":    "Glasgow Life website",
+					"thumb":    "/images/thumb/glasgowlife_01.png",
+					"thumbAlt": "Glasgow Life logo",
+					"desktopOnly": false,
+					"dateRange": "04.2022",
+					"description": [
+						"Storm took Glasgow Life through a complete digital transformation programme, redeveloping their main web portal, and dedicated venue and event sites.",
+						"As the lead front end developer on the project I ensured the design was faithfully implemented, and ensured accessibility standards were maintained.",
+						"Interesting challenges included the map view for the venue finder, bespoke Swiper carousel conflicts, and much longer than expected horizontal in-page navigation elements. However, working closely with the design, UX, and testing teams, all issues were resolved to the client's satisfaction."
+					],
+					"techStack": "JS, CSS, .Net Razor template integration",
+					"links": [
+						{ "label": "Visit Glasgow Life", "url": "https://www.glasgowlife.org.uk/" }
+					]
+				},
+				{
+					"client":   "Historic Environment Scotland",
+					"title":    "Full estate cookie banner update",
+					"thumb":    "/images/thumb/hescookies_01.png",
+					"thumbAlt": "Historic Environment Scotland webpage, showing cookie consent banner",
+					"desktopOnly": true,
+					"dateRange": "05.2023 - 11.2023",
+					"description": [
+						"The Historic Environment Scotland (HES) estate comprises some 30+ separately maintained websites, built over many years with multiple technologies. And they all needed to have their cookie banner updated and WCAG 2.2 compliant.",
+						"My role was to adapt their existing cookie banner code for compliance (specifically ensuring no interactive elements are obscured), to be standardised for all sites, with configuration options, but without the need for an implementing developer to customise the JavaScript.",
+						"Final delivery was with a <code>.umd</code> JavaScript bundle with a configuration object in a <code>&lt;script&gt;</code> tag. I provided extensive documentation for HES developers to use, and was available for support when some implementations were less straightforward and the HES developer needed assistance."
+					],
+					"techStack": "JS, CSS, Markdown (for documentation)",
+					"links": [
+						{ "label": "Historic Environment Scotland", "url": "https://www.historicenvironment.scot/" },
+						{ "label": "Edinburgh Castle",              "url": "https://www.edinburghcastle.scot/" }
+					]
+				},
+				{
+					"client":   "Crown Office and Procurator Fiscal",
+					"title":    "Desktop booking app",
+					"thumb":    "/images/thumb/copfs_02.png",
+					"thumbAlt": "Crown Office and Procurator Fiscal logo and a schematic of a few desks",
+					"desktopOnly": false,
+					"dateRange": "03.2022",
+					"description": [
+						"When the COPFS started to return to office work after lockdown, they needed a tool to allow staff to book desk space. I converted paper office layout charts into data, in JSON format, which allowed all offices and desks to be dynamically drawn and interacted with. Booking data was submitted to their existing SharePoint intranet."
+					],
+					"techStack": "JS, SVG, JSON, CSS",
+					"links": [
+						{ "label": "As the full application is an intranet, there is no public URL." },
+						{ "label": "View WiP on CodePen", "url": "https://codepen.io/2Mogs/full/rNpOORQ" }
+					]
+				}
+			]
+		},
+
+		{
+			"id":       "secureworks",
+			"company":  "Secureworks",
+			"role":     "Senior Front End Developer",
+			"logo":     "/images/thumb/secureworks_01.png",
+			"logoAlt":  "Secureworks logo",
+			"dateRange": "06.2020 - 09.2021",
+			"summary": [
+				"My role was to enhance the Secureworks Client Portal, both through conversion of elements to the React framework, and extending existing Backbone elements.",
+				"I developed a number of features through to production, leveraging Material-UI, Formik (+Yup), Axios and Redux, as well as native JavaScript."
+			],
+			"techStack": "React, Backbone, JS, Material-UI, Formik (+Yup), Axios and Redux",
+			"links": [
+				{ "label": "Secureworks", "url": "https://www.secureworks.com/" }
+			],
+			"projects": []
+		},
+
+		{
+			"id":       "realise",
+			"company":  "Realise",
+			"role":     "Senior Front End Developer",
+			"logo":     "/images/thumb/realise_kc_01.png",
+			"logoAlt":  "Realise and Kin+Carta logos",
+			"dateRange": "04.2014 - 03.2020",
+			"summary": [
+				"I first approached Realise as a Flash/ActionScript developer looking to transition into HTML5 work. I had a little JS / CSS / HTML experience, and although I had 14 years Flash experience I was wet behind my HTML5 ears.",
+				"However, Realise had a few banner clients which needed to be transitioned to HTML5 builds, and I had made a lot of banners at Wunderman and Saint (RKCR/Y&R), and the deal was struck.",
+				"I made a build pipeline in Gulp, set guides and processes, and arranged training so other team members could join the fun.",
+				"Banners production sat in Support, so I also worked on (amongst others) Standard Life Investments and Lloyds Banking Group CMS sites, using Teamsite and Ektron. In addition, I helped in development teams for multiple smaller projects, and championed team learning through skill share exercises and addressed topics like Imposter Syndrome and general mental health."
+			],
+			"projects": [
+				{
+					"client":   "Standard Life Investments",
+					"title":    "British and Irish Lions: Game",
+					"thumb":    "/images/thumb/sli_droneGame_01.jpg",
+					"thumbAlt": "Game image of drone exploding as it is hit with a rugby ball",
+					"desktopOnly": false,
+					"dateRange": "06.2017",
+					"description": [
+						"Drone Kick game.",
+						"Part of the \"One Team. One Standard.\" British and Irish Lions tour sponsorship campaign.",
+						"Written with vanilla JavaScript, this is a simple target shoot game. Gameplay needed to be the same on mobile and desktop so the interaction is necessarily simple: automatic missile direction control and one click to fire.",
+						"The game can work in a standalone configuration for conferences, with a leaderboard mode to display the top ten scores on a separate screen.",
+						"Over 64,500 plays in a month, with an average 44 plays per person.",
+						"The campaign (game and banners) was awarded BT Sport Industry Award: Best Ambassador, Influencer or Partnership of the Year."
+					],
+					"techStack": "HTML, JavaScript, GSAP-js, CSS",
+					"links": [
+						{ "label": "Drone Kick - Play an archive of the Game", "url": "/showreel/sli-game/" }
+					]
+				},
+				{
+					"client":   "Standard Life Investments",
+					"title":    "British and Irish Lions: Banners",
+					"thumb":    "/images/thumb/SLI_lions_01.jpg",
+					"thumbAlt": "Game image of drone exploding as it is hit with a rugby ball",
+					"desktopOnly": false,
+					"dateRange": "06.2017",
+					"description": [
+						"Part of the \"One Team. One Standard.\" campaign, these banners run video content to showcase SLI's sponsorship of the 2017 Lions tour.",
+						"The campaign (banners and game) was awarded BT Sport Industry Award: Best Ambassador, Influencer or Partnership of the Year.",
+						"Served through DoubleClick."
+					],
+					"techStack": "HTML, JavaScript, GSAP-js, CSS",
+					"links": [
+						{ "label": "Video banners - DoubleClick preview", "url": "https://www.google.com/doubleclick/studio/externalpreview/#/mU5rr3xpThi86BO-kiKbeQ" }
+					]
+				},
+				{
+					"client":   "Sunlife",
+					"title":    "Funeral Song Generator",
+					"thumb":    "/images/thumb/sunlife_02.png",
+					"thumbAlt": "Sunlife logo and old fashioned radio",
+					"desktopOnly": true,
+					"dateRange": "09.2019",
+					"description": [
+						"A quiz that selects your funeral song, embedded as a standalone tool within the main Sunlife site.",
+						"I include this project not for its scale or technical merit, but rather because it casts a fun light on a can-be dark subject.",
+						"It was a quick and enjoyable project which is still alive on the client site 5 years later. Now that's something to sing about!"
+					],
+					"techStack": "HTML, JavaScript, CSS",
+					"links": [
+						{ "label": "Take the quiz", "strikethrough": true, "note": "Sadly no longer live" },
+						{ "label": "CodePen prototype", "url": "https://codepen.io/2Mogs/pen/YzKwZgK?editors=0010" }
+					]
+				},
+				{
+					"client":   "Heathrow",
+					"title":    "Display banners",
+					"thumb":    "./images/thumb/heathrowCP_17q1_01.png",
+					"thumbAlt": "Still image from Heathrow parking banner ad",
+					"desktopOnly": false,
+					"dateRange": "01.2017",
+					"description": [
+						"At Realise I built 10s of campaigns (each with 10-14 individually sized units) for Heathrow. I really enjoy the specific challenges of making banners work. They must be lightweight, and the design and animation immediately engaging. It looks easy but it needs a fine eye for detail and a high level of trust between designer and developer.",
+						{ "image": "./images/thumb/heathrow_17WoP_01.png", "alt": "Still image from Heathrow banner ad showing a family walking in woods on holiday" },
+						"These campaigns saw very high engagement, and presented a clean design in a very lightweight package.",
+						{ "image": "./images/thumb/heathrowXmas18.jpg", "alt": "Still image from Heathrow Boutique banner ad showing a woman with lots of showing bags" },
+						"I even saved enough filesize to be able to include a subtle particle system in their Christmas campaign to add movement and sparkle."
+					],
+					"techStack": "HTML, JavaScript, GSAP-js, CSS, DoubleClick with dynamic feed",
+					"links": [
+						{ "label": "Heathrow Christmas MPU banner, with added sparkle", "url": "/showreel/banners/heathrow/christmas/300x250/" }
+					]
+				},
+				{
+					"client":   "Various clients",
+					"title":    "Display banners",
+					"thumb":    "./images/thumb/noths_01.jpg",
+					"thumbAlt": "Still image from Not on the High Street banner ad",
+					"desktopOnly": false,
+					"description": [
+						"Whilst at Realise I made probably hundreds of banners for clients like Not on the High Street, Forza Racing, Channel 4, Heathrow, Standard Life, Sun Life... All fun and unique.",
+						{ "image": "./images/thumb/asi_mps.jpg", "alt": "Blue image with abstract Delaunay pattern of shaded triangles" },
+						"Some were simple image and text; there were several with videos, and a few exciting ones where I could get interactive, add particle sparkles or even dynamically create Delaunay triangles in the background. One of my favourites (sadly now lost without trace) was for Channel 4 and had a washing machine with a spinning drum, served under their strict 55kb size limit.",
+						{ "image": "./images/thumb/heathrowU25_16q1_01.jpg", "alt": "Still image from Heathrow banner ad showing people throwing colourful powder towards the camera" },
+						"Mostly served through DoubleClick, but also via FlashTalking."
+					],
+					"techStack": "HTML, JavaScript, CSS, DoubleClick / FlashTalking with dynamic feed",
+					"links": [
+						{ "label": "C4 MPU XBox One Forza Racing 7. Coded venetian blind (?!) image transition", "url": "/showreel/banners/c4/xbox-forza7-mpu/" },
+						{ "label": "SLI MPU banner with scenic parallax and plane flight",                        "url": "/showreel/banners/sli/unconstrained/300x250/" },
+						{ "label": "Lightweight animation sequencing engine demo, on CodePen",                    "url": "https://codepen.io/2Mogs/pen/RwXZvGb?editors=0010" }
+					]
+				},
+				{
+					"client":   "Brompton",
+					"title":    "Interactive folding Brompton",
+					"thumb":    "/images/thumb/brompton_01.png",
+					"thumbAlt": "Graphic of folding Brompton bike",
+					"desktopOnly": true,
+					"dateRange": "05.2019",
+					"description": [
+						"I am a huge Brompton bike fanboy, so when I heard AmazeRealise was pitching to them I had to butt in, and quickly knocked up this responsively animated, interactive Brompton bike banner.",
+						"Moving through the three main steps in the bike's amazing fold, the user can also customise the paint, just like ordering the real thing (used to be).",
+						"Born out of personal passion, whilst the pitch wasn't successful, this illustrates how all parts of a team can pull together and produce something unexpected."
+					],
+					"techStack": "SVG, CSS, JavaScript",
+					"links": [
+						{ "label": "View on CodePen", "url": "https://codepen.io/2Mogs/full/eoVJGr" }
+					]
+				}
+			]
+		}
+	],
+
+	"training": {
+		"intro": "Learning is a life-long thing. In addition to extended <b>Josh Comeau</b> courses, recently I've been snacking short courses at <b>Frontend&nbsp;Masters</b> to refresh and extend 25+ years of experience.",
+		"providers": [
+			{
+				"provider": "Frontend Masters courses",
+				"thumb":    "./images/thumb/feMasters_01.jpg",
+				"thumbAlt": "Frontend Masters Training",
+				"courses": [
+					{
+						"title": "Engineering Management 101 & 102",
+						"description": "I actively enjoy my development work, but within squads I find myself taking on mentoring and somewhat-management roles. I took these courses to gain greater understanding of this area, and to build some foundational skills. The second course delved deeper into the principles of effective engineering management and probably took me past where I project myself being for now. However, it was really useful in helping me understand the breadth of management tasks, and will certainly be useful for my skills as a senior team member.",
+						"links": [
+							{ "label": "101: Course overview and curriculum", "url": "https://frontendmasters.com/courses/intro-management/" },
+							{ "label": "102: Course overview and curriculum", "url": "https://frontendmasters.com/courses/engineering-management/" }
+						]
+					},
+					{
+						"title": "TypeScript Fundamentals 5+ / TypeScript: From First Steps to Professional",
+						"description": "Whilst I had brushed up against TypeScript, I never really needed to apply it until I joined ClearSky. I wanted more than a passing understanding based on code picking, so I enrolled in these courses to underpin and grow my understanding.",
+						"links": [
+							{ "label": "Fundamentals course overview and curriculum",   "url": "https://frontendmasters.com/courses/typescript-v4/" },
+							{ "label": "First Steps... course overview and curriculum", "url": "https://frontendmasters.com/courses/typescript-first-steps/" }
+						]
+					},
+					{
+						"title": "Tailwind CSS 4+",
+						"description": "I'd been using Tailwind CSS somewhat reluctantly for a while, and wanted to better understand the beast. The course, which covers Tailwind's utility-first approach and advanced techniques, gifted me with a much more positive appreciation, and deeper understanding, of the framework.",
+						"links": [
+							{ "label": "Course overview and curriculum", "url": "https://frontendmasters.com/courses/tailwind-css-v2/" }
+						]
+					},
+					{
+						"title": "Design for Developers",
+						"description": "A very engaging course covering design fundamentals and patterns, then exploring the pathways to implement them in website builds. Largely a refresher, but worthwhile nevertheless.",
+						"links": [
+							{ "label": "Course overview and curriculum", "url": "https://frontendmasters.com/courses/design-for-developers/" }
+						]
+					},
+					{
+						"title": "Mastering Chrome Dev Tools",
+						"description": "DevTools are such a part of daily life, and a prime target for the saying \"familiarity breeds contempt\". I learned new features, saw old ones with fresh eyes, and felt my debugging confidence grow. A great course.",
+						"links": [
+							{ "label": "Course overview and curriculum", "url": "https://frontendmasters.com/courses/dev-tools-v4/" }
+						]
+					}
+				]
+			},
+			{
+				"provider": "Josh Comeau",
+				"thumb":    "./images/thumb/joshComeau_01.jpg",
+				"thumbAlt": "Josh Comeau courses",
+				"courses": [
+					{
+						"title":       "The Joy of React",
+						"image":       "/images/thumb/joy-of-react-mascot-hd.jpg",
+						"imageAlt":    "A happy particle system cartoon, as the Joy of React training icon",
+						"description": "I took this React course to refresh and deepen my understanding of the framework. It was super interesting and great fun.",
+						"links": [
+							{ "label": "Course overview and curriculum", "url": "https://courses.joshwcomeau.com/joy-of-react" }
+						]
+					},
+					{
+						"title":       "CSS for JavaScript Developers",
+						"image":       "./images/thumb/CSSforJSdevs.webp",
+						"imageAlt":    "A happy particle system cartoon, as the CSS for JavaScript Developers training icon",
+						"description": "As a self-taught developer on CSS through practice not study, I wanted to develop a deeper understanding of the principles that underlie CSS. This course has been instrumental in filling gaps, and enhancing my skills.",
+						"links": [
+							{ "label": "Course overview and curriculum", "url": "https://courses.joshwcomeau.com/css-for-js" }
+						]
+					},
+					{
+						"title":       "Whimsical Animations",
+						"image":       "./images/thumb/wham_01.webp",
+						"imageAlt":    "A happy particle system cartoon, as the Whimsical Animations training icon",
+						"description": "I've been making web-based animations for years, and when this course popped up I thought it would be good to shake myself up and learn some new techniques. The course has confirmed my growing love of SVGs, and greatly deepened my understanding of CSS animation.",
+						"links": [
+							{ "label": "Course overview and curriculum", "url": "https://courses.joshwcomeau.com/wham" }
+						]
+					}
+				]
+			}
+		]
+	},
+
+	"playground": {
+		"intro": [
+			"A small selection of the games, tools, and experiments I've made in my own time.",
+			"Visit my <a href=\"https://codepen.io/2Mogs\">CodePen</a> for more."
+		],
+		"projects": [
+			{
+				"client":   "Wolsey Hall Oxford",
+				"title":    "Dyslexia alphabet learning tool",
+				"thumb":    "/images/thumb/dyslexia_01.jpg",
+				"thumbAlt": "A board of scrambled letters for dyslexia game",
+				"desktopOnly": false,
+				"dateRange": "07.2022",
+				"description": [
+					"When the application my dyslexic son's learning support teacher used was closed down, I remade it for her and her colleagues.",
+					"Free to use."
+				],
+				"techStack": "JS, Canvas",
+				"links": [
+					{ "label": "View on CodePen", "url": "https://codepen.io/2Mogs/full/rNYjWOO" }
+				]
+			},
+			{
+				"client":   "Secureworks / 2022 JS13K Games",
+				"title":    "Death's Hand",
+				"thumb":    "/images/thumb/spacegame_01.jpg",
+				"thumbAlt": "Game image of a hand drawn spaceship flying into enemies over a planet",
+				"desktopOnly": false,
+				"dateRange": "09.2021",
+				"description": [
+					"Made during a hack week at Secureworks, with an idea that it could be an easter egg on a 404 page.",
+					"A horizontal scrolling invaders game, with hand-drawn graphics. Vanilla JavaScript, using ES6 modules. The first two waves of invaders are hand coded to spell a message (originally relevant as a 404), then afterwards we fall back to an endless random enemy pattern generator.",
+					"I revisited this to make a JS13K Games entry. I managed to keep it hand-drawn, and although I did need to cut the parallax environment layers I was able to add light-speed star effects."
+				],
+				"techStack": "JavaScript, HTML audio",
+				"links": [
+					{ "label": "The original game on CodePen", "url": "https://codepen.io/2Mogs/full/poWbzwo" },
+					{ "label": "JS13K entry",                  "url": "https://js13kgames.com/2022/games/deaths-hand" }
+				]
+			},
+			{
+				"client":   "Oscilloscope Music",
+				"title":    "Stereo audio visualisation",
+				"thumb":    "/images/thumb/oscilliscope_01.png",
+				"thumbAlt": "Graphic of oscilloscope screens displaying patterns made by special music",
+				"desktopOnly": false,
+				"dateRange": "10.2019",
+				"description": [
+					"The sound artist <a href=\"https://oscilloscopemusic.com/\">Jerobeam Fenderson</a> creates music that can be visualised through an oscilloscope. I don't have an oscilloscope, so I wrote a JavaScript player that does the same thing.",
+					"This is not an animation.",
+					"The graphics are the visual output of specially created music, produced by combining the stereo waveforms.",
+					"Featured in Steve Gardner's Tiny Web Animation Newsletter."
+				],
+				"techStack": "JavaScript, Audio API",
+				"links": [
+					{ "label": "Listen and watch", "url": "/showreel/oscilloscope_audio" }
+				]
+			},
+			{
+				"client":   "Team skills development project",
+				"title":    "3D Easter Egg Painter",
+				"thumb":    "/images/thumb/eggPainter_01.png",
+				"thumbAlt": "Painting tool interface next to a 3D egg with the result displayed as a texture",
+				"desktopOnly": false,
+				"dateRange": "01.2020",
+				"description": [
+					"I co-ran a team building challenge, to paint 3D Easter Eggs, then create a game or interface to use the resultant images.",
+					"My primary role was creating the initial paint application, using canvas for the main painting app, and live rendering the result onto an interactive 3D egg.",
+					"I also took responsibility for encouraging colleagues to contribute to the project, helping with the egg API."
+				],
+				"techStack": "JS, Three.js, Canvas, SVG",
+				"links": [
+					{ "label": "Paint an Egg", "url": "/showreel/eggPainter", "note": "No instructions, but you'll work it out!" }
+				]
+			}
+		]
+	}
 }
