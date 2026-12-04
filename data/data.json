@@ -58,6 +58,24 @@
 			],
 			"projects": [
 				{
+					"client":   "Openwork Partnership",
+					"title":    "VM scheduling and control tool",
+					"thumb":    "/images/thumb/openwork_01.avif",
+					"thumbAlt": "Openwork Partnership logo",
+					"desktopOnly": false,
+					"exclude": true,
+					"dateRange": "11.2026 - current",
+					"description": [
+						"The Openwork Partnership brings together ambitious financial advisers, resilient advice firms and the people they serve. They needed a tool to control their virtual machines, and I was given a free hand to design and build the UI and front end functionality.",
+						"The core of the tool is scheduling: setting run times, with overrides, across more than a hundred VMs. Users can search by VM name or schedule, and combine filters to narrow the list down quickly. To make building schedules approachable, I created a graphic interface for composing custom schedules visually rather than through forms and cron-style rules.",
+						"The client has been delighted with the design and build so far - \"much better than I expected\" - and projects the tool will cut their running costs by 30%, covering the cost of the build in under a year."
+					],
+					"techStack": "React, TypeScript, Tailwind, Claude",
+					"links": [
+						{ "label": "As this is an internal admin tool there are no links I can share." }
+					]
+				},
+				{
 					"client":   "Indigo Sun",
 					"title":    "Head Office wages and reporting system",
 					"thumb":    "/images/thumb/indigoSun_01.avif",
