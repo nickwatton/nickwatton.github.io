@@ -58,6 +58,22 @@
 			],
 			"projects": [
 				{
+					"client":   "LinkedIn article",
+					"title":    "In it for the long run: Reflections on surviving three decades in digital",
+					"thumb":    "/images/thumb/article_long_run.avif",
+					"thumbAlt": "The Long Run article",
+					"desktopOnly": false,
+					"dateRange": "11.2026",
+					"description": [
+						"With agentic AI reshaping how we build software, many developers - especially those early in their careers - are understandably asking what it means for them. At ClearSky we're working on the front line of that change, and the conversation is very much alive in our teams.",
+						"I wrote this article hoping to offer a reassuring perspective to developers across the industry. Drawing on about 30 years of change, from the golden age of Flash to modern JavaScript frameworks, sudden redundancies and now AI, it shares some hard-won lessons on adaptability and staying power: a long career isn't a ladder, it's a long trek, and the skill that lasts is thinking."
+					],
+					"techStack": "Writing, AI-Assisted Workflows",
+					"links": [
+						{ "label": "Read the article on LinkedIn", "url": "https://www.linkedin.com/pulse/long-run-reflections-surviving-three-decades-digital-nick-watton-g19we/" }
+					]
+				},
+				{
 					"client":   "Openwork Partnership",
 					"title":    "VM scheduling and control tool",
 					"thumb":    "/images/thumb/openwork_01.avif",
@@ -70,7 +86,7 @@
 						"The core of the tool is scheduling: setting run times, with overrides, across more than a hundred VMs. Users can search by VM name or schedule, and combine filters to narrow the list down quickly. To make building schedules approachable, I created a graphic interface for composing custom schedules visually rather than through forms and cron-style rules.",
 						"The client has been delighted with the design and build so far - \"much better than I expected\" - and projects the tool will cut their running costs by 30%, covering the cost of the build in under a year."
 					],
-					"techStack": "React, TypeScript, Tailwind, Claude",
+					"techStack": "React, TypeScript, Tailwind, GitHub Copilot - AI-Assisted Workflows",
 					"links": [
 						{ "label": "As this is an internal admin tool there are no links I can share." }
 					]
@@ -83,11 +99,12 @@
 					"desktopOnly": false,
 					"dateRange": "05.2026 - 12.2026",
 					"description": [
-						"A back-office platform for a multi-site salon chain, built around a Head Office System that allows users with different permission levels, such as senior management, payroll or area managers, to review, edit and submit staff wage sheets across their assigned locations. The application talks to a .Net API which coordinates with the EPOS system the salons run in-house.",
-						"A bespoke feature I enjoyed is a salon performance map on the leadership dashboard. I created a custom dot-style illustration of the UK, then wrote a coordinate projection method that converts real latitude and longitude values into pixel positions on the graphic - effectively calibrating the image to a geographic bounding box. The result is an interactive SVG component that plots each salon as a pin, highlights top performers, and responds to hover state with an animated marker, all without reaching for a mapping library.",
-						"The project is being developed on a tight schedule, and I've been deliberate about leveraging Claude AI to keep momentum up. Strong upfront context setting - architecture documents, conventions, and a living project status file - means the AI can contribute meaningfully to implementation while I focus on review, verification, and the decisions that require real judgement. It's given me a sharper sense of where AI genuinely accelerates a build and where careful human oversight remains essential."
+						"A back-office platform for a multi-site salon chain, built around a Head Office System that allows users with different permission levels, to review, edit and submit staff wage sheets across their assigned locations. The application talks to a .Net API which coordinates with the EPOS system the salons run in-house.",
+						"This project moves Indigo Sun away from paper based processes, lowering the costs of admin overheads, and reducing environmental impact.",
+						"The project was developed on a tight schedule, and I was deliberate about leveraging an AI workflow to keep momentum up. Strong upfront context setting - architecture documents, conventions, and a living project status file - means the AI can contribute meaningfully to implementation while I focus on review, verification, and the decisions that require real judgement. It's given me a sharper sense of where AI genuinely accelerates a build and where careful human oversight remains essential.",
+						"A bespoke feature I enjoyed is a salon map on the leadership dashboard. I created a custom dot-style illustration of the UK, then wrote a coordinate projection method that converts real latitude and longitude values into pixel positions on the graphic - effectively calibrating the image to a geographic bounding box. The result is an interactive SVG component that plots each salon as a pin, highlights top performers, and responds to hover state with an animated marker, all without reaching for a mapping library."
 					],
-					"techStack": "React, TypeScript, Tailwind, Claude",
+					"techStack": "React, TypeScript, Tailwind, GitHub Copilot - AI-Assisted Workflows",
 					"links": []
 				},
 				{
@@ -96,10 +113,10 @@
 					"thumb":    "/images/thumb/inizio_ignite_01.webp",
 					"thumbAlt": "news icon",
 					"desktopOnly": false,
+					"exclude": false,
 					"dateRange": "02.2026 - 04.2026",
 					"description": [
-						"Whilst the project details are under NDA wraps, I am allowed to say that I am working on a mobile app for the healthcare sector.",
-						"So I'm starting the year learning Dart and Flutter.",
+						"Whilst the project details are still under NDA wraps, I am allowed to say that I worked on a mobile app for the healthcare sector. We used Dart and Flutter for development and cross-platform deployment.",
 						"In my ancient history I made iOS press release apps for Jaguar Land Rover and Bentley - fast performance, very heavy on imagery and video. Developed using ActionScript, amazingly.",
 						"This will have shades of the familiar, but mostly be completely different. An exciting journey!"
 					],
@@ -120,7 +137,7 @@
 						"This approach also gave me space to consider the position and value of AI in my workflow, getting a clearer understanding of the values it can bring.",
 						"The codebase is now in production with a pre-existing dedicated client team, so I've handed over development responsibilities while continuing to support and guide the team as required."
 					],
-					"techStack": "React (Vite), TypeScript, Tailwind CSS, CSS Modules, Claude",
+					"techStack": "React (Vite), TypeScript, Tailwind CSS, CSS Modules, GitHub Copilot - AI-Assisted Workflows",
 					"links": [
 						{ "label": "Polaris View update on LinkedIn",  "url": "https://www.linkedin.com/posts/polaris-view-ugcPost-7467166352433139712-SIqd/" },
 						{ "label": "Polaris View reveal on LinkedIn",   "url": "https://www.linkedin.com/posts/clearskylogic_our-team-doesnt-just-deliver-value-and-projects-activity-7397275530934403072-hklq/" }
@@ -140,25 +157,6 @@
 					"techStack": "JS, Shopify Liquid, CSS, Tailwind CSS",
 					"links": [
 						{ "label": "Wolfson Brands", "url": "https://www.wolfsonbrands.com/" }
-					]
-				},
-				{
-					"client":   "ClearSky",
-					"title":    "Neon effect SVG. Internal branding",
-					"thumb":    "/images/thumb/csl_01.webp",
-					"thumbAlt": "ClearSky branding",
-					"desktopOnly": true,
-					"dateRange": "05.2025",
-					"description": [
-						"Following a chat with the marketing team, I grabbed a quiet moment to create a small series of internal branding animations based on the neon identity ClearSky have around the office.",
-						"Following up on the intrigue created by the animation, in a second quiet moment I repurposed the code to create a Neon drawing tool as part of a demonstration of the flexibility and power of SVGs for an internal Brown Bag Lunch session."
-					],
-					"techStack": "CSS, hand-crafted SVG",
-					"links": [
-						{ "label": "\"Neon: Unicorn\" on CodePen",    "url": "https://codepen.io/2Mogs/full/ByyBNRX" },
-						{ "label": "\"Neon: Power Flash\" on CodePen", "url": "https://codepen.io/2Mogs/full/PwwBeZY" },
-						{ "label": "\"Neon: Target\" on CodePen",      "url": "https://codepen.io/2Mogs/full/myyGaOo" },
-						{ "label": "Drawing tool on CodePen",          "url": "https://codepen.io/2Mogs/full/bNNOjdq" }
 					]
 				},
 				{
@@ -538,6 +536,43 @@
 			"Visit my <a href=\"https://codepen.io/2Mogs\">CodePen</a> for more."
 		],
 		"projects": [
+			{
+				"client":   "DEV / 2026 WeCoded Challenge",
+				"title":    "Gender Fluid",
+				"thumb":    "/images/thumb/gender-fluid.avif",
+				"thumbAlt": "Colourful interactive particle system",
+				"desktopOnly": false,
+				"dateRange": "04.2026",
+				"description": [
+					"An interactive particle system, and my winning entry to the DEV WeCoded frontend art challenge on gender equity.",
+					"I made it as a celebration of my youngest son, and as flag-waving support for gender in all its multiple flavours."
+				],
+				"techStack": "JavaScript",
+				"links": [
+					{ "label": "View on CodePen",         "url": "https://codepen.io/editor/2Mogs/pen/019d0c29-c323-78f6-a80d-100e8bb732d3?tab=%2Findex.html%7C%2Fstyle.css%7C%2Fscript.js&orientation=left&panel=false&show=split" },
+					{ "label": "WeCoded 2026 winners",    "url": "https://dev.to/devteam/congrats-to-the-2026-wecoded-challenge-winners-2pee" }
+				]
+			},
+			{
+				"client":   "ClearSky",
+				"title":    "Neon effect SVG. Internal branding",
+				"thumb":    "/images/thumb/csl_01.webp",
+				"thumbAlt": "ClearSky branding",
+				"desktopOnly": true,
+				"exclude": false,
+				"dateRange": "05.2025",
+				"description": [
+					"Following a chat with the marketing team, I grabbed a quiet moment to create a small series of internal branding animations based on the neon identity ClearSky have around the office.",
+					"Following up on the intrigue created by the animation, in a second quiet moment I repurposed the code to create a Neon drawing tool as part of a demonstration of the flexibility and power of SVGs for an internal Brown Bag Lunch session. Feedback was great, very few of my colleagues had realised the felexibility and power of SVGs before this."
+				],
+				"techStack": "CSS, hand-crafted SVG",
+				"links": [
+					{ "label": "\"Neon: Unicorn\" on CodePen",    "url": "https://codepen.io/2Mogs/full/ByyBNRX" },
+					{ "label": "\"Neon: Power Flash\" on CodePen", "url": "https://codepen.io/2Mogs/full/PwwBeZY" },
+					{ "label": "\"Neon: Target\" on CodePen",      "url": "https://codepen.io/2Mogs/full/myyGaOo" },
+					{ "label": "Drawing tool on CodePen",          "url": "https://codepen.io/2Mogs/full/bNNOjdq" }
+				]
+			},
 			{
 				"client":   "Wolsey Hall Oxford",
 				"title":    "Dyslexia alphabet learning tool",
