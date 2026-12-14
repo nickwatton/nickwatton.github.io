@@ -851,6 +851,44 @@
     }
   },
   {
+    "title": "Leek and potato soup",
+    "printed": false,
+    "serves": "6",
+    "ingredients": [
+      { "name": "Large leeks", "quantity": "5 (about 1kg in total)", "prep": "Roots and dark green tops removed, leaving 700-800g. Halved lengthways, then sliced into fine strips. Washed in cold water and drained" },
+      { "name": "King Edward potatoes", "quantity": "2 (about 400g in total)", "prep": "Peeled (300-350g to use), rinsed briefly, cut into wedges and sliced finely. Do not wash the slices" },
+      { "name": "Unsalted butter", "quantity": "150g" },
+      { "name": "White-skinned onion", "quantity": "1", "prep": "Finely sliced" },
+      { "name": "Garlic", "quantity": "3 cloves", "prep": "Chopped" },
+      { "name": "Chicken stock", "quantity": "750ml", "prep": "Boiling hot" },
+      { "name": "Double cream", "quantity": "3-4 tbsp" },
+      { "name": "Sea salt", "quantity": "To taste" },
+      { "name": "White pepper", "quantity": "To taste", "prep": "Freshly milled" },
+      { "name": "Double cream, to serve", "quantity": "8 tbsp" },
+      { "name": "Fresh chives", "quantity": "To serve", "prep": "Finely snipped" }
+    ],
+    "method": [
+      { "step": "Prepare the leeks and potatoes as described in the ingredients. The potato starch will help thicken the soup" },
+      { "step": "Melt 100g of the butter in a large, heavy pan over a medium heat until foaming. Add the onion and garlic, and stir and cook without colouring for a couple of minutes until they start to soften", "time": "2 mins" },
+      { "step": "Add the leeks, season with salt, and stir well. Cover the pan tightly and cook over a medium-high heat, stirring occasionally", "time": "8 mins" },
+      { "step": "Mix the potatoes in with the leeks, then stir in the boiling stock a ladleful at a time. Immediately bring back to the boil, then cover and cook until both potatoes and leeks are tender", "time": "8 mins" },
+      { "step": "Working in batches, blitz the soup straight away in a blender until smooth, adding the cream and the remaining butter in small pieces while the machine is running" },
+      { "step": "Pass the soup through a sieve into a clean pan and reheat gently without boiling" },
+      { "step": "Taste and correct the seasoning if necessary" }
+    ],
+    "tags": ["soup", "veg", "lunch", "starter"],
+    "notes": [
+      "Slice the potatoes very thinly so they cook in half the time it takes the leeks to become soft. If added too early they will overcook and become grainy; if too late, the leeks will overcook before the potatoes are done",
+      "By the time you add the potatoes the leeks should be half cooked, glossy and bright green",
+      "Cooked leeks and potatoes pass frothy through the sieve after blending. Press and rotate a small ladle against the inside to push the vegetables through",
+      "You need just enough potatoes to give body to the leeks without making the soup floury and bland. Don't go by the number of vegetables alone - a successful marriage of leeks and potatoes is also judged by weight"
+    ],
+    "serving": "Topped with a swirl of cream and a sprinkling of chives",
+    "source": {
+      "source": "Marcus Wareing - How to Cook the Perfect..."
+    }
+  },
+  {
     "title": "",
     "printed": false,
     "serves": "",
